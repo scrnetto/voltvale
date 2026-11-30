@@ -12,6 +12,67 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.14.0-alpha.1] - 2026-11-30
+
+Le strade si costruiscono in cantiere, e tante correzioni dell'interfaccia, soprattutto sul telefono. *Roads are now
+built by work crews, plus many interface fixes, especially on phones.*
+
+### Novità
+- **Cantieri delle strade**: posare o migliorare una strada non è più immediato.
+  - Paghi subito, e sulla casella si apre un **cantiere** (con i coni arancioni). Una **squadra** del municipio o
+    dell'Officina lo lavora per **1 ora** (sterrata), **2 ore** (strada asfaltata) o **4 ore** (viale), dalle 8 alle 17
+    come per gli edifici.
+  - Durante un miglioramento la strada è **chiusa**: niente traffico, e le costruzioni che si affacciavano solo lì
+    restano senza strada finché il cantiere non finisce. Conviene migliorare le strade quando le squadre sono libere
+    e passando da un'altra parte.
+  - Edifici e strade aspettano le squadre **nella stessa fila**, nell'ordine in cui li hai aperti.
+  - Gli strumenti **Strada** e **Migliora strada** mostrano le ore di lavoro accanto al costo. Un clic su un cantiere
+    di strada dice nella Casella se è in fila, se la squadra arriva o lavora e quante ore mancano. Nella vista
+    Traffico le strade in cantiere hanno il loro colore.
+  - Un cantiere di strada si demolisce con il clic destro, con il rimborso di metà della spesa; se era un
+    miglioramento, la strada torna aperta al livello di prima.
+- **Previsioni a 24 ore**: un pulsante nella testata del Meteo apre le previsioni ora per ora (nuvole, vento e
+  temperatura).
+
+### Modifiche
+- **Casella** più grande, con il testo più piccolo e più spazio sotto il titolo; dopo **Rinomina** mostra subito il nome
+  nuovo.
+- **Pannello Eventi** ridisegnato: testo più piccolo, storico in tabella divisa per giorni, pallini di gravità.
+- Tutti i pannelli (Famiglie, Acquedotto e rifiuti, Scorte, Trasporti, Lavoro, Mercato) hanno i testi in riquadri,
+  come gli Eventi.
+- Gli **obiettivi del livello** del municipio sono schede con la barra di avanzamento, come quelli della partita.
+- Una costruzione chiusa per orario mostra **«Chiusa»** invece di «Senza personale».
+- **Migliora strada** resta grigio, con il motivo nel tooltip, finché il municipio non è di livello 2.
+- Nella barra in alto le frecce stanno accanto ai valori, e i valori hanno una larghezza fissa: la barra non si sposta
+  più.
+- La legenda delle viste della mappa è in alto a destra.
+- **Sul telefono**:
+  - menu iniziale, menu di pausa e Impostazioni rifatti a due colonne, con pulsanti più grandi;
+  - la mappa riempie tutto lo schermo;
+  - il foglio della Casella è più basso, con il nome nel titolo e i comandi nella stessa riga;
+  - ogni foglio ha la **×** per chiuderlo;
+  - le tessere delle costruzioni mostrano costo, materiali e ore; quelle bloccate hanno il lucchetto e il motivo;
+  - la barra in alto mostra anche lavoro, cibo, salute e inquinamento, quando c'è spazio;
+  - il **tocco lungo** su icone e righe mostra la spiegazione che sul computer è nel tooltip;
+  - Potenzia chiede conferma; il salvataggio dice com'è andato.
+- L'equilibrio del gioco è stato rivisto con le strade in cantiere: giocando bene si vince ancora in poco più di un
+  anno di gioco.
+
+### Correzioni
+- **Carica partita** non si apriva quando c'erano salvataggi di più partite.
+- Alcune voci delle **Impostazioni** restavano nella lingua di prima dopo averla cambiata.
+- Nel registro degli eventi «Cantiere finito» dice il nome della costruzione.
+- La rotellina del mouse sopra un pannello o un popup non ingrandisce più la mappa.
+- Sul telefono i grafici restano aperti, e un tocco con una vista accesa apre la Casella.
+- Gli angoli arrotondati di «Inizia» e delle voci dei menu scelte con la tastiera non hanno più il rettangolo pieno dietro.
+- Sul telefono lo **zoom con due dita** funziona di nuovo: con la mappa a tutto schermo era rimasto bloccato.
+- Nel **browser di un telefono** il gioco riempie lo schermo e si apre con la disposizione per telefono; è sparito il
+  vecchio avviso rosso «pensato per computer».
+
+### Da sapere
+- I salvataggi della 0.14.0 hanno un formato nuovo e **non si aprono nelle versioni precedenti**.
+- I salvataggi delle versioni precedenti si caricano: le strade già posate restano finite, senza cantieri.
+
 ## [0.13.0-alpha.1] - 2026-11-26
 
 Acqua e rifiuti, viste della mappa e priorità del lavoro scelte da te. *Water and waste, map views and work priorities

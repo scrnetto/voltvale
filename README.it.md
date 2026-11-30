@@ -121,6 +121,8 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
   - il **sole** produce solo di giorno, poco d'inverno e col cielo coperto;
   - il **vento** cambia forza e direzione di ora in ora (il pannello Meteo dice da dove soffia); un parco eolico
     **sottovento** a un altro, a poche caselle, rende meno (la «scia» delle pale, fino al 40 % in meno);
+  - il pulsante **Previsioni a 24 ore**, nella testata del Meteo, mostra ora per ora nuvole, vento e temperatura
+    del giorno che viene;
   - il **carbone** produce giorno e notte, ma inquina, consuma il carbone estratto dalle **miniere** e cambia
     potenza piano, al più di un quarto della capacità all'ora;
   - il **gas** si accende solo quando l'energia manca, per i picchi della sera, ma il gas arriva dalla terraferma e
@@ -187,7 +189,8 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
   arriva e lavora per le ore del cantiere; l'edificio funziona quando ha finito.
 - Ogni costruzione ha il suo **tempo di costruzione**, scritto nella lista e nel riquadro accanto al costo: per
   esempio 8 ore per un parco, 12 per un impianto solare, 24 per un parco eolico, 48 per una centrale a carbone o un
-  ospedale. Linee e strade restano immediate.
+  ospedale. Le linee restano immediate; anche le strade hanno i loro cantieri (vedi
+  [Strade e traffico](#strade-e-traffico)).
 - Le squadre lavorano **dalle 8 alle 17**, tutti i giorni. Il municipio ne ha **2**: se i cantieri sono di più, si
   mettono **in fila** e aspettano una squadra libera.
 - L'**Officina** (scheda Città, da paese) aggiunge **2 squadre**, che partono da lì: conviene quando i cantieri restano
@@ -430,8 +433,14 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   Una strada può passare sotto una linea elettrica, ma non sotto altre costruzioni.
 - Strumento **Migliora strada** (tasto **M**): **sterrata → strada asfaltata** (da paese) **→ viale** (da
   cittadina). Ogni livello porta più
-  traffico ed è più veloce, ma costa cemento. Dopo il miglioramento la casella resta qualche ora in **cantiere**, con
-  meno spazio per il traffico.
+  traffico ed è più veloce, ma costa cemento.
+- **Le strade si costruiscono in cantiere**: paghi subito, poi sulla casella compaiono i coni e una **squadra** la
+  lavora per **1 ora** (sterrata), **2 ore** (strada asfaltata) o **4 ore** (viale), dalle 8 alle 17. Edifici e strade
+  aspettano le squadre nella stessa fila, nell'ordine in cui li hai aperti; gli strumenti Strada e Migliora strada
+  mostrano le ore accanto al costo.
+- Durante un **miglioramento** la strada è **chiusa**: niente traffico, e le costruzioni che si affacciavano solo lì
+  restano senza strada finché il cantiere non finisce. Conviene migliorare quando le squadre sono libere e c'è
+  un'altra strada per passare.
 - **Pendolari**: i lavoratori vanno dai quartieri al lavoro quando comincia il loro orario e tornano a casa quando
   finisce: verso le 8 e le 17 per la maggior parte delle costruzioni, alle 6, alle 14 e alle 22 per i turni di
   quelle sempre aperte. Il fine settimana le industrie sono chiuse e le strade più tranquille. Se le strade sono
@@ -442,7 +451,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   [Viste della mappa](#viste-della-mappa).
 - Pannello **Trasporti** (tasto **J** o il pulsante con il camion in alto): persone e merci in viaggio, tempo medio,
   camion usati, le **strade più cariche** (un clic le mostra nella Casella) e l'andamento delle ultime 24 ore.
-- Per demolire una strada: clic destro, come per le costruzioni (rimborso di metà della spesa).
+- Per demolire una strada: clic destro, come per le costruzioni (rimborso di metà della spesa). Demolire un cantiere
+  di miglioramento riapre la strada al livello di prima.
 
 ### Merci e camion
 
@@ -642,7 +652,9 @@ Su un telefono tenuto **in orizzontale** il gioco usa una disposizione fatta per
 - i pannelli (Casella, Meteo, Obiettivi, grafici e gli altri) salgono dal basso; i valori del grafico si leggono
   toccando una colonna;
 - **Acqua e rifiuti** e **Lavoro** si aprono dal foglio **Altro**; il pulsante delle viste è sulla mappa, in alto a
-  sinistra.
+  sinistra;
+- ogni foglio si chiude con la **×**; il **tocco lungo** su un'icona o una riga mostra la spiegazione che sul computer
+  è nel tooltip.
 
 La disposizione si sceglie da sola; nelle Impostazioni si può passare da quella del telefono a quella del computer.
 
@@ -796,6 +808,9 @@ i lavoratori seguono l'ordine di partenza. Le partite salvate prima dell'acqua r
 gratis, che portano tutta l'acqua che serve alle case: il tempo di posare i pozzi. Un salvataggio della 0.13.0 non si
 apre nelle versioni precedenti.
 
+**Dalla 0.14.0** il formato cambia di nuovo: cantieri delle strade. I salvataggi delle versioni precedenti si
+caricano con tutte le strade già finite. Un salvataggio della 0.14.0 non si apre nelle versioni precedenti.
+
 I salvataggi di una versione alpha potrebbero non funzionare con la versione successiva: lo scrive il
 [changelog](CHANGELOG.md) quando succede.
 
@@ -817,8 +832,8 @@ Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 - Le versioni per **Windows** e **macOS** non sono ancora state provate su computer veri: se qualcosa non va,
   [segnalalo](#segnalare-un-problema-o-unidea).
 - La versione **Android** si installa a mano, fuori dal Play Store.
-- La disposizione per **telefono** è nuova: finora è stata provata solo su schermi simulati, non ancora su telefoni
-  veri né nel browser di un telefono. Se qualcosa non va, [segnalalo](#segnalare-un-problema-o-unidea).
+- La disposizione per **telefono** è stata provata su schermi simulati e su un telefono Android vero, non ancora nel
+  browser di un telefono. Se qualcosa non va, [segnalalo](#segnalare-un-problema-o-unidea).
 - Nella versione **web** i salvataggi stanno nel browser: se cancelli i dati del sito, li perdi.
 - È una **alpha**: l'equilibrio del gioco (costi, produzione, crescita, traffico) cambia ancora da una versione
   all'altra. Le industrie producono molto in poche ore: se i loro piazzali si riempiono, costruisci presto un

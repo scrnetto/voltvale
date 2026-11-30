@@ -126,6 +126,8 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
   - der **Wind** ändert Stärke und Richtung von Stunde zu Stunde (das Fenster Wetter zeigt, woher er weht); ein
     Windpark **im Windschatten** eines anderen, wenige Felder entfernt, erzeugt weniger (der „Nachlauf“ der
     Anlagen, bis zu 40 % weniger);
+  - der Knopf **24-Stunden-Vorhersage** im Kopf des Fensters Wetter zeigt Stunde für Stunde Wolken, Wind und
+    Temperatur des kommenden Tages;
   - **Kohle** liefert Tag und Nacht, verschmutzt aber die Luft, verbrennt die Kohle aus den **Minen** und ändert ihre
     Leistung nur langsam, um höchstens ein Viertel der Kapazität pro Stunde;
   - **Gas** springt nur ein, wenn Strom fehlt, für die Spitzen am Abend, aber das Gas kommt vom Festland und kostet
@@ -194,7 +196,8 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
   vom Rathaus los, kommt an und arbeitet die nötigen Stunden; das Gebäude arbeitet, wenn er fertig ist.
 - Jedes Gebäude hat seine **Bauzeit**, die in der Liste und im Tooltip neben den Kosten steht: zum Beispiel 8 Stunden
   für einen Park, 12 für einen Solarpark, 24 für einen Windpark, 48 für ein Kohlekraftwerk oder ein Krankenhaus.
-  Stromleitungen und Straßen entstehen weiterhin sofort.
+  Stromleitungen entstehen weiterhin sofort; auch Straßen haben ihre Baustellen (siehe
+  [Straßen und Verkehr](#straßen-und-verkehr)).
 - Die Trupps arbeiten **von 8 bis 17 Uhr**, jeden Tag. Das Rathaus hat **2**: Gibt es mehr Baustellen, stellen sie
   sich **in die Warteschlange** und warten auf einen freien Trupp.
 - Der **Bauhof** (Reiter Stadt, ab Stufe II) bringt **2 Trupps** dazu, die von dort losfahren: Er lohnt sich, wenn
@@ -452,8 +455,14 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   Eine Straße kann unter einer Stromleitung verlaufen, aber nicht unter anderen Gebäuden.
 - Werkzeug **Straße ausbauen** (Taste **M**): **Feldweg → asphaltierte Straße** (ab Stufe II) **→ Allee** (ab
   Stufe III). Jede Stufe trägt mehr
-  Verkehr und ist schneller, kostet aber Zement. Nach dem Ausbau bleibt das Feld ein paar Stunden eine
-  **Baustelle**, mit weniger Platz für den Verkehr.
+  Verkehr und ist schneller, kostet aber Zement.
+- **Straßen werden als Baustelle gebaut**: Du zahlst sofort, dann erscheinen Leitkegel auf dem Feld, und ein **Trupp**
+  arbeitet dort **1 Stunde** (Feldweg), **2 Stunden** (asphaltierte Straße) oder **4 Stunden** (Allee), von 8 bis
+  17 Uhr. Gebäude und Straßen warten in derselben Warteschlange auf die Trupps, in der Reihenfolge, in der du sie
+  begonnen hast; die Werkzeuge Straße und Straße ausbauen zeigen die Stunden neben den Kosten.
+- Während eines **Ausbaus** ist die Straße **gesperrt**: kein Verkehr, und Gebäude, die nur an ihr lagen, bleiben
+  ohne Straße, bis die Baustelle fertig ist. Baue am besten aus, wenn die Trupps frei sind und es eine andere
+  Straße zum Ausweichen gibt.
 - **Pendler**: Die Arbeitskräfte fahren aus den Wohnvierteln zur Arbeit, wenn ihre Arbeitszeit beginnt, und nach
   Hause, wenn sie endet: gegen 8 und 17 Uhr bei den meisten Gebäuden, um 6, 14 und 22 Uhr bei den Schichten der
   Gebäude, die immer geöffnet sind. Am Wochenende ist die Industrie geschlossen, und auf den Straßen ist es ruhiger.
@@ -465,7 +474,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 - Fenster **Verkehr** (Taste **J** oder der Lkw-Knopf oben): Personen und Waren unterwegs, durchschnittliche
   Fahrzeit, eingesetzte Lkw, die **am stärksten belasteten Straßen** (ein Klick zeigt sie im Fenster Feld) und die
   letzten 24 Stunden.
-- Eine Straße abreißen: Rechtsklick, wie bei Gebäuden (die Hälfte der Kosten wird erstattet).
+- Eine Straße abreißen: Rechtsklick, wie bei Gebäuden (die Hälfte der Kosten wird erstattet). Reißt du die
+  Baustelle eines Ausbaus ab, ist die Straße wieder offen, mit der Stufe von vorher.
 
 ### Waren und Lkw
 
@@ -675,7 +685,9 @@ Auf einem Smartphone im **Querformat** verwendet das Spiel eine Anordnung für k
 - die Fenster (Feld, Wetter, Ziele, Diagramme und die anderen) gleiten von unten herein; die Werte des Diagramms
   liest du, indem du auf eine Spalte tippst;
 - **Wasser & Müll** und **Arbeit** öffnest du über das Blatt **Mehr**; der Knopf der Ansichten liegt auf der Karte, oben
-  links.
+  links;
+- jedes Blatt schließt du mit dem **×**; **langes Tippen** auf ein Symbol oder eine Zeile zeigt die Erklärung, die am
+  Computer im Tooltip steht.
 
 Die Anordnung wird automatisch gewählt; in den Einstellungen kannst du zwischen Telefon und Computer wechseln.
 
@@ -834,6 +846,9 @@ und die Arbeitskräfte folgen der Reihenfolge vom Anfang. Spiele, die vor dem Wa
 **7 Tage Tankwagen**, kostenlos, die den Häusern das ganze nötige Wasser bringen: Zeit genug, um Brunnen zu setzen.
 Ein Spielstand der 0.13.0 öffnet sich nicht in früheren Versionen.
 
+**Ab 0.14.0** ändert sich das Format erneut: Baustellen der Straßen. Spielstände früherer Versionen laden mit allen
+Straßen schon fertig. Ein Spielstand der 0.14.0 öffnet sich nicht in früheren Versionen.
+
 Spielstände einer Alpha-Version funktionieren in der nächsten vielleicht nicht: Das [Changelog](CHANGELOG.md) sagt
 es, wenn das passiert.
 
@@ -857,8 +872,8 @@ Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich änd
 - Die Versionen für **Windows** und **macOS** wurden noch nicht auf echten Computern getestet: Wenn etwas nicht
   klappt, [sag Bescheid](#ein-problem-oder-eine-idee-melden).
 - Die **Android**-Version wird von Hand installiert, außerhalb des Play Store.
-- Die Anordnung für **Smartphones** ist neu: Bisher wurde sie nur auf simulierten Bildschirmen ausprobiert, noch
-  nicht auf echten Telefonen oder im Browser eines Telefons. Wenn etwas nicht klappt,
+- Die Anordnung für **Smartphones** wurde auf simulierten Bildschirmen und auf einem echten Android-Telefon
+  ausprobiert, noch nicht im Browser eines Telefons. Wenn etwas nicht klappt,
   [sag Bescheid](#ein-problem-oder-eine-idee-melden).
 - In der **Web**-Version liegen die Spielstände im Browser: Löschst du die Daten der Seite, sind sie weg.
 - Es ist eine **Alpha**: Das Gleichgewicht des Spiels (Kosten, Produktion, Wachstum, Verkehr) ändert sich noch von

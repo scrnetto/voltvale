@@ -120,6 +120,8 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
   - the **sun** only produces by day, and little in winter or under clouds;
   - the **wind** changes strength and direction from hour to hour (the Weather panel shows where it blows from); a
     wind farm **downwind** of another one, a few tiles away, produces less (the turbines' «wake», up to 40% less);
+  - the **24-hour forecast** button, in the header of the Weather panel, shows clouds, wind and temperature hour by
+    hour for the day ahead;
   - **coal** produces day and night, but it pollutes, burns the coal dug up by the **mines** and changes output
     slowly, by at most a quarter of its capacity per hour;
   - **gas** only switches on when energy is short, for the evening peaks, but the gas comes from the mainland and
@@ -185,8 +187,8 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 - When you place a building you pay straight away, and a **construction site** opens in its place. A **crew** sets
   off from the town hall, gets there and works for the hours the job needs; the building works once it's done.
 - Every building has its own **build time**, shown in the list and in the tooltip next to the cost: for example 8
-  hours for a park, 12 for a solar farm, 24 for a wind farm, 48 for a coal power plant or a hospital. Power lines and
-  roads are still instant.
+  hours for a park, 12 for a solar farm, 24 for a wind farm, 48 for a coal power plant or a hospital. Power lines
+  are still instant; roads have their construction sites too (see [Roads and traffic](#roads-and-traffic)).
 - Crews work **from 8 to 17**, every day. The town hall has **2**: if there are more sites, they **queue up** and wait
   for a free crew.
 - The **Workshop** (Town tab, from level II) adds **2 crews** that set off from there: worth it when sites wait a long
@@ -424,8 +426,13 @@ under the price, with small icons; hover over the button to read them in full.
   under a power line, but not under other buildings.
 - **Upgrade road** tool (**M** key): **dirt road → paved road** (from level II) **→ avenue** (from level III).
   Each level carries more traffic and is
-  faster, but costs cement. After an upgrade the tile stays **under construction** for a few hours, with less room
-  for traffic.
+  faster, but costs cement.
+- **Roads are built as construction sites**: you pay straight away, then cones appear on the tile and a **crew**
+  works on it for **1 hour** (dirt road), **2 hours** (paved road) or **4 hours** (avenue), from 8 to 17. Buildings
+  and roads wait for the crews in the same queue, in the order you started them; the Road and Upgrade road tools
+  show the hours next to the cost.
+- During an **upgrade** the road is **closed**: no traffic, and buildings that only faced that road are left
+  without one until the work is finished. Upgrade when the crews are free and there's another road to get through.
 - **Commuters**: workers travel from the districts to work when their hours start and go home when they end:
   around 8 and 17 for most buildings, and at 6, 14 and 22 for the shifts of buildings that are always open. At the
   weekend industries are closed and the roads are quieter. If the roads are full, everyone slows down: late workers produce less, and the previous day's delays cost **happiness**
@@ -435,7 +442,8 @@ under the price, with small icons; hover over the button to read them in full.
   [Map views](#map-views).
 - **Transport** panel (**J** key or the truck button at the top): people and freight on the move, average travel
   time, trucks in use, the **busiest roads** (click one to see it in the Tile panel) and the last 24 hours.
-- To demolish a road: right-click, as for buildings (half the cost refunded).
+- To demolish a road: right-click, as for buildings (half the cost refunded). Demolishing an upgrade site reopens
+  the road at its previous level.
 
 ### Freight and trucks
 
@@ -634,7 +642,9 @@ On a phone held **sideways** the game uses a layout made for small screens:
   the description and the **Build** button;
 - the panels (Tile, Weather, Goals, charts and the others) slide up from the bottom; tap a column of a chart to read
   its values;
-- **Water & waste** and **Work** open from the **More** sheet; the views button is on the map, at the top left.
+- **Water & waste** and **Work** open from the **More** sheet; the views button is on the map, at the top left;
+- every sheet closes with the **×**; a **long tap** on an icon or a row shows the explanation that on a computer is
+  in the tooltip.
 
 The layout is picked automatically; you can switch between phone and computer in the Settings.
 
@@ -782,6 +792,9 @@ the town hall's tank starts full, the pumps «follow demand», the streets are c
 order. Games saved before water existed get **7 days of tanker trucks**, free, bringing all the water homes need:
 time to place your wells. A 0.13.0 save doesn't open in earlier versions.
 
+**From 0.14.0** the format changes again: roadworks. Saves from earlier versions load with all their roads already
+finished. A 0.14.0 save doesn't open in earlier versions.
+
 Saves from one alpha version might not work with the next one: the [changelog](CHANGELOG.md) says so when it
 happens.
 
@@ -803,8 +816,8 @@ What's already planned, roughly in this order. Plans may change.
 - The **Windows** and **macOS** versions haven't been tested on real computers yet: if something goes wrong,
   [let us know](#reporting-a-problem-or-an-idea).
 - The **Android** version is installed by hand, outside the Play Store.
-- The **phone** layout is new: so far it has only been tried on simulated screens, not yet on real phones or in a
-  phone's browser. If something doesn't work, [let us know](#reporting-a-problem-or-an-idea).
+- The **phone** layout has been tried on simulated screens and on a real Android phone, not yet in a phone's
+  browser. If something doesn't work, [let us know](#reporting-a-problem-or-an-idea).
 - In the **web** version saves live in your browser: if you clear the site's data, you lose them.
 - It's an **alpha**: the game's balance (costs, production, growth, traffic) still changes from one version to
   the next. Industries produce a lot in a few hours: if their yards fill up, build a truck depot early.

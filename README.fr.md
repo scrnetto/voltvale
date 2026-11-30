@@ -129,6 +129,8 @@ par exemple « Jour 1 · dim 18/10/2020 · 08:00 ».
   - le **vent** change de force et de direction d'heure en heure (le panneau Météo dit d'où il souffle) ; un parc
     éolien **sous le vent** d'un autre, à quelques cases, produit moins (le « sillage » des éoliennes, jusqu'à 40 %
     de moins) ;
+  - le bouton **Prévisions sur 24 heures**, dans l'en-tête du panneau Météo, montre heure par heure les nuages, le
+    vent et la température de la journée qui vient ;
   - le **charbon** produit jour et nuit, mais il pollue, brûle le charbon extrait par les **mines** et change de
     puissance lentement, d'un quart de sa capacité par heure au plus ;
   - le **gaz** ne s'allume que quand l'énergie manque, pour les pointes du soir, mais le gaz vient du continent et
@@ -196,7 +198,8 @@ La mairie grandit avec la ville : **I village**, **II bourg**, **III petite vill
   la mairie, arrive et travaille le nombre d'heures nécessaire ; le bâtiment fonctionne quand elle a fini.
 - Chaque bâtiment a sa **durée des travaux**, indiquée dans la liste et dans l'infobulle à côté du coût : par exemple
   8 heures pour un parc, 12 pour une centrale solaire, 24 pour un parc éolien, 48 pour une centrale à charbon ou un
-  hôpital. Les lignes et les routes restent immédiates.
+  hôpital. Les lignes restent immédiates ; les routes aussi ont leurs chantiers (voir
+  [Routes et trafic](#routes-et-trafic)).
 - Les équipes travaillent **de 8 h à 17 h**, tous les jours. La mairie en a **2** : s'il y a plus de chantiers, ils
   **attendent leur tour** dans une file.
 - L'**Atelier municipal** (onglet Ville, à partir du niveau II) ajoute **2 équipes** qui partent de là : utile quand
@@ -458,8 +461,14 @@ entier.
   de terre**. Une route peut passer sous une ligne électrique, mais pas sous d'autres bâtiments.
 - Outil **Améliorer la route** (touche **M**) : **chemin de terre → route goudronnée** (à partir du niveau II)
   **→ avenue** (à partir du niveau III). Chaque niveau
-  absorbe plus de trafic et va plus vite, mais coûte du ciment. Après l'amélioration, la case reste quelques heures
-  en **chantier**, avec moins de place pour le trafic.
+  absorbe plus de trafic et va plus vite, mais coûte du ciment.
+- **Les routes se construisent en chantier** : tu paies tout de suite, puis des cônes apparaissent sur la case et une
+  **équipe** y travaille **1 heure** (chemin de terre), **2 heures** (route goudronnée) ou **4 heures** (avenue), de
+  8 h à 17 h. Bâtiments et routes attendent les équipes dans la même file, dans l'ordre où tu les as ouverts ; les
+  outils Route et Améliorer la route montrent les heures à côté du coût.
+- Pendant une **amélioration**, la route est **fermée** : pas de trafic, et les bâtiments qui ne donnaient que sur
+  elle restent sans route jusqu'à la fin du chantier. Mieux vaut améliorer quand les équipes sont libres et qu'une
+  autre route permet de passer.
 - **Navetteurs** : les travailleurs vont des quartiers au travail quand leur horaire commence et rentrent chez eux
   quand il finit : vers 8 h et 17 h pour la plupart des bâtiments, à 6 h, 14 h et 22 h pour les équipes des bâtiments
   toujours ouverts. Le week-end, les industries sont fermées et les routes plus calmes. Si les routes sont pleines,
@@ -472,7 +481,8 @@ entier.
 - Panneau **Transports** (touche **J** ou le bouton au camion en haut) : personnes et marchandises en route, temps
   moyen, camions utilisés, les **routes les plus chargées** (un clic les montre dans le panneau Case) et les
   dernières 24 heures.
-- Pour démolir une route : clic droit, comme pour les bâtiments (la moitié de la dépense est remboursée).
+- Pour démolir une route : clic droit, comme pour les bâtiments (la moitié de la dépense est remboursée). Démolir
+  un chantier d'amélioration rouvre la route au niveau d'avant.
 
 ### Marchandises et camions
 
@@ -680,7 +690,9 @@ Sur un téléphone tenu **à l'horizontale**, le jeu utilise une disposition fai
 - les panneaux (Case, Météo, Objectifs, graphiques et les autres) montent depuis le bas ; on lit les valeurs du
   graphique en touchant une colonne ;
 - **Eau et déchets** et **Travail** s'ouvrent depuis la feuille **Plus** ; le bouton des vues est sur la carte, en haut
-  à gauche.
+  à gauche ;
+- chaque feuille se ferme avec la **×** ; un **appui long** sur une icône ou une ligne montre l'explication qui, sur
+  ordinateur, est dans l'infobulle.
 
 La disposition se choisit toute seule ; dans les Paramètres, tu peux passer de celle du téléphone à celle de
 l'ordinateur.
@@ -846,6 +858,10 @@ rues sont propres et les travailleurs suivent l'ordre de départ. Les parties sa
 **7 jours de camions-citernes**, gratuits, qui apportent aux maisons toute l'eau dont elles ont besoin : le temps de
 poser les puits. Une sauvegarde de la 0.13.0 ne s'ouvre pas dans les versions précédentes.
 
+**Depuis la 0.14.0**, le format change de nouveau : chantiers des routes. Les sauvegardes des versions précédentes se
+chargent avec toutes les routes déjà terminées. Une sauvegarde de la 0.14.0 ne s'ouvre pas dans les versions
+précédentes.
+
 Les sauvegardes d'une version alpha pourraient ne pas fonctionner avec la suivante : le
 [changelog](CHANGELOG.md) le dit quand cela arrive.
 
@@ -870,8 +886,8 @@ Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent chang
 - Les versions **Windows** et **macOS** n'ont pas encore été testées sur de vrais ordinateurs : si quelque chose ne
   va pas, [signale-le](#signaler-un-problème-ou-une-idée).
 - La version **Android** s'installe à la main, en dehors du Play Store.
-- La disposition pour **téléphone** est nouvelle : jusqu'ici, elle n'a été essayée que sur des écrans simulés, pas
-  encore sur de vrais téléphones ni dans le navigateur d'un téléphone. Si quelque chose ne va pas,
+- La disposition pour **téléphone** a été essayée sur des écrans simulés et sur un vrai téléphone Android, pas
+  encore dans le navigateur d'un téléphone. Si quelque chose ne va pas,
   [signale-le](#signaler-un-problème-ou-une-idée).
 - Dans la version **web**, les sauvegardes sont dans le navigateur : si tu effaces les données du site, tu les
   perds.

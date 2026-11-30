@@ -125,6 +125,8 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
   - el **viento** cambia de fuerza y de dirección de hora en hora (el panel Tiempo dice de dónde sopla); un parque
     eólico **a sotavento** de otro, a pocas casillas, produce menos (la «estela» de los aerogeneradores, hasta un 40 %
     menos);
+  - el botón **Previsión a 24 horas**, en la cabecera del panel Tiempo, muestra hora a hora nubes, viento y
+    temperatura del día siguiente;
   - el **carbón** produce día y noche, pero contamina, quema el carbón que extraen las **minas** y cambia de potencia
     despacio, como mucho una cuarta parte de su capacidad por hora;
   - el **gas** solo se enciende cuando falta energía, para los picos de la tarde, pero el gas llega de tierra firme y
@@ -193,7 +195,8 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
   ayuntamiento, llega y trabaja las horas que necesita la obra; el edificio funciona cuando termina.
 - Cada edificio tiene su **tiempo de obra**, indicado en la lista y en el recuadro junto al coste: por ejemplo 8
   horas para un parque, 12 para una planta solar, 24 para un parque eólico, 48 para una central de carbón o un
-  hospital. Las líneas y las carreteras siguen siendo inmediatas.
+  hospital. Las líneas siguen siendo inmediatas; también las carreteras tienen sus obras (consulta
+  [Carreteras y tráfico](#carreteras-y-tráfico)).
 - Las cuadrillas trabajan **de 8 a 17**, todos los días. El ayuntamiento tiene **2**: si hay más obras, **hacen
   cola** y esperan una cuadrilla libre.
 - El **Taller** (pestaña Ciudad, desde el nivel II) añade **2 cuadrillas** que salen de allí: conviene cuando las
@@ -449,8 +452,14 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   de tierra**. Una carretera puede pasar bajo una línea eléctrica, pero no bajo otros edificios.
 - Herramienta **Mejorar carretera** (tecla **M**): **camino de tierra → carretera asfaltada** (desde el nivel II)
   **→ avenida** (desde el nivel III). Cada nivel
-  soporta más tráfico y es más rápido, pero cuesta cemento. Tras la mejora la casilla queda unas horas **en obras**,
-  con menos sitio para el tráfico.
+  soporta más tráfico y es más rápido, pero cuesta cemento.
+- **Las carreteras se construyen en obras**: pagas en el acto, luego aparecen conos en la casilla y una **cuadrilla**
+  trabaja en ella **1 hora** (camino de tierra), **2 horas** (carretera asfaltada) o **4 horas** (avenida), de 8 a 17.
+  Edificios y carreteras esperan a las cuadrillas en la misma cola, en el orden en que los empezaste; las herramientas
+  Carretera y Mejorar carretera muestran las horas junto al coste.
+- Durante una **mejora** la carretera está **cortada**: no hay tráfico, y los edificios que solo daban a ella se
+  quedan sin carretera hasta que terminan las obras. Conviene mejorar cuando las cuadrillas están libres y hay otra
+  carretera por la que pasar.
 - **Trabajadores que se desplazan**: van de los barrios al trabajo cuando empieza su horario y vuelven a casa cuando
   termina: hacia las 8 y las 17 en la mayoría de los edificios, y a las 6, las 14 y las 22 en los turnos de los
   edificios siempre abiertos. El fin de semana las industrias cierran y las carreteras están más tranquilas. Si las
@@ -462,7 +471,8 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   [Vistas del mapa](#vistas-del-mapa).
 - Panel **Transportes** (tecla **J** o el botón del camión arriba): personas y mercancías en ruta, tiempo medio,
   camiones en uso, las **carreteras más cargadas** (un clic las muestra en el panel Casilla) y las últimas 24 horas.
-- Para demoler una carretera: clic derecho, como con los edificios (se devuelve la mitad del gasto).
+- Para demoler una carretera: clic derecho, como con los edificios (se devuelve la mitad del gasto). Demoler una obra
+  de mejora vuelve a abrir la carretera con el nivel de antes.
 
 ### Mercancías y camiones
 
@@ -665,7 +675,9 @@ En un teléfono en **horizontal**, el juego usa una disposición pensada para pa
 - los paneles (Casilla, Tiempo, Objetivos, gráficos y los demás) suben desde abajo; los valores del gráfico se leen
   tocando una columna;
 - **Agua y residuos** y **Trabajo** se abren desde la hoja **Más**; el botón de las vistas está en el mapa, arriba a
-  la izquierda.
+  la izquierda;
+- cada hoja se cierra con la **×**; un **toque largo** en un icono o una fila muestra la explicación que en el
+  ordenador aparece al pasar el ratón.
 
 La disposición se elige sola; en los Ajustes puedes cambiar entre la del teléfono y la del ordenador.
 
@@ -826,6 +838,10 @@ están limpias y los trabajadores siguen el orden inicial. Las partidas guardada
 camiones cisterna**, gratis, que llevan a las casas toda el agua que necesitan: el tiempo de colocar los pozos. Una
 partida guardada con la 0.13.0 no se abre en versiones anteriores.
 
+**Desde la 0.14.0** el formato cambia de nuevo: obras de las carreteras. Las partidas guardadas de versiones
+anteriores se cargan con todas las carreteras ya terminadas. Una partida guardada con la 0.14.0 no se abre en
+versiones anteriores.
+
 Las partidas guardadas de una versión alpha podrían no funcionar con la siguiente: el
 [changelog](CHANGELOG.md) lo dice cuando ocurre.
 
@@ -849,9 +865,8 @@ Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 - Las versiones para **Windows** y **macOS** aún no se han probado en ordenadores reales: si algo falla,
   [avísanos](#informar-de-un-problema-o-proponer-una-idea).
 - La versión **Android** se instala a mano, fuera de Play Store.
-- La disposición para **teléfono** es nueva: hasta ahora solo se ha probado en pantallas simuladas, todavía no en
-  teléfonos reales ni en el navegador de un teléfono. Si algo falla,
-  [avísanos](#informar-de-un-problema-o-proponer-una-idea).
+- La disposición para **teléfono** se ha probado en pantallas simuladas y en un teléfono Android real, todavía no
+  en el navegador de un teléfono. Si algo falla, [avísanos](#informar-de-un-problema-o-proponer-una-idea).
 - En la versión **web** las partidas guardadas están en el navegador: si borras los datos del sitio, las pierdes.
 - Es una **alpha**: el equilibrio del juego (costes, producción, crecimiento, tráfico) aún cambia de una versión a
   otra. Las industrias producen mucho en pocas horas: si sus patios se llenan, construye pronto un parque de
