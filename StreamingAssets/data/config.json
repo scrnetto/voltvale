@@ -155,7 +155,9 @@
     }
   },
   "strade": {
+    "_nota": "CR-1a (BRIEF «CR: cantieri delle strade»): cantieri = true → posa e miglioramento aprono un cantiere di squadra che chiude la casella per le ore_costruzione del livello di arrivo; spento, tutto resta com'è oggi (compreso il cantiere E5c dei miglioramenti).",
     "obbligatorie": true,
+    "cantieri": true,
     "terreni": ["pianura", "collina", "giacimento", "bosco"],
     "rimborso_demolizione": 0.5,
     "livelli": [
@@ -166,7 +168,8 @@
         "manutenzione": 0.0,
         "portata_per_senso": 30,
         "velocita": 20,
-        "rumore": 0
+        "rumore": 0,
+        "ore_costruzione": 1
       },
       {
         "id": "strada",
@@ -175,7 +178,8 @@
         "manutenzione": 0.01,
         "portata_per_senso": 90,
         "velocita": 40,
-        "rumore": 0
+        "rumore": 0,
+        "ore_costruzione": 2
       },
       {
         "id": "viale",
@@ -184,7 +188,8 @@
         "manutenzione": 0.03,
         "portata_per_senso": 225,
         "velocita": 60,
-        "rumore": 1
+        "rumore": 1,
+        "ore_costruzione": 4
       }
     ]
   },
@@ -476,5 +481,11 @@
     "attivo": true,
     "raggio": 5,
     "fondo": 0.35
+  },
+  "istruzione": {
+    "_nota": "IS-1a (idee/istruzione-dettagli.md §2.2): qualificazione della forza lavoro — quote iniziali e moltiplicatori di stipendio per livello (0 non qualificati = il resto, 1 operai, 2 tecnici, 3 ingegneri). attivo = false: tutto come prima.",
+    "attivo": false,
+    "quote_iniziali": [0, 0.15, 0.06, 0.03],
+    "stipendio_livello": [1, 1.3, 1.8, 2.5]
   }
 }
