@@ -155,9 +155,12 @@
     }
   },
   "strade": {
-    "_nota": "CR-1a (BRIEF «CR: cantieri delle strade»): cantieri = true → posa e miglioramento aprono un cantiere di squadra che chiude la casella per le ore_costruzione del livello di arrivo; spento, tutto resta com'è oggi (compreso il cantiere E5c dei miglioramenti).",
+    "_nota": "CR-1a (BRIEF «CR: cantieri delle strade»): cantieri = true → posa e miglioramento aprono un cantiere di squadra che chiude la casella per le ore_costruzione del livello di arrivo; spento, tutto resta com'è oggi (compreso il cantiere E5c dei miglioramenti). CN-1 (BRIEF «CN: cantieri delle strade di notte»): lavori_notte = true → i cantieri delle strade lavorano solo di notte (ore_notte_dalle→ore_notte_alle) e quelli degli edifici solo di giorno; le caselle in miglioramento restano aperte finché la squadra non ci lavora.",
     "obbligatorie": true,
     "cantieri": true,
+    "lavori_notte": true,
+    "ore_notte_dalle": 22,
+    "ore_notte_alle": 6,
     "terreni": ["pianura", "collina", "giacimento", "bosco"],
     "rimborso_demolizione": 0.5,
     "livelli": [
@@ -482,10 +485,16 @@
     "raggio": 5,
     "fondo": 0.35
   },
+  "ricerca": {
+    "_nota": "RS (idee/ricerca-dettagli.md): RS-3 (02/12/2026): acceso dopo la taratura. attiva = false: niente laboratorio nella lista, nessun blocco da ricerca, tutto come prima (i test di prima restano identici). punti_per_ingegnere_ora: punti che ogni ingegnere coperto di un laboratorio aperto dà alla ricerca in corso. coda_massima: ricerche in coda oltre a quella in corso.",
+    "attiva": true,
+    "punti_per_ingegnere_ora": 1.0,
+    "coda_massima": 4
+  },
   "istruzione": {
-    "_nota": "IS-1a (idee/istruzione-dettagli.md §2.2): qualificazione della forza lavoro — quote iniziali e moltiplicatori di stipendio per livello (0 non qualificati = il resto, 1 operai, 2 tecnici, 3 ingegneri). attivo = false: tutto come prima.",
-    "attivo": false,
-    "quote_iniziali": [0, 0.15, 0.06, 0.03],
+    "_nota": "IS-1a (idee/istruzione-dettagli.md §2.2): qualificazione della forza lavoro — quote iniziali e moltiplicatori di stipendio per livello (0 non qualificati = il resto, 1 operai, 2 tecnici, 3 ingegneri). attivo = false: tutto come prima. IS-3 (30/11/2026): acceso dopo la taratura.",
+    "attivo": true,
+    "quote_iniziali": [0, 0.20, 0.10, 0.08],
     "stipendio_livello": [1, 1.3, 1.8, 2.5]
   }
 }

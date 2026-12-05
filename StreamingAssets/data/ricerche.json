@@ -1,0 +1,230 @@
+{
+  "_nota": "RS (idee/ricerca-dettagli.md, decisioni di Marco dell'1/12/2026): l'albero delle ricerche. ramo: energia, citta, industria (colonne del pannello). municipio_minimo e richiede (altre ricerche) per avviarla; punti dai laboratori; costo in denaro pagato all'avvio. effetti: tipi noti al codice — capacita, capacita_batteria, consumo_combustibile (per costruzione, fattore sul valore dei dati); calore_richiesto, malattie, rifiuti_prodotti, riserva (miniere e cave, solo per quelle posate dopo), carico_camion (fattori sulla città); prospezione (riserva visibile prima di costruire); sblocca_costruzione, sblocca_linea, sblocca_strada (bloccati finché la ricerca non è finita). Le cifre sono di partenza: le fissa la taratura RS-3.",
+  "ricerche": [
+    {
+      "id": "pannelli_efficienti",
+      "ramo": "energia",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 120,
+      "costo": 400,
+      "effetti": [
+        {
+          "tipo": "capacita",
+          "costruzione": "solare",
+          "fattore": 1.1
+        }
+      ]
+    },
+    {
+      "id": "pannelli_avanzati",
+      "ramo": "energia",
+      "municipio_minimo": 3,
+      "richiede": [
+        "pannelli_efficienti"
+      ],
+      "punti": 320,
+      "costo": 900,
+      "effetti": [
+        {
+          "tipo": "capacita",
+          "costruzione": "solare",
+          "fattore": 1.1
+        }
+      ]
+    },
+    {
+      "id": "turbine_alte",
+      "ramo": "energia",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 150,
+      "costo": 450,
+      "effetti": [
+        {
+          "tipo": "capacita",
+          "costruzione": "eolico",
+          "fattore": 1.1
+        }
+      ]
+    },
+    {
+      "id": "batterie_capienti",
+      "ramo": "energia",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 150,
+      "costo": 450,
+      "effetti": [
+        {
+          "tipo": "capacita_batteria",
+          "costruzione": "batteria",
+          "fattore": 1.25
+        }
+      ]
+    },
+    {
+      "id": "caldaie_efficienti",
+      "ramo": "energia",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 180,
+      "costo": 500,
+      "effetti": [
+        {
+          "tipo": "consumo_combustibile",
+          "costruzione": "centrale_carbone",
+          "fattore": 0.9
+        },
+        {
+          "tipo": "consumo_combustibile",
+          "costruzione": "centrale_gas",
+          "fattore": 0.9
+        }
+      ]
+    },
+    {
+      "id": "pompaggio",
+      "ramo": "energia",
+      "municipio_minimo": 3,
+      "richiede": [
+        "batterie_capienti"
+      ],
+      "punti": 300,
+      "costo": 800,
+      "effetti": [
+        {
+          "tipo": "sblocca_costruzione",
+          "costruzione": "pompaggio"
+        }
+      ]
+    },
+    {
+      "id": "alta_tensione",
+      "ramo": "energia",
+      "municipio_minimo": 3,
+      "richiede": [],
+      "punti": 250,
+      "costo": 700,
+      "effetti": [
+        {
+          "tipo": "sblocca_linea",
+          "livello": "III"
+        }
+      ]
+    },
+    {
+      "id": "isolamento_case",
+      "ramo": "citta",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 150,
+      "costo": 450,
+      "effetti": [
+        {
+          "tipo": "calore_richiesto",
+          "fattore": 0.85
+        }
+      ]
+    },
+    {
+      "id": "medicina_preventiva",
+      "ramo": "citta",
+      "municipio_minimo": 3,
+      "richiede": [],
+      "punti": 300,
+      "costo": 800,
+      "effetti": [
+        {
+          "tipo": "malattie",
+          "fattore": 0.8
+        }
+      ]
+    },
+    {
+      "id": "desalinizzazione",
+      "ramo": "citta",
+      "municipio_minimo": 3,
+      "richiede": [],
+      "punti": 250,
+      "costo": 700,
+      "effetti": [
+        {
+          "tipo": "sblocca_costruzione",
+          "costruzione": "desalinizzatore"
+        }
+      ]
+    },
+    {
+      "id": "riciclo",
+      "ramo": "citta",
+      "municipio_minimo": 3,
+      "richiede": [],
+      "punti": 350,
+      "costo": 900,
+      "effetti": [
+        {
+          "tipo": "rifiuti_prodotti",
+          "fattore": 0.8
+        }
+      ]
+    },
+    {
+      "id": "prospezione",
+      "ramo": "industria",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 100,
+      "costo": 300,
+      "effetti": [
+        {
+          "tipo": "prospezione"
+        }
+      ]
+    },
+    {
+      "id": "estrazione_profonda",
+      "ramo": "industria",
+      "municipio_minimo": 3,
+      "richiede": [
+        "prospezione"
+      ],
+      "punti": 400,
+      "costo": 1000,
+      "effetti": [
+        {
+          "tipo": "riserva",
+          "fattore": 1.3
+        }
+      ]
+    },
+    {
+      "id": "logistica",
+      "ramo": "industria",
+      "municipio_minimo": 2,
+      "richiede": [],
+      "punti": 150,
+      "costo": 450,
+      "effetti": [
+        {
+          "tipo": "carico_camion",
+          "fattore": 1.2
+        }
+      ]
+    },
+    {
+      "id": "viali",
+      "ramo": "industria",
+      "municipio_minimo": 3,
+      "richiede": [],
+      "punti": 250,
+      "costo": 600,
+      "effetti": [
+        {
+          "tipo": "sblocca_strada",
+          "livello": "viale"
+        }
+      ]
+    }
+  ]
+}
