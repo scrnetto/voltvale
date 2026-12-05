@@ -12,6 +12,72 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.15.0-alpha.1] - 2026-12-05
+
+Scuole e lavoratori qualificati, la ricerca con quindici tecnologie, e le strade che si fanno di notte. *Schools and
+skilled workers, research with fifteen technologies, and roadworks done at night.*
+
+### Novità
+- **Istruzione**: i lavoratori hanno quattro livelli, **non qualificati**, **operai**, **tecnici** e **ingegneri**.
+  - Un posto si copre con una persona dello stesso livello o di uno più alto: un tecnico può fare l'operaio, non il
+    contrario.
+  - Alcune costruzioni vogliono personale qualificato: per esempio la centrale a carbone un operaio, l'ospedale e
+    l'Officina due tecnici, il pompaggio e il desalinizzatore un tecnico.
+  - La città parte con una piccola dotazione di qualificati. Chi arriva in città non è qualificato: i qualificati
+    vengono **solo dalle scuole**.
+  - Tre scuole nuove nella scheda **Servizi**: la **scuola professionale** (da villaggio) forma gli operai, l'**istituto
+    tecnico** (da paese) i tecnici, l'**università** (da cittadina) gli ingegneri. Gli studenti non lavorano mentre
+    studiano, e servono settimane di lezioni: conviene aprire le scuole presto.
+  - Le scuole prendono i loro **insegnanti prima di ogni altra costruzione**, così non restano mai vuote perché centrali
+    e industrie si sono prese tutti i tecnici.
+  - I posti qualificati hanno uno stipendio più alto.
+  - La Casella mostra i posti per livello e, per le scuole, studenti e diplomati al mese; il pannello **Lavoro** e il
+    tooltip del lavoro dicono quante persone ci sono di ogni livello e quante sono a scuola. Problemi nuovi nel registro
+    degli eventi: «Mancano tecnici» (o operai, o ingegneri) e la scuola senza insegnanti. La scheda **Città** dei
+    grafici ha operai, tecnici e ingegneri.
+- **Ricerca**:
+  - il **laboratorio** (scheda Servizi, da paese) vuole due ingegneri e un tecnico e consuma 1 MW; ogni ingegnere al
+    lavoro dà punti alla ricerca in corso. Al massimo due laboratori per città;
+  - pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio «Altro»): **15
+    ricerche** in tre colonne, Energia e rete, Città, Industria e trasporti, con la ricerca in corso, la barra, i giorni
+    che mancano e la coda;
+  - una ricerca alla volta, con una coda fino a quattro. Avviarla costa i suoi punti e un po' di denaro, pagato subito.
+    Alcune vogliono il municipio di livello II o III, o un'altra ricerca prima;
+  - le ricerche **sbloccano** il pompaggio, il desalinizzatore, le linee di livello III e il viale, e **migliorano**
+    tutte le costruzioni di un tipo: più produzione da solari ed eolici, batterie più capienti, meno combustibile per
+    le centrali, case che chiedono meno calore, meno malattie, meno rifiuti, camion più capienti, miniere e cave più
+    ricche, e la riserva di una miniera o di una cava visibile prima di costruirla;
+  - nella lista le costruzioni ancora da ricercare hanno il lucchetto e «Serve la ricerca …», e lo dicono anche i
+    tooltip di Migliora strada e Migliora linea;
+  - «Ricerca avviata» e «Ricerca completata» nel registro degli eventi, con un avviso; fra i problemi in corso i
+    laboratori senza ingegneri e quelli fermi perché non c'è nessuna ricerca da fare; i punti ricerca nella scheda
+    Città dei grafici.
+
+### Modifiche
+- **Le strade si costruiscono di notte**: le squadre lavorano alle strade dalle 22 alle 6, agli edifici sempre dalle 8
+  alle 17. Di giorno una strada da migliorare resta aperta al livello di prima; è chiusa solo nelle ore in cui la
+  squadra ci lavora. Chi resta senza accesso solo per un cantiere di strada non perde il posto né l'esperienza. Una
+  squadra che ha cominciato una strada la porta a termine: di giorno aspetta la notte.
+- **Viale**, **pompaggio**, **desalinizzatore** e **linee di livello III** vogliono, oltre al livello del municipio,
+  la loro ricerca.
+- La categoria del lavoro «Ospedali, calore e acqua» ora comprende anche le scuole e si chiama **«Ospedali, scuole e
+  servizi»**; i laboratori stanno con le industrie.
+- L'equilibrio del gioco è stato rivisto con l'istruzione, la ricerca e i cantieri di notte: giocando bene si vince
+  ancora in poco più di un anno di gioco.
+
+### Correzioni
+- La data nella barra in alto non si taglia più quando il denaro arriva a sei cifre.
+- Un salvataggio fatto subito dopo un'azione, per esempio uno scambio al Mercato, non perde più la sua voce nel
+  registro degli eventi.
+
+### Da sapere
+- I salvataggi della 0.15.0 hanno un formato nuovo e **non si aprono nelle versioni precedenti**.
+- I salvataggi delle versioni precedenti si caricano: le ricerche di quello che hai già costruito (viali, pompaggio,
+  desalinizzatori, linee di livello III) risultano già fatte, così non perdi niente.
+- Le partite salvate con la **0.14 o prima** si caricano **senza lavoratori qualificati** (operai, tecnici, ingegneri): scuole e laboratorio restano senza personale. Per l'istruzione e la ricerca conviene cominciare una partita nuova; la correzione arriva nella prossima versione. *Games saved with 0.14 or earlier load without qualified workers (skilled workers, technicians, engineers): schools and the laboratory stay unstaffed. To enjoy education and research, start a new game; the fix comes in the next version.*
+- Su Android alcuni suggerimenti citano ancora i tasti del computer, come Spazio o F5; sul telefono, nelle tessere delle
+  costruzioni bloccate, il lucchetto copre una cifra del costo.
+
 ## [0.14.0-alpha.1] - 2026-11-30
 
 Le strade si costruiscono in cantiere, e tante correzioni dell'interfaccia, soprattutto sul telefono. *Roads are now

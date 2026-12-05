@@ -20,7 +20,8 @@
 
 **Sei il gestore elettrico di una cittadina che cresce.** Ogni ora la città chiede energia: poca di notte, tanta
 la sera. Costruisci centrali, impianti solari, parchi eolici e batterie, collega tutto con le linee elettriche e
-le strade, trova chi ci lavori, un turno dopo l'altro, dai da mangiare a tutti, scalda le case d'inverno, porta
+le strade, trova chi ci lavori, un turno dopo l'altro, forma operai, tecnici e ingegneri nelle scuole, fai ricerca
+per sbloccare tecnologie nuove, dai da mangiare a tutti, scalda le case d'inverno, porta
 l'acqua nelle case e togli i rifiuti dalle strade, porta merci e materiali coi camion senza intasare il traffico, e fai crescere il villaggio fino a **400 abitanti in due anni di gioco**, senza blackout continui, senza
 debiti e senza soffocarlo di inquinamento.
 
@@ -143,6 +144,9 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
   infelici e si ammalano. Vedi [Acqua](#acqua).
 - **Rifiuti**: vanno raccolti e portati in discarica o fuori città; i rifiuti per strada rendono la città meno felice.
   Vedi [Rifiuti](#rifiuti).
+- **Istruzione e ricerca**: alcune costruzioni vogliono operai, tecnici o ingegneri, che vengono solo dalle scuole; i
+  laboratori fanno ricerca, che sblocca costruzioni nuove e migliora quelle che hai. Vedi [Istruzione](#istruzione) e
+  [Ricerca](#ricerca).
 
 ### Nuova partita
 
@@ -171,13 +175,13 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
 
 | Livello | Costruzioni |
 |---|---|
-| **I villaggio** | linee, sterrate, quartieri, impianti solari, parchi eolici, centrali e miniere di carbone, batterie, fattorie, parchi, pozzi, centri di raccolta, discariche |
-| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago; fonti d'acqua di livello II |
-| **III cittadina** | viali, cementifici, trasformatori, ospedali, pompaggio, desalinizzatori; fonti d'acqua di livello III |
+| **I villaggio** | linee, sterrate, quartieri, impianti solari, parchi eolici, centrali e miniere di carbone, batterie, fattorie, parchi, pozzi, centri di raccolta, discariche, scuole professionali |
+| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori; fonti d'acqua di livello II |
+| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III. Con la ricerca: viali, pompaggio, desalinizzatori e linee di livello III (vedi [Ricerca](#ricerca)) |
 | **IV città** | per ora niente di nuovo, salvo il pozzo del municipio che arriva più lontano: servirà alle costruzioni dei prossimi aggiornamenti |
 
 - Nella lista le costruzioni ancora bloccate sono spente, con il **lucchetto**; passando il mouse si legge il livello
-  che serve. Il **Mercato** si costruisce una volta sola per città: dopo il primo diventa grigio.
+  che serve, oppure «Serve la ricerca …». Il **Mercato** si costruisce una volta sola per città: dopo il primo diventa grigio.
 - Il pannello **Obiettivi** ha due schede: **Partita** (l'obiettivo finale e la previsione) e **Livello** (gli
   obiettivi del livello, con quanti ne hai compiuti). Alcuni obiettivi, come la felicità, si contano a mezzanotte: il
   pannello scrive «raggiunto: conta a mezzanotte».
@@ -191,8 +195,10 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
   esempio 8 ore per un parco, 12 per un impianto solare, 24 per un parco eolico, 48 per una centrale a carbone o un
   ospedale. Le linee restano immediate; anche le strade hanno i loro cantieri (vedi
   [Strade e traffico](#strade-e-traffico)).
-- Le squadre lavorano **dalle 8 alle 17**, tutti i giorni. Il municipio ne ha **2**: se i cantieri sono di più, si
-  mettono **in fila** e aspettano una squadra libera.
+- Le squadre lavorano agli edifici **dalle 8 alle 17** e alle strade **di notte, dalle 22 alle 6**, tutti i giorni.
+  Il municipio ne ha **2**: se i cantieri sono di più, si mettono **in fila** e aspettano una squadra libera.
+- Una squadra che ha cominciato una strada resta sua finché non la finisce: di giorno aspetta la notte, e intanto non
+  lavora agli edifici.
 - L'**Officina** (scheda Città, da paese) aggiunge **2 squadre**, che partono da lì: conviene quando i cantieri restano
   a lungo in fila, o lontano dal municipio. Ha bisogno di personale, di corrente e di una strada.
 - Le squadre fanno **esperienza** nei lavori edili, elettrici e meccanici: più lavorano, più sono veloci, fino al 50 %
@@ -238,18 +244,100 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
   lavoro disponibile.
 - **Centrali a carbone**, **miniere di carbone**, **industrie**, costruzioni del **cibo**, **ospedali**, **parchi**,
   **magazzini frigoriferi**, **depositi**, **officine**, **pompaggio**, **centrali a gas**, **centrali termiche a legna**,
-  **desalinizzatori** e **centri di raccolta** hanno bisogno di personale. **Impianti solari**, **parchi eolici**,
+  **desalinizzatori**, **centri di raccolta**, **scuole** e **laboratori** hanno bisogno di personale. Alcuni posti
+  vogliono operai, tecnici o ingegneri: vedi [Istruzione](#istruzione). **Impianti solari**, **parchi eolici**,
   **batterie**, linee, trasformatori, **pozzi**, **torri dell'acqua**, **prese dal lago** e **discariche** vanno da soli.
 - Il pannello **Casella** mostra quanti posti sono coperti, per esempio **Personale: 4/4**, e quante persone ci
   vogliono, turni compresi.
 - Con poco personale una costruzione produce meno; **senza nessuno si ferma** e mostra il segnale **«senza
   personale»**.
-- All'inizio i lavoratori vanno **prima all'energia e ai trasporti**, poi **al cibo**, poi **a ospedali, calore e
-  acqua**, poi **alle industrie e ai rifiuti**, poi **alle miniere**, poi **a quartieri e parchi**. L'ordine lo cambi
+- All'inizio i lavoratori vanno **prima all'energia e ai trasporti**, poi **al cibo**, poi **a ospedali, scuole e
+  servizi** (calore e acqua compresi), poi **alle industrie, ai laboratori e ai rifiuti**, poi **alle miniere**, poi **a quartieri e parchi**. L'ordine lo cambi
   tu nel pannello **Lavoro**: vedi [Priorità del lavoro](#priorità-del-lavoro). I quartieri funzionano anche quando
   ai loro servizi manca personale.
 - La **disoccupazione** costa: chi non lavora non paga l'imposta sul reddito e riceve un sussidio dal comune; se è
   alta, gli abitanti sono meno felici.
+
+### Istruzione
+
+- I lavoratori hanno **quattro livelli**: **non qualificati**, **operai**, **tecnici** e **ingegneri**. Un posto si copre
+  con una persona dello stesso livello **o di uno più alto**: un tecnico può fare l'operaio, non il contrario.
+- Alcune costruzioni vogliono personale qualificato:
+
+| Costruzione | Posti qualificati |
+|---|---|
+| centrale a carbone, segheria, cava, centrale termica a legna | 1 operaio |
+| cementificio | 2 operai |
+| ospedale, Officina | 2 tecnici |
+| pompaggio, desalinizzatore | 1 tecnico (è l'unico posto) |
+| laboratorio, università | 1 tecnico e 2 ingegneri |
+
+- La città parte con una **piccola dotazione**: circa un operaio ogni cinque lavoratori, un tecnico ogni dieci e
+  qualche ingegnere. Chi arriva in città non è qualificato: i qualificati vengono **solo dalle scuole**, e se la città
+  cresce senza scuole la loro parte cala.
+- Le **scuole** (scheda **Servizi** della lista) prendono gli studenti dal livello più basso e li fanno salire di uno.
+  Gli studenti non lavorano mentre studiano. Le scuole sono aperte dalle 8 alle 17, dal lunedì al venerdì, e consumano
+  corrente; senza insegnanti non si fa lezione.
+
+| Scuola | Forma | Studenti | Insegnanti | Da | Costo |
+|---|---|---|---|---|---|
+| **Scuola professionale** | operai, dai non qualificati, in 240 ore di lezione | 6 | 2 operai | villaggio | 700 e 20 di cemento, 24 ore |
+| **Istituto tecnico** | tecnici, dagli operai, in 360 ore di lezione | 5 | 2 tecnici | paese | 1 600 e 40 di cemento, 36 ore |
+| **Università** | ingegneri, dai tecnici, in 480 ore di lezione | 4 | 1 tecnico e 2 ingegneri | cittadina | 3 800, 80 di cemento e 10 di rame, 60 ore |
+
+- Formare qualcuno richiede **settimane di gioco**: conviene aprire le scuole prima che i qualificati manchino.
+- Le scuole prendono i loro **insegnanti prima di ogni altra costruzione**, senza superare i loro posti: così una scuola
+  non resta vuota perché centrali e industrie si sono prese tutti i tecnici.
+- I qualificati costano di più: lo **stipendio** di un posto da operaio è 1,3 volte quello base, da tecnico 1,8 volte,
+  da ingegnere 2,5 volte. Conta il posto, non la persona: un tecnico che fa l'operaio prende lo stipendio da operaio.
+- Dove si vede:
+  - nella **Casella**, i posti per livello; per una scuola gli studenti, i diplomati al mese o «Senza insegnanti:
+    niente lezioni»;
+  - nel tooltip delle costruzioni della lista, i posti per livello e le ore di lezione;
+  - nel pannello **Lavoro** e nel tooltip del lavoro nella barra in alto, le persone di ogni livello e quante sono a
+    scuola;
+  - nei **problemi in corso** del registro degli eventi, «Mancano tecnici: N posti scoperti» (o operai, o ingegneri) e
+    la scuola senza insegnanti;
+  - nella scheda **Città** dei grafici, operai, tecnici e ingegneri ora per ora.
+
+### Ricerca
+
+- Il **laboratorio** (scheda **Servizi**, da paese) fa avanzare la ricerca: ogni ingegnere al lavoro dà **1 punto
+  ricerca all'ora** alla ricerca in corso. Vuole 2 ingegneri e 1 tecnico, consuma 1 MW, è aperto dalle 8 alle 17 dal
+  lunedì al venerdì, si costruisce in pianura o in collina e costa 2 500, 40 di cemento e 10 di rame (48 ore). Se ne
+  possono avere **al massimo due** per città: i punti si sommano.
+- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **15
+  ricerche** in tre colonne, **Energia e rete**, **Città** e **Industria e trasporti**. In cima la ricerca in corso, con
+  la barra, i punti al giorno e i giorni che mancano, e la coda.
+- **Una ricerca alla volta**: le altre si mettono **in coda** (fino a quattro) e partono da sole, nell'ordine. Avviarla
+  o metterla in coda costa subito un po' di denaro, da 300 a 1 000; il prezzo vero sono i punti, da 100 a 400, cioè da
+  una a qualche settimana con un laboratorio. Serve almeno un laboratorio.
+- Alcune ricerche vogliono il municipio di livello II o III, o un'altra ricerca prima: restano visibili con il
+  **lucchetto** e il motivo.
+
+| Colonna | Ricerca | Che cosa fa |
+|---|---|---|
+| Energia e rete | **Pannelli efficienti**, poi **Pannelli avanzati** | impianti solari: +10 % di produzione ciascuna |
+| Energia e rete | **Turbine più alte** | parchi eolici: +10 % di produzione |
+| Energia e rete | **Batterie capienti** | batterie: +25 % di capacità |
+| Energia e rete | **Caldaie efficienti** | centrali a carbone e a gas: meno combustibile per la stessa energia |
+| Energia e rete | **Pompaggio** (dopo Batterie capienti) | sblocca il pompaggio |
+| Energia e rete | **Alta tensione** | sblocca le linee di livello III |
+| Città | **Isolamento delle case** | quartieri: −15 % di calore richiesto |
+| Città | **Medicina preventiva** | −20 % di malattie |
+| Città | **Desalinizzazione** | sblocca il desalinizzatore |
+| Città | **Riciclo** | −20 % di rifiuti prodotti |
+| Industria e trasporti | **Prospezione** | mostra la riserva di carbone e di pietra prima di costruire la miniera o la cava |
+| Industria e trasporti | **Estrazione profonda** (dopo Prospezione) | miniere e cave costruite dopo: +30 % di riserva |
+| Industria e trasporti | **Logistica** | camion: +20 % di carico |
+| Industria e trasporti | **Viali** | sblocca il viale |
+
+- I miglioramenti valgono per **tutte** le costruzioni di quel tipo, anche quelle già costruite.
+- Nella lista le costruzioni ancora da ricercare hanno il lucchetto e «Serve la ricerca …»; anche i tooltip di
+  **Migliora strada** e **Migliora linea** dicono quale ricerca serve.
+- Nella **Casella** del laboratorio: i punti al giorno e gli ingegneri presenti. Nel registro degli eventi «Ricerca
+  avviata» e «Ricerca completata», con un avviso sopra la mappa; fra i problemi in corso il laboratorio senza
+  ingegneri e «Laboratori fermi: nessuna ricerca in corso». La scheda **Città** dei grafici mostra i punti ricerca.
 
 ### Orari e turni
 
@@ -258,7 +346,7 @@ Ogni costruzione con personale ha il suo orario, che la Casella mostra:
 | Orario | Costruzioni | Persone per posto |
 |---|---|---|
 | **Sempre aperta, 3 turni (6, 14, 22)** | centrali a carbone e a gas, centrali termiche a legna, miniere di carbone, ospedali, magazzini frigoriferi, autoparchi, pompaggio, desalinizzatori | circa 4: un posto coperto giorno e notte vuole tre turni più i riposi |
-| **Aperta 8–17, dal lunedì al venerdì** | segherie, cave, cementifici, depositi | 1 |
+| **Aperta 8–17, dal lunedì al venerdì** | segherie, cave, cementifici, depositi, scuole, laboratori | 1 |
 | **Aperta 8–17, tutti i giorni** | fattorie, pescherecci, serre, parchi, officine, centri di raccolta, i servizi dei quartieri | circa 1,4, per i giorni di riposo |
 
 - Una centrale a carbone con tutti i posti coperti impiega circa **17 persone**: tienine conto quando costruisci i
@@ -306,7 +394,8 @@ sta per finire.
 
 ### Stipendi, famiglie e bollette
 
-- Il comune paga uno **stipendio** per ogni posto di lavoro coperto, un po' di più per i turni di notte.
+- Il comune paga uno **stipendio** per ogni posto di lavoro coperto, un po' di più per i turni di notte e per i posti
+  qualificati (vedi [Istruzione](#istruzione)).
 - Il personale fa **esperienza**: chi resta nello stesso lavoro rende fino al **15 %** in più, ma guadagna anche di
   più. Quando il personale cambia, l'esperienza cala: tenere stabili i lavoratori conviene. La Casella mostra
   esperienza e stipendi di ogni costruzione.
@@ -364,7 +453,7 @@ sta per finire.
 | **Pozzo** | 3 all'ora, d'estate un po' meno | pianura, collina | villaggio | 350 e 5 di cemento, 8 ore |
 | **Torre dell'acqua** | tiene fino a 60, raggio 4 caselle | pianura, collina | paese | 500 e 20 di cemento, 12 ore |
 | **Presa dal lago** | 8 all'ora, con poca energia | accanto a un lago | paese | 900 e 15 di cemento, 16 ore |
-| **Desalinizzatore** | 6 all'ora in ogni stagione, molta energia, 1 posto di lavoro | costa | cittadina | 2 200, 40 di cemento e 5 di rame, 40 ore |
+| **Desalinizzatore** | 6 all'ora in ogni stagione, molta energia, 1 tecnico | costa | cittadina, con la ricerca Desalinizzazione | 2 200, 40 di cemento e 5 di rame, 40 ore |
 
 - La **torre** dà la sua acqua alle case entro 4 caselle. La riempiono le pompe che la hanno nel loro raggio, mai
   un'altra torre: messa al bordo del raggio di un pozzo, porta l'acqua un passo più in là. La Casella dice quante pompe
@@ -432,15 +521,14 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 - Strumento **Strada** (tasto **R**, o il primo pulsante della lista): clic o trascina per posare le **sterrate**.
   Una strada può passare sotto una linea elettrica, ma non sotto altre costruzioni.
 - Strumento **Migliora strada** (tasto **M**): **sterrata → strada asfaltata** (da paese) **→ viale** (da
-  cittadina). Ogni livello porta più
-  traffico ed è più veloce, ma costa cemento.
+  cittadina, dopo la ricerca **Viali**). Ogni livello porta più traffico ed è più veloce, ma costa cemento.
 - **Le strade si costruiscono in cantiere**: paghi subito, poi sulla casella compaiono i coni e una **squadra** la
-  lavora per **1 ora** (sterrata), **2 ore** (strada asfaltata) o **4 ore** (viale), dalle 8 alle 17. Edifici e strade
-  aspettano le squadre nella stessa fila, nell'ordine in cui li hai aperti; gli strumenti Strada e Migliora strada
-  mostrano le ore accanto al costo.
-- Durante un **miglioramento** la strada è **chiusa**: niente traffico, e le costruzioni che si affacciavano solo lì
-  restano senza strada finché il cantiere non finisce. Conviene migliorare quando le squadre sono libere e c'è
-  un'altra strada per passare.
+  lavora per **1 ora** (sterrata), **2 ore** (strada asfaltata) o **4 ore** (viale), **di notte, dalle 22 alle 6**, per
+  non fermare il lavoro di giorno. Edifici e strade aspettano le squadre nella stessa fila, nell'ordine in cui li hai
+  aperti; gli strumenti Strada e Migliora strada mostrano le ore accanto al costo.
+- Durante un **miglioramento**, di giorno si passa sulla strada di prima, al suo livello. La casella è **chiusa** solo
+  nelle ore in cui la squadra ci lavora: niente traffico, e le merci non passano. Chi resta senza accesso solo per un
+  cantiere di strada **non perde il posto né l'esperienza**. Una strada nuova, invece, si usa solo quando è finita.
 - **Pendolari**: i lavoratori vanno dai quartieri al lavoro quando comincia il loro orario e tornano a casa quando
   finisce: verso le 8 e le 17 per la maggior parte delle costruzioni, alle 6, alle 14 e alle 22 per i turni di
   quelle sempre aperte. Il fine settimana le industrie sono chiuse e le strade più tranquille. Se le strade sono
@@ -490,7 +578,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 - L'energia di una centrale si perde lungo le linee fino al **nodo** più vicino: il **municipio** o un
   **trasformatore** (si costruisce dalla lista). Più la centrale è lontana, più perde; la Casella mostra quanto.
 - Strumento **Migliora linea** (tasto **L**): le linee passano dal livello **I** al **II** e al **III** e perdono
-  meno, ma costano **rame**, che si compra da fuori e arriva dalla strada statale.
+  meno, ma costano **rame**, che si compra da fuori e arriva dalla strada statale. Il livello **III** vuole la ricerca
+  **Alta tensione**.
 - Il grafico **Energia** in basso ha una barra per le perdite.
 
 ### Miniere e laghi
@@ -502,7 +591,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   - rinfresca le **centrali a carbone** vicine, che producono un po' di più;
   - fa piacere ai **quartieri** accanto, come un parco;
   - ospita i **pescherecci**;
-  - permette il **pompaggio**, una batteria grande che si costruisce solo accanto a un lago.
+  - permette il **pompaggio**, una batteria grande che si costruisce solo accanto a un lago (dopo la ricerca
+    **Pompaggio**).
 
 ### Nomi
 
@@ -515,7 +605,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 - La **campanella** in alto conta gli eventi nuovi; diventa rossa quando uno è grave.
 - Il pannello **Eventi** (tasto **E** o la campanella) mostra in cima i **problemi in corso**: debito, costruzioni
   scollegate, senza personale o senza strada, piazzali pieni, miniere quasi esaurite, cibo importato, case senz'acqua o
-  fuori dal raggio, pozzi con la falda inquinata, discariche piene, rifiuti per strada. Sotto c'è lo
+  fuori dal raggio, pozzi con la falda inquinata, discariche piene, rifiuti per strada, qualificati che mancano,
+  scuole senza insegnanti, laboratori senza ingegneri o senza una ricerca da fare. Sotto c'è lo
   **storico** di quello che è successo, con i filtri per tipo.
 - Un clic su una riga centra la mappa sul posto e apre la Casella.
 
@@ -548,7 +639,7 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 ### Priorità del lavoro
 
 - Pannello **Lavoro** (tasto **P** o il pulsante con il casco in alto): le sei categorie del lavoro (**Energia e
-  trasporti**, **Cibo**, **Ospedali, calore e acqua**, **Industrie e rifiuti**, **Miniere**, **Quartieri e parchi**),
+  trasporti**, **Cibo**, **Ospedali, scuole e servizi**, **Industrie e rifiuti**, **Miniere**, **Quartieri e parchi**),
   con i posti coperti di ognuna. I lavoratori vanno prima alle categorie più in alto: se non bastano, restano senza
   personale le ultime.
 - Con le **frecce** sposti una categoria in su o in giù; **Ripristina** torna all'ordine di partenza.
@@ -570,7 +661,8 @@ passando il mouse su una colonna leggi i valori esatti di quell'ora.
   comprato, le bollette dell'acqua e la tassa sui rifiuti.
 - **Materiali**: quanto si produce e si consuma di ogni materiale, e la scorta; il materiale si sceglie con i
   pulsanti accanto al grafico.
-- **Città**: cibo prodotto e cibo mangiato, la scorta di cibo, felicità e salute, calore richiesto e calore fornito.
+- **Città**: cibo prodotto e cibo mangiato, la scorta di cibo, felicità e salute, calore richiesto e calore fornito,
+  operai, tecnici e ingegneri, punti ricerca.
 - **Trasporti**: persone che vanno al lavoro e che tornano a casa, camion in viaggio e carico delle strade.
 - **Servizi**: acqua richiesta e acqua fornita, energia delle pompe, rifiuti per strada.
 - **Obiettivi**: abitanti e inquinamento dall'inizio della partita, la linea dell'obiettivo e la previsione
@@ -585,7 +677,7 @@ mappa vedi il suo stato e quanta energia produce o consuma.
 
 | Comando | Cosa fa |
 |---|---|
-| Tasti **1–9** e **0** | Scegli cosa costruire: linea elettrica, miniera di carbone, centrale a carbone, impianto solare, parco eolico, batteria, quartiere, fattoria, peschereccio, serra. Le altre costruzioni (magazzino frigorifero, parco, ospedale, industrie, depositi, trasformatore, pompaggio, Mercato, Officina, acqua e rifiuti) si scelgono dalla lista a sinistra, divisa in sette schede: Energia, Rete, Trasporti, Città, Servizi, Cibo, Industria |
+| Tasti **1–9** e **0** | Scegli cosa costruire: linea elettrica, miniera di carbone, centrale a carbone, impianto solare, parco eolico, batteria, quartiere, fattoria, peschereccio, serra. Le altre costruzioni (magazzino frigorifero, parco, ospedale, industrie, depositi, trasformatore, pompaggio, Mercato, Officina, acqua e rifiuti, scuole, laboratorio) si scelgono dalla lista a sinistra, divisa in sette schede: Energia, Rete, Trasporti, Città, Servizi, Cibo, Industria |
 | **Clic sinistro** | Posa la costruzione scelta. Senza nessuna scelta seleziona una casella e ne mostra i dettagli |
 | **Clic destro** (sul tablet: tocco lungo) | Con una costruzione scelta, annulla la scelta. Senza scelta, chiede conferma per demolire (rimborso di metà del costo) |
 | **Esc** | Annulla la scelta o spegne la vista della mappa; se non c'è niente da annullare apre il **menu di pausa** (Riprendi, Salva come…, Salvataggio rapido, Carica partita, Salva ed esci al menu, Nuova partita, Impostazioni) |
@@ -610,6 +702,7 @@ mappa vedi il suo stato e quanta energia produce o consuma.
 | **K** o il pulsante con la bilancia (in alto) | Pannello del Mercato: compra e vendi materiali e cibo |
 | **U** o il pulsante con il rubinetto (in alto) | Pannello Acquedotto e rifiuti: acqua, pompe, raccolta e discariche |
 | **P** o il pulsante con il casco (in alto) | Pannello Lavoro: in che ordine i lavoratori vanno alle costruzioni |
+| **C** o il pulsante con la provetta (in alto) | Pannello Ricerca: la ricerca in corso, la coda e le 15 ricerche |
 | Pulsante **Rinomina** (nella Casella) | Cambia il nome di una via, di un quartiere, di un ospedale o di un parco |
 | Pulsante **Demolisci** (icona nella Casella) | Demolisce la costruzione o il cantiere selezionato (rimborso di metà del costo) |
 | Pulsante **Potenzia** (icona nella Casella del municipio) | Porta il municipio al livello successivo, quando gli obiettivi del livello sono compiuti |
@@ -651,7 +744,7 @@ Su un telefono tenuto **in orizzontale** il gioco usa una disposizione fatta per
   la sua scheda con la descrizione e il pulsante **Costruisci**;
 - i pannelli (Casella, Meteo, Obiettivi, grafici e gli altri) salgono dal basso; i valori del grafico si leggono
   toccando una colonna;
-- **Acqua e rifiuti** e **Lavoro** si aprono dal foglio **Altro**; il pulsante delle viste è sulla mappa, in alto a
+- **Acqua e rifiuti**, **Lavoro** e **Ricerca** si aprono dal foglio **Altro**; il pulsante delle viste è sulla mappa, in alto a
   sinistra;
 - ogni foglio si chiude con la **×**; il **tocco lungo** su un'icona o una riga mostra la spiegazione che sul computer
   è nel tooltip.
@@ -739,6 +832,10 @@ La disposizione si sceglie da sola; nelle Impostazioni si può passare da quella
     rifiuti per strada crescono.
 22. Se mancano lavoratori, apri il pannello **Lavoro** (P): porta in alto quello che conta di più, oppure
     **sospendi** un'industria per qualche giorno.
+23. Apri presto una **scuola professionale**, e da paese un **istituto tecnico**: formare operai e tecnici richiede
+    settimane, e i qualificati della partenza non bastano a una città che cresce.
+24. Da paese costruisci un **laboratorio** e apri il pannello **Ricerca** (C): metti in coda qualche ricerca, così i
+    laboratori non restano mai fermi. Gli ingegneri servono ai laboratori, e da cittadina li forma l'università.
 
 ## Salvataggi
 
@@ -811,6 +908,10 @@ apre nelle versioni precedenti.
 **Dalla 0.14.0** il formato cambia di nuovo: cantieri delle strade. I salvataggi delle versioni precedenti si
 caricano con tutte le strade già finite. Un salvataggio della 0.14.0 non si apre nelle versioni precedenti.
 
+**Dalla 0.15.0** il formato cambia di nuovo: istruzione e ricerca. I salvataggi delle versioni precedenti si caricano:
+le ricerche di quello che hai già costruito (viali, pompaggio, desalinizzatori, linee di livello III) risultano già
+fatte, così non perdi niente. Un salvataggio della 0.15.0 non si apre nelle versioni precedenti.
+
 I salvataggi di una versione alpha potrebbero non funzionare con la versione successiva: lo scrive il
 [changelog](CHANGELOG.md) quando succede.
 
@@ -818,8 +919,10 @@ I salvataggi di una versione alpha potrebbero non funzionare con la versione suc
 
 Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 
-- **Istruzione**: scuole, e lavoratori qualificati per le costruzioni più difficili.
-- **Ricerca**: tecnologie da scoprire che sbloccano costruzioni nuove, come l'estrazione di petrolio e gas.
+- **Livelli degli edifici**: impianti, centrali e industrie che salgono di livello e producono di più.
+- **Petrolio e raffineria**: giacimenti di petrolio e gas da sfruttare, e una raffineria.
+- **Transizione energetica**: con la ricerca, tecnologie per lasciarsi alle spalle carbone e gas, come le pompe di
+  calore.
 - **Usura e riparazioni**: le costruzioni si consumano e le squadre le riparano con i materiali che hai; poi scioperi
   ed emergenze, per chi le sceglie.
 - **Mappe nuove**: mappe di dimensioni diverse, una mappa diversa a ogni partita, fiumi e ponti, e una minimappa.
@@ -829,12 +932,15 @@ Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 
 ## Problemi noti
 
+- Le partite salvate con la **0.14 o prima** si caricano **senza lavoratori qualificati** (operai, tecnici, ingegneri): scuole e laboratorio restano senza personale. Per l'istruzione e la ricerca conviene cominciare una partita nuova; la correzione arriva nella prossima versione.
 - Le versioni per **Windows** e **macOS** non sono ancora state provate su computer veri: se qualcosa non va,
   [segnalalo](#segnalare-un-problema-o-unidea).
 - La versione **Android** si installa a mano, fuori dal Play Store.
 - La disposizione per **telefono** è stata provata su schermi simulati e su un telefono Android vero, non ancora nel
   browser di un telefono. Se qualcosa non va, [segnalalo](#segnalare-un-problema-o-unidea).
 - Nella versione **web** i salvataggi stanno nel browser: se cancelli i dati del sito, li perdi.
+- Su **Android** alcuni suggerimenti citano ancora i tasti del computer, come Spazio o F5.
+- Sul **telefono**, nelle tessere delle costruzioni bloccate il lucchetto copre una cifra del costo.
 - È una **alpha**: l'equilibrio del gioco (costi, produzione, crescita, traffico) cambia ancora da una versione
   all'altra. Le industrie producono molto in poche ore: se i loro piazzali si riempiono, costruisci presto un
   autoparco.

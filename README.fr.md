@@ -21,7 +21,8 @@
 **Tu gères le réseau électrique d'une petite ville qui grandit.** Chaque heure, la ville a besoin d'énergie : un
 peu la nuit, beaucoup le soir. Construis des centrales, des centrales solaires, des parcs éoliens et des batteries,
 relie le tout par des lignes électriques et des routes, trouve des gens pour y travailler, équipe après équipe,
-nourris tout le monde, chauffe les maisons en hiver, apporte l'eau aux maisons et débarrasse les rues des déchets,
+forme des ouvriers, des techniciens et des ingénieurs dans tes écoles, recherche de nouvelles technologies, nourris tout
+le monde, chauffe les maisons en hiver, apporte l'eau aux maisons et débarrasse les rues des déchets,
 transporte marchandises et matériaux en camion sans bloquer la circulation, et fais grandir
 ton village jusqu'à **400 habitants en deux ans de jeu**, sans pannes à répétition, sans dettes et sans l'étouffer
 sous la pollution.
@@ -151,6 +152,9 @@ par exemple « Jour 1 · dim 18/10/2020 · 08:00 ».
   sont malheureux et tombent malades. Voir [Eau](#eau).
 - **Déchets** : il faut les ramasser et les porter à la décharge ou hors de la ville ; les déchets dans les rues
   rendent la ville moins heureuse. Voir [Déchets](#déchets).
+- **Éducation et recherche** : certains bâtiments veulent des ouvriers, des techniciens ou des ingénieurs, qui ne
+  viennent que des écoles ; les laboratoires débloquent de nouveaux bâtiments et améliorent ceux que tu as. Voir
+  [Éducation](#éducation) et [Recherche](#recherche).
 
 ### Nouvelle partie
 
@@ -180,13 +184,13 @@ La mairie grandit avec la ville : **I village**, **II bourg**, **III petite vill
 
 | Niveau | Bâtiments |
 |---|---|
-| **I village** | lignes, chemins de terre, quartiers, centrales solaires, parcs éoliens, centrales et mines de charbon, batteries, fermes, parcs, puits, centres de collecte, décharges |
-| **II bourg** | routes goudronnées, entrepôts, parcs de camions, scieries, carrières, serres, entrepôts frigorifiques, bateaux de pêche, centrales à gaz, chaufferies au bois, Marché, Atelier municipal, châteaux d'eau, prises d'eau du lac ; sources d'eau de niveau II |
-| **III petite ville** | avenues, cimenteries, transformateurs, hôpitaux, stations de pompage, usines de dessalement ; sources d'eau de niveau III |
+| **I village** | lignes, chemins de terre, quartiers, centrales solaires, parcs éoliens, centrales et mines de charbon, batteries, fermes, parcs, puits, centres de collecte, décharges, écoles professionnelles |
+| **II bourg** | routes goudronnées, entrepôts, parcs de camions, scieries, carrières, serres, entrepôts frigorifiques, bateaux de pêche, centrales à gaz, chaufferies au bois, Marché, Atelier municipal, châteaux d'eau, prises d'eau du lac, instituts techniques, laboratoires ; sources d'eau de niveau II |
+| **III petite ville** | cimenteries, transformateurs, hôpitaux, universités ; sources d'eau de niveau III. Avec la recherche : avenues, stations de pompage, usines de dessalement et lignes de niveau III (voir [Recherche](#recherche)) |
 | **IV ville** | rien de nouveau pour l'instant, sauf le puits de la mairie qui porte plus loin : ce niveau servira aux bâtiments des prochaines mises à jour |
 
 - Dans la liste, les bâtiments encore bloqués sont grisés, avec un **cadenas** ; en passant la souris dessus, tu lis
-  le niveau nécessaire. Le **Marché** ne se construit qu'une fois par ville : après le premier, il devient gris.
+  le niveau nécessaire, ou « Nécessite la recherche … ». Le **Marché** ne se construit qu'une fois par ville : après le premier, il devient gris.
 - Le panneau **Objectifs** a deux onglets : **Partie** (l'objectif final et la prévision) et **Niveau** (les
   objectifs du niveau et combien tu en as remplis). Certains objectifs, comme le bonheur, se comptent à minuit : le
   panneau écrit « atteint : compte à minuit ».
@@ -200,8 +204,10 @@ La mairie grandit avec la ville : **I village**, **II bourg**, **III petite vill
   8 heures pour un parc, 12 pour une centrale solaire, 24 pour un parc éolien, 48 pour une centrale à charbon ou un
   hôpital. Les lignes restent immédiates ; les routes aussi ont leurs chantiers (voir
   [Routes et trafic](#routes-et-trafic)).
-- Les équipes travaillent **de 8 h à 17 h**, tous les jours. La mairie en a **2** : s'il y a plus de chantiers, ils
-  **attendent leur tour** dans une file.
+- Les équipes travaillent sur les bâtiments **de 8 h à 17 h** et sur les routes **la nuit, de 22 h à 6 h**, tous les
+  jours. La mairie en a **2** : s'il y a plus de chantiers, ils **attendent leur tour** dans une file.
+- Une équipe qui a commencé une route la garde jusqu'à la fin : le jour, elle attend la nuit, et pendant ce temps elle
+  ne travaille pas sur les bâtiments.
 - L'**Atelier municipal** (onglet Ville, à partir du niveau II) ajoute **2 équipes** qui partent de là : utile quand
   les chantiers attendent longtemps, ou sont loin de la mairie. Il lui faut du personnel, du courant et une route.
 - Les équipes gagnent de l'**expérience** dans le bâtiment, l'électricité et la mécanique : plus elles travaillent,
@@ -248,8 +254,9 @@ Les bâtiments ont besoin de gens pour les faire tourner.
   rapport à la main-d'œuvre disponible.
 - Les **centrales à charbon**, les **mines de charbon**, les **industries**, les bâtiments de **nourriture**, les
   **hôpitaux**, les **parcs**, les **entrepôts frigorifiques**, les **entrepôts**, les **ateliers municipaux**, les
-  **stations de pompage**, les **centrales à gaz**, les **chaufferies au bois**, les **usines de dessalement** et les
-  **centres de collecte** ont besoin de personnel. Les **centrales solaires**, les **parcs éoliens**, les
+  **stations de pompage**, les **centrales à gaz**, les **chaufferies au bois**, les **usines de dessalement**, les
+  **centres de collecte**, les **écoles** et les **laboratoires** ont besoin de personnel. Certains postes veulent des
+  ouvriers, des techniciens ou des ingénieurs : voir [Éducation](#éducation). Les **centrales solaires**, les **parcs éoliens**, les
   **batteries**, les lignes, les transformateurs, les **puits**, les **châteaux d'eau**, les **prises d'eau du lac** et
   les **décharges** fonctionnent tout seuls.
 - Le panneau **Case** montre combien de postes sont pourvus, par exemple **Personnel : 4/4**, et combien de
@@ -257,12 +264,97 @@ Les bâtiments ont besoin de gens pour les faire tourner.
 - Avec trop peu de personnel, un bâtiment produit moins ; **sans personne, il s'arrête** et affiche le signal
   **« sans personnel »**.
 - Au départ, les travailleurs vont **d'abord à l'énergie et aux transports**, puis **à la nourriture**, puis **aux
-  hôpitaux, à la chaleur et à l'eau**, puis **à l'industrie et aux déchets**, puis **aux mines**, puis **aux quartiers
+  hôpitaux, aux écoles et aux services** (chaleur et eau comprises), puis **à l'industrie, aux laboratoires et aux
+  déchets**, puis **aux mines**, puis **aux quartiers
   et aux parcs**. C'est toi qui changes l'ordre dans le panneau **Travail** : voir
   [Priorités du travail](#priorités-du-travail). Les quartiers fonctionnent même quand leurs services manquent de
   personnel.
 - Le **chômage** coûte cher : ceux qui ne travaillent pas ne paient pas d'impôt sur le revenu et reçoivent une
   allocation de la ville ; s'il est élevé, les habitants sont moins heureux.
+
+### Éducation
+
+- Les travailleurs ont **quatre niveaux** : **non qualifiés**, **ouvriers**, **techniciens** et **ingénieurs**. Un poste
+  est pourvu par une personne du même niveau **ou d'un niveau plus élevé** : un technicien peut faire le travail d'un
+  ouvrier, pas l'inverse.
+- Certains bâtiments veulent du personnel qualifié :
+
+| Bâtiment | Postes qualifiés |
+|---|---|
+| centrale à charbon, scierie, carrière, chaufferie au bois | 1 ouvrier |
+| cimenterie | 2 ouvriers |
+| hôpital, Atelier municipal | 2 techniciens |
+| station de pompage, usine de dessalement | 1 technicien (leur seul poste) |
+| laboratoire, université | 1 technicien et 2 ingénieurs |
+
+- La ville part avec une **petite dotation** : environ un ouvrier sur cinq travailleurs, un technicien sur dix et
+  quelques ingénieurs. Ceux qui arrivent en ville ne sont pas qualifiés : les qualifiés viennent **seulement des
+  écoles**, et si la ville grandit sans écoles, leur part baisse.
+- Les **écoles** (onglet **Services** de la liste) prennent leurs élèves au niveau inférieur et les font monter d'un
+  niveau. Les élèves ne travaillent pas pendant leurs études. Les écoles sont ouvertes de 8 h à 17 h, du lundi au
+  vendredi, et consomment de l'électricité ; sans enseignants, pas de cours.
+
+| École | Forme | Élèves | Enseignants | À partir de | Coût |
+|---|---|---|---|---|---|
+| **École professionnelle** | des ouvriers, à partir des non qualifiés, en 240 heures de cours | 6 | 2 ouvriers | village | 700 et 20 de ciment, 24 heures |
+| **Institut technique** | des techniciens, à partir des ouvriers, en 360 heures de cours | 5 | 2 techniciens | bourg | 1 600 et 40 de ciment, 36 heures |
+| **Université** | des ingénieurs, à partir des techniciens, en 480 heures de cours | 4 | 1 technicien et 2 ingénieurs | petite ville | 3 800, 80 de ciment et 10 de cuivre, 60 heures |
+
+- Former quelqu'un prend **des semaines de jeu** : ouvre les écoles avant de manquer de qualifiés.
+- Les écoles prennent leurs **enseignants avant tous les autres bâtiments**, dans la limite de leurs postes : ainsi une
+  école ne reste pas vide parce que centrales et industries ont pris tous les techniciens.
+- Les qualifiés coûtent plus cher : le **salaire** d'un poste d'ouvrier vaut 1,3 fois le salaire de base, celui de
+  technicien 1,8 fois, celui d'ingénieur 2,5 fois. C'est le poste qui compte, pas la personne : un technicien qui fait
+  un travail d'ouvrier reçoit un salaire d'ouvrier.
+- Où le voir :
+  - dans le panneau **Case**, les postes par niveau ; pour une école, les élèves, les diplômés par mois ou « Pas
+    d'enseignants : pas de cours » ;
+  - dans l'info-bulle des bâtiments de la liste, les postes par niveau et les heures de cours ;
+  - dans le panneau **Travail** et dans l'info-bulle du travail de la barre du haut, les personnes de chaque niveau et
+    combien sont en formation ;
+  - dans les **problèmes en cours** du registre des événements, « Manque de techniciens : N postes vacants » (ou
+    d'ouvriers, ou d'ingénieurs) et les écoles sans enseignants ;
+  - dans l'onglet **Ville** des graphiques, ouvriers, techniciens et ingénieurs heure par heure.
+
+### Recherche
+
+- Le **laboratoire** (onglet **Services**, à partir de bourg) fait avancer la recherche : chaque ingénieur au travail
+  donne **1 point de recherche par heure** à la recherche en cours. Il veut 2 ingénieurs et 1 technicien, consomme
+  1 MW, est ouvert de 8 h à 17 h du lundi au vendredi, se construit en plaine ou en colline et coûte 2 500, 40 de
+  ciment et 10 de cuivre (48 heures). On peut en avoir **deux au plus** par ville : leurs points s'additionnent.
+- Panneau **Recherche** (touche **C** ou le bouton à l'éprouvette en haut ; sur téléphone depuis la feuille **Plus**) :
+  les **15 recherches** en trois colonnes, **Énergie et réseau**, **Ville** et **Industrie et transports**. En haut, la
+  recherche en cours avec sa barre, les points par jour et les jours restants, et la file.
+- **Une recherche à la fois** : les autres vont **dans la file** (jusqu'à quatre) et démarrent toutes seules, dans
+  l'ordre. La lancer ou la mettre en file coûte tout de suite un peu d'argent, de 300 à 1 000 ; le vrai prix, ce sont
+  les points, de 100 à 400, soit d'une à quelques semaines avec un laboratoire. Il faut au moins un laboratoire.
+- Certaines recherches veulent la mairie au niveau II ou III, ou une autre recherche avant : elles restent visibles
+  avec le **cadenas** et le motif.
+
+| Colonne | Recherche | Effet |
+|---|---|---|
+| Énergie et réseau | **Panneaux efficaces**, puis **Panneaux avancés** | centrales solaires : +10 % de production chacune |
+| Énergie et réseau | **Éoliennes plus hautes** | parcs éoliens : +10 % de production |
+| Énergie et réseau | **Batteries plus grandes** | batteries : +25 % de capacité |
+| Énergie et réseau | **Chaudières efficaces** | centrales à charbon et à gaz : moins de combustible pour la même énergie |
+| Énergie et réseau | **Stockage par pompage** (après Batteries plus grandes) | débloque la station de pompage |
+| Énergie et réseau | **Haute tension** | débloque les lignes de niveau III |
+| Ville | **Isolation des maisons** | quartiers : −15 % de besoin de chaleur |
+| Ville | **Médecine préventive** | −20 % de maladies |
+| Ville | **Dessalement** | débloque l'usine de dessalement |
+| Ville | **Recyclage** | −20 % de déchets produits |
+| Industrie et transports | **Prospection** | montre la réserve de charbon et de pierre avant de construire la mine ou la carrière |
+| Industrie et transports | **Extraction profonde** (après Prospection) | mines et carrières construites ensuite : +30 % de réserve |
+| Industrie et transports | **Logistique** | camions : +20 % de chargement |
+| Industrie et transports | **Avenues** | débloque l'avenue |
+
+- Les améliorations valent pour **tous** les bâtiments de ce type, même ceux déjà construits.
+- Dans la liste, les bâtiments encore à rechercher ont le cadenas et « Nécessite la recherche … » ; les info-bulles
+  d'**Améliorer la route** et d'**Améliorer la ligne** disent aussi quelle recherche il faut.
+- Dans le panneau **Case** du laboratoire : les points par jour et les ingénieurs présents. Dans le registre des
+  événements « Recherche lancée » et « Recherche terminée », avec un avis au-dessus de la carte ; parmi les problèmes
+  en cours, un laboratoire sans ingénieurs et « Laboratoires à l'arrêt : aucune recherche en cours ». L'onglet
+  **Ville** des graphiques montre les points de recherche.
 
 ### Horaires et équipes
 
@@ -271,7 +363,7 @@ Chaque bâtiment avec du personnel a ses propres horaires, affichés dans le pan
 | Horaire | Bâtiments | Personnes par poste |
 |---|---|---|
 | **Toujours ouvert, 3 équipes (6, 14, 22)** | centrales à charbon et à gaz, chaufferies au bois, mines de charbon, hôpitaux, entrepôts frigorifiques, parcs de camions, stations de pompage, usines de dessalement | environ 4 : un poste tenu jour et nuit demande trois équipes plus les jours de repos |
-| **Ouvert 8–17, du lundi au vendredi** | scieries, carrières, cimenteries, entrepôts | 1 |
+| **Ouvert 8–17, du lundi au vendredi** | scieries, carrières, cimenteries, entrepôts, écoles, laboratoires | 1 |
 | **Ouvert 8–17, tous les jours** | fermes, bateaux de pêche, serres, parcs, ateliers municipaux, centres de collecte, les services des quartiers | environ 1,4, pour les jours de repos |
 
 - Une centrale à charbon avec tous ses postes pourvus emploie environ **17 personnes** : prévois tes quartiers en
@@ -322,7 +414,8 @@ blé, et passent au rouge quand elles s'épuisent.
 
 ### Salaires, ménages et factures
 
-- La ville paie un **salaire** pour chaque poste occupé, un peu plus pour les équipes de nuit.
+- La ville paie un **salaire** pour chaque poste occupé, un peu plus pour les équipes de nuit et pour les postes
+  qualifiés (voir [Éducation](#éducation)).
 - Le personnel prend de l'**expérience** : ceux qui restent au même poste produisent jusqu'à **15 %** de plus, mais
   gagnent aussi plus. Quand le personnel change, l'expérience baisse : garder ses travailleurs est payant. Le
   panneau Case montre l'expérience et les salaires de chaque bâtiment.
@@ -384,7 +477,7 @@ blé, et passent au rouge quand elles s'épuisent.
 | **Puits** | 3 par heure, un peu moins en été | plaine, colline | village | 350 et 5 de ciment, 8 heures |
 | **Château d'eau** | garde jusqu'à 60, rayon de 4 cases | plaine, colline | bourg | 500 et 20 de ciment, 12 heures |
 | **Prise d'eau du lac** | 8 par heure, avec peu d'énergie | à côté d'un lac | bourg | 900 et 15 de ciment, 16 heures |
-| **Usine de dessalement** | 6 par heure en toute saison, beaucoup d'énergie, 1 poste de travail | côte | petite ville | 2 200, 40 de ciment et 5 de cuivre, 40 heures |
+| **Usine de dessalement** | 6 par heure en toute saison, beaucoup d'énergie, 1 technicien | côte | petite ville, avec la recherche Dessalement | 2 200, 40 de ciment et 5 de cuivre, 40 heures |
 
 - Le **château d'eau** donne son eau aux maisons à 4 cases au plus. Il est rempli par les pompes qui l'ont dans leur
   rayon, jamais par un autre château d'eau : placé au bord du rayon d'un puits, il porte l'eau un pas plus loin. Le
@@ -460,15 +553,17 @@ entier.
 - Outil **Route** (touche **R**, ou le premier bouton de la liste) : clique ou fais glisser pour poser des **chemins
   de terre**. Une route peut passer sous une ligne électrique, mais pas sous d'autres bâtiments.
 - Outil **Améliorer la route** (touche **M**) : **chemin de terre → route goudronnée** (à partir du niveau II)
-  **→ avenue** (à partir du niveau III). Chaque niveau
-  absorbe plus de trafic et va plus vite, mais coûte du ciment.
+  **→ avenue** (à partir du niveau III, après la recherche **Avenues**). Chaque niveau absorbe plus de trafic et va
+  plus vite, mais coûte du ciment.
 - **Les routes se construisent en chantier** : tu paies tout de suite, puis des cônes apparaissent sur la case et une
-  **équipe** y travaille **1 heure** (chemin de terre), **2 heures** (route goudronnée) ou **4 heures** (avenue), de
-  8 h à 17 h. Bâtiments et routes attendent les équipes dans la même file, dans l'ordre où tu les as ouverts ; les
-  outils Route et Améliorer la route montrent les heures à côté du coût.
-- Pendant une **amélioration**, la route est **fermée** : pas de trafic, et les bâtiments qui ne donnaient que sur
-  elle restent sans route jusqu'à la fin du chantier. Mieux vaut améliorer quand les équipes sont libres et qu'une
-  autre route permet de passer.
+  **équipe** y travaille **1 heure** (chemin de terre), **2 heures** (route goudronnée) ou **4 heures** (avenue),
+  **la nuit, de 22 h à 6 h**, pour ne pas bloquer le travail de jour. Bâtiments et routes attendent les équipes dans la
+  même file, dans l'ordre où tu les as ouverts ; les outils Route et Améliorer la route montrent les heures à côté du
+  coût.
+- Pendant une **amélioration**, le jour, on passe sur l'ancienne route, à son ancien niveau. La case n'est **fermée**
+  que pendant les heures où l'équipe y travaille : pas de trafic, et les marchandises ne passent pas. Ceux qui perdent
+  l'accès seulement à cause d'un chantier de route **ne perdent ni leur poste ni leur expérience**. Une route neuve, en
+  revanche, ne sert qu'une fois terminée.
 - **Navetteurs** : les travailleurs vont des quartiers au travail quand leur horaire commence et rentrent chez eux
   quand il finit : vers 8 h et 17 h pour la plupart des bâtiments, à 6 h, 14 h et 22 h pour les équipes des bâtiments
   toujours ouverts. Le week-end, les industries sont fermées et les routes plus calmes. Si les routes sont pleines,
@@ -524,7 +619,8 @@ entier.
   **mairie** ou un **transformateur** (à construire depuis la liste). Plus la centrale est loin, plus elle perd ; le
   panneau Case indique combien.
 - Outil **Améliorer la ligne** (touche **L**) : les lignes passent du niveau **I** au **II** et au **III** et
-  perdent moins, mais coûtent du **cuivre**, qui s'achète à l'extérieur et arrive par la route nationale.
+  perdent moins, mais coûtent du **cuivre**, qui s'achète à l'extérieur et arrive par la route nationale. Le niveau
+  **III** demande la recherche **Haute tension**.
 - Le graphique **Énergie** en bas a une barre pour les pertes.
 
 ### Mines et lacs
@@ -536,7 +632,8 @@ entier.
   - rafraîchit les **centrales à charbon** voisines, qui produisent un peu plus ;
   - fait plaisir aux **quartiers** voisins, comme un parc ;
   - accueille des **bateaux de pêche** ;
-  - permet la **station de pompage**, une grande batterie qui ne se construit qu'à côté d'un lac.
+  - permet la **station de pompage**, une grande batterie qui ne se construit qu'à côté d'un lac (après la recherche
+    **Stockage par pompage**).
 
 ### Noms
 
@@ -549,7 +646,8 @@ entier.
 - La **cloche** en haut compte les nouveaux événements ; elle devient rouge quand l'un d'eux est grave.
 - Le panneau **Événements** (touche **E** ou la cloche) montre en haut les **problèmes en cours** : dette, bâtiments
   non reliés, sans personnel ou sans route, dépôts pleins, mines presque épuisées, nourriture importée, maisons sans
-  eau ou hors du rayon, puits à la nappe polluée, décharges pleines, déchets dans les rues. En dessous,
+  eau ou hors du rayon, puits à la nappe polluée, décharges pleines, déchets dans les rues, qualifiés qui manquent,
+  écoles sans enseignants, laboratoires sans ingénieurs ou sans recherche à faire. En dessous,
   l'**historique** de ce qui s'est passé, avec des filtres par type.
 - Un clic sur une ligne centre la carte sur l'endroit et ouvre le panneau Case.
 
@@ -583,7 +681,7 @@ entier.
 ### Priorités du travail
 
 - Panneau **Travail** (touche **P** ou le bouton au casque en haut) : les six catégories du travail (**Énergie et
-  transport**, **Nourriture**, **Hôpitaux, chaleur et eau**, **Industrie et déchets**, **Mines**, **Quartiers et
+  transport**, **Nourriture**, **Hôpitaux, écoles, services**, **Industrie et déchets**, **Mines**, **Quartiers et
   parcs**), avec les postes pourvus de chacune. Les travailleurs vont d'abord aux catégories du haut : s'ils ne
   suffisent pas, les dernières restent sans personnel.
 - Avec les **flèches**, tu montes ou descends une catégorie ; **Rétablir** revient à l'ordre de départ.
@@ -607,7 +705,7 @@ en passant la souris sur une colonne, tu lis les valeurs exactes de cette heure-
 - **Matériaux** : ce qui est produit et consommé pour chaque matériau, et le stock ; le matériau se choisit avec
   les boutons à côté du graphique.
 - **Ville** : nourriture produite et nourriture mangée, les réserves de nourriture, le bonheur et la santé, la
-  chaleur demandée et la chaleur fournie.
+  chaleur demandée et la chaleur fournie, les ouvriers, les techniciens et les ingénieurs, les points de recherche.
 - **Transports** : personnes qui vont au travail et qui rentrent à la maison, camions en route et charge des routes.
 - **Services** : eau demandée et eau fournie, électricité des pompes, déchets dans les rues.
 - **Objectifs** : habitants et pollution depuis le début de la partie, la ligne de l'objectif et la prévision en
@@ -623,7 +721,7 @@ t'arrêtant sur un bâtiment de la carte, tu vois son état et combien d'énergi
 
 | Commande | Ce qu'elle fait |
 |---|---|
-| Touches **1–9** et **0** | Choisir quoi construire : ligne électrique, mine de charbon, centrale à charbon, centrale solaire, parc éolien, batterie, quartier, ferme, bateau de pêche, serre. Les autres bâtiments (entrepôt frigorifique, parc, hôpital, industries, entrepôts, parc de camions, transformateur, station de pompage, Marché, Atelier municipal, eau et déchets) sont dans la liste de gauche, en sept onglets : Énergie, Réseau, Transports, Ville, Services, Nourriture, Industrie |
+| Touches **1–9** et **0** | Choisir quoi construire : ligne électrique, mine de charbon, centrale à charbon, centrale solaire, parc éolien, batterie, quartier, ferme, bateau de pêche, serre. Les autres bâtiments (entrepôt frigorifique, parc, hôpital, industries, entrepôts, parc de camions, transformateur, station de pompage, Marché, Atelier municipal, eau et déchets, écoles, laboratoire) sont dans la liste de gauche, en sept onglets : Énergie, Réseau, Transports, Ville, Services, Nourriture, Industrie |
 | **Clic gauche** | Pose le bâtiment choisi. Sans choix, sélectionne une case et affiche ses détails |
 | **Clic droit** (sur tablette : appui long) | Avec un bâtiment choisi, annule le choix. Sans choix, demande confirmation pour démolir (la moitié du coût est remboursée) |
 | **Échap** | Annule le choix ou éteint la vue de la carte ; s'il n'y a rien à annuler, ouvre le **menu de pause** (Reprendre, Sauvegarder sous…, Sauvegarde rapide, Charger une partie, Sauvegarder et quitter vers le menu, Nouvelle partie, Paramètres) |
@@ -648,6 +746,7 @@ t'arrêtant sur un bâtiment de la carte, tu vois son état et combien d'énergi
 | **K** ou le bouton à la balance (en haut) | Panneau du Marché : acheter et vendre matériaux et nourriture |
 | **U** ou le bouton au robinet (en haut) | Panneau Eau et déchets : eau, pompes, collecte et décharges |
 | **P** ou le bouton au casque (en haut) | Panneau Travail : dans quel ordre les travailleurs vont aux bâtiments |
+| **C** ou le bouton à l'éprouvette (en haut) | Panneau Recherche : la recherche en cours, la file et les 15 recherches |
 | Bouton **Renommer** (dans le panneau Case) | Renomme une rue, un quartier, un hôpital ou un parc |
 | Bouton **Démolir** (icône dans le panneau Case) | Démolit le bâtiment ou le chantier sélectionné (la moitié du coût est remboursée) |
 | Bouton **Améliorer** (icône dans le panneau Case de la mairie) | Fait passer la mairie au niveau suivant, quand les objectifs du niveau sont remplis |
@@ -689,7 +788,7 @@ Sur un téléphone tenu **à l'horizontale**, le jeu utilise une disposition fai
   avec la description et le bouton **Construire** ;
 - les panneaux (Case, Météo, Objectifs, graphiques et les autres) montent depuis le bas ; on lit les valeurs du
   graphique en touchant une colonne ;
-- **Eau et déchets** et **Travail** s'ouvrent depuis la feuille **Plus** ; le bouton des vues est sur la carte, en haut
+- **Eau et déchets**, **Travail** et **Recherche** s'ouvrent depuis la feuille **Plus** ; le bouton des vues est sur la carte, en haut
   à gauche ;
 - chaque feuille se ferme avec la **×** ; un **appui long** sur une icône ou une ligne montre l'explication qui, sur
   ordinateur, est dans l'infobulle.
@@ -784,6 +883,11 @@ l'ordinateur.
     déchets dans les rues augmentent.
 22. S'il manque des travailleurs, ouvre le panneau **Travail** (P) : mets en haut ce qui compte le plus, ou
     **suspends** une industrie pendant quelques jours.
+23. Ouvre tôt une **école professionnelle**, et au bourg un **institut technique** : former des ouvriers et des
+    techniciens prend des semaines, et les qualifiés du départ ne suffisent pas à une ville qui grandit.
+24. Au bourg, construis un **laboratoire** et ouvre le panneau **Recherche** (C) : mets quelques recherches en file pour
+    que les laboratoires ne restent jamais à l'arrêt. Les laboratoires veulent des ingénieurs, et à partir de la petite
+    ville l'université les forme.
 
 ## Sauvegardes
 
@@ -862,6 +966,11 @@ poser les puits. Une sauvegarde de la 0.13.0 ne s'ouvre pas dans les versions pr
 chargent avec toutes les routes déjà terminées. Une sauvegarde de la 0.14.0 ne s'ouvre pas dans les versions
 précédentes.
 
+**Depuis la 0.15.0**, le format change de nouveau : éducation et recherche. Les sauvegardes des versions précédentes se
+chargent : les recherches de ce que tu as déjà construit (avenues, stations de pompage, usines de dessalement, lignes de
+niveau III) comptent comme faites, tu ne perds donc rien. Une sauvegarde de la 0.15.0 ne s'ouvre pas dans les versions
+précédentes.
+
 Les sauvegardes d'une version alpha pourraient ne pas fonctionner avec la suivante : le
 [changelog](CHANGELOG.md) le dit quand cela arrive.
 
@@ -869,9 +978,11 @@ Les sauvegardes d'une version alpha pourraient ne pas fonctionner avec la suivan
 
 Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent changer.
 
-- **Éducation** : des écoles, et des travailleurs qualifiés pour les bâtiments les plus difficiles.
-- **Recherche** : des technologies à découvrir qui débloquent de nouveaux bâtiments, comme l'extraction du pétrole et
-  du gaz.
+- **Niveaux des bâtiments** : centrales solaires, parcs éoliens, centrales et industries qui montent de niveau et
+  produisent plus.
+- **Pétrole et raffinerie** : des gisements de pétrole et de gaz à exploiter, et une raffinerie.
+- **Transition énergétique** : une recherche qui aide à laisser derrière soi le charbon et le gaz, avec des
+  technologies comme les pompes à chaleur.
 - **Usure et réparations** : les bâtiments s'usent et les équipes les réparent avec tes matériaux ; puis grèves et
   urgences, pour qui les choisit.
 - **Nouvelles cartes** : des cartes de tailles différentes, une carte différente à chaque partie, des rivières et des
@@ -883,6 +994,7 @@ Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent chang
 
 ## Problèmes connus
 
+- Les parties sauvegardées avec la **0.14 ou avant** se chargent **sans travailleurs qualifiés** (ouvriers, techniciens, ingénieurs) : les écoles et le laboratoire restent sans personnel. Pour profiter de l'éducation et de la recherche, mieux vaut commencer une nouvelle partie ; la correction arrive dans la prochaine version.
 - Les versions **Windows** et **macOS** n'ont pas encore été testées sur de vrais ordinateurs : si quelque chose ne
   va pas, [signale-le](#signaler-un-problème-ou-une-idée).
 - La version **Android** s'installe à la main, en dehors du Play Store.
@@ -891,6 +1003,8 @@ Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent chang
   [signale-le](#signaler-un-problème-ou-une-idée).
 - Dans la version **web**, les sauvegardes sont dans le navigateur : si tu effaces les données du site, tu les
   perds.
+- Sur **Android**, certaines aides citent encore des touches de l'ordinateur, comme Espace ou F5.
+- Sur **téléphone**, dans les tuiles des bâtiments bloqués, le cadenas cache un chiffre du coût.
 - C'est une **alpha** : l'équilibre du jeu (coûts, production, croissance, trafic) change encore d'une version à
   l'autre. Les industries produisent beaucoup en peu d'heures : si leurs dépôts se remplissent, construis tôt un
   parc de camions.

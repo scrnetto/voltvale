@@ -20,7 +20,8 @@
 
 **You run the power grid of a growing town.** Every hour the town needs energy: a little at night, a lot in the
 evening. Build power plants, solar farms, wind farms and batteries, connect everything with power lines and
-roads, find people to work in them, shift after shift, feed everyone, keep their homes warm in winter, bring water to
+roads, find people to work in them, shift after shift, train skilled workers, technicians and engineers in your
+schools, research new technologies, feed everyone, keep their homes warm in winter, bring water to
 their homes and clear the waste from the streets, move freight and materials by truck without jamming the traffic, and grow your village to **400 residents within two game years**, without constant blackouts, without debt
 and without choking it with pollution.
 
@@ -141,6 +142,9 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
   are unhappy and get sick. See [Water](#water).
 - **Waste**: it has to be collected and taken to a landfill or out of town; waste in the streets makes the town less
   happy. See [Waste](#waste).
+- **Education and research**: some buildings need skilled workers, technicians or engineers, who only come from
+  schools; research labs unlock new buildings and improve the ones you have. See [Education](#education) and
+  [Research](#research).
 
 ### New game
 
@@ -170,13 +174,13 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 
 | Level | Buildings |
 |---|---|
-| **I village** | power lines, dirt roads, districts, solar farms, wind farms, coal power plants and mines, batteries, farms, parks, wells, waste collection centres, landfills |
-| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes; level II water sources |
-| **III town** | avenues, cement works, transformers, hospitals, pumped storage, desalination plants; level III water sources |
+| **I village** | power lines, dirt roads, districts, solar farms, wind farms, coal power plants and mines, batteries, farms, parks, wells, waste collection centres, landfills, vocational schools |
+| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs; level II water sources |
+| **III town** | cement works, transformers, hospitals, universities; level III water sources. With research: avenues, pumped storage, desalination plants and level III power lines (see [Research](#research)) |
 | **IV city** | nothing new for now, except that the town hall's well reaches further: it's there for the buildings of upcoming updates |
 
 - In the list, buildings that are still locked are greyed out with a **padlock**; hover over them to see the level
-  they need. The **Market** can be built only once per town: after the first one it turns grey.
+  they need, or «Requires the research …». The **Market** can be built only once per town: after the first one it turns grey.
 - The **Goals** panel has two tabs: **Game** (the final goal and the forecast) and **Level** (the goals of the level
   and how many you've completed). Some goals, such as happiness, are counted at midnight: the panel says «reached:
   counts at midnight».
@@ -189,8 +193,10 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 - Every building has its own **build time**, shown in the list and in the tooltip next to the cost: for example 8
   hours for a park, 12 for a solar farm, 24 for a wind farm, 48 for a coal power plant or a hospital. Power lines
   are still instant; roads have their construction sites too (see [Roads and traffic](#roads-and-traffic)).
-- Crews work **from 8 to 17**, every day. The town hall has **2**: if there are more sites, they **queue up** and wait
-  for a free crew.
+- Crews work on buildings **from 8 to 17** and on roads **at night, from 22 to 6**, every day. The town hall has
+  **2**: if there are more sites, they **queue up** and wait for a free crew.
+- A crew that has started a road keeps it until it's finished: by day it waits for the night, and meanwhile it doesn't
+  work on buildings.
 - The **Workshop** (Town tab, from level II) adds **2 crews** that set off from there: worth it when sites wait a long
   time in the queue, or are far from the town hall. It needs staff, power and a road.
 - Crews gain **experience** in building, electrical and mechanical work: the more they work, the faster they get, up
@@ -235,18 +241,100 @@ Buildings need people to run them.
   workforce.
 - **Coal power plants**, **coal mines**, **industries**, the **food** buildings, **hospitals**, **parks**, **cold
   stores**, **depots**, **Workshops**, **pumped storage**, **gas power plants**, **wood-fired heating plants**,
-  **desalination plants** and **waste collection centres** need staff. **Solar farms**, **wind farms**, **batteries**,
+  **desalination plants**, **waste collection centres**, **schools** and **research labs** need staff. Some jobs need
+  skilled workers, technicians or engineers: see [Education](#education). **Solar farms**, **wind farms**, **batteries**,
   power lines, transformers, **wells**, **water towers**, **lake intakes** and **landfills** run by themselves.
 - The **Tile** panel shows how many jobs are filled, for example **Staff: 4/4**, and how many people that takes,
   shifts included.
 - With too few staff a building produces less; **with no staff at all it stops** and shows the **«no staff»**
   signal.
-- At the start, workers go **to energy and transport first**, then **to food**, then **to hospitals, heat and
-  water**, then **to industry and waste**, then **to the mines**, then **to districts and parks**. You can change the
+- At the start, workers go **to energy and transport first**, then **to food**, then **to hospitals, schools and
+  services** (heat and water included), then **to industry, research labs and waste**, then **to the mines**, then **to districts and parks**. You can change the
   order in the **Work** panel: see [Work priorities](#work-priorities). Districts keep working even when their
   services are short of staff.
 - **Unemployment** costs money: people without a job pay no income tax and get unemployment benefit from the town;
   if it's high, residents are less happy.
+
+### Education
+
+- Workers have **four levels**: **unskilled**, **skilled workers**, **technicians** and **engineers**. A job can be
+  filled by someone of the same level **or a higher one**: a technician can do a skilled worker's job, not the other
+  way round.
+- Some buildings need qualified staff:
+
+| Building | Qualified jobs |
+|---|---|
+| coal power plant, sawmill, quarry, wood-fired heating plant | 1 skilled worker |
+| cement works | 2 skilled workers |
+| hospital, Workshop | 2 technicians |
+| pumped storage, desalination plant | 1 technician (their only job) |
+| research lab, university | 1 technician and 2 engineers |
+
+- The town starts with a **small pool**: about one skilled worker in five, one technician in ten and a few engineers.
+  Newcomers are unskilled: qualified workers come **only from schools**, and if the town grows without schools their
+  share shrinks.
+- **Schools** (**Utilities** tab of the list) take students from the level below and raise them by one. Students don't
+  work while they study. Schools are open from 8 to 17, Monday to Friday, and use power; without teachers there are no
+  lessons.
+
+| School | Trains | Students | Teachers | From | Cost |
+|---|---|---|---|---|---|
+| **Vocational school** | skilled workers, from unskilled, in 240 hours of lessons | 6 | 2 skilled workers | village | 700 and 20 cement, 24 hours |
+| **Technical college** | technicians, from skilled workers, in 360 hours of lessons | 5 | 2 technicians | small town | 1,600 and 40 cement, 36 hours |
+| **University** | engineers, from technicians, in 480 hours of lessons | 4 | 1 technician and 2 engineers | town | 3,800, 80 cement and 10 copper, 60 hours |
+
+- Training takes **weeks of game time**: open schools before you run short of qualified workers.
+- Schools take their **teachers before any other building**, up to their jobs: a school never stays empty because power
+  plants and industries took all the technicians.
+- Qualified workers cost more: the **wage** of a skilled worker's job is 1.3 times the base, a technician's 1.8 times,
+  an engineer's 2.5 times. The job counts, not the person: a technician doing a skilled worker's job gets that wage.
+- Where to see it:
+  - in the **Tile** panel, the jobs by level; for a school the students, the graduates per month or «No teachers: no
+    lessons»;
+  - in the tooltip of the buildings in the list, the jobs by level and the hours of lessons;
+  - in the **Work** panel and in the work tooltip of the top bar, the people of each level and how many are in school;
+  - in the **current problems** of the event log, «Not enough technicians: N jobs unfilled» (or skilled workers, or
+    engineers) and schools with no teachers;
+  - in the **Town** tab of the charts, skilled workers, technicians and engineers hour by hour.
+
+### Research
+
+- The **research lab** (**Utilities** tab, from small town) drives research: every engineer at work adds **1 research
+  point per hour** to the current research. It needs 2 engineers and 1 technician, uses 1 MW, is open from 8 to 17
+  Monday to Friday, is built on plains or hills and costs 2,500, 40 cement and 10 copper (48 hours). You can have **up
+  to two** per town: their points add up.
+- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **15
+  researches** in three columns, **Energy and grid**, **Town** and **Industry and transport**. At the top, the current
+  research with its bar, the points per day and the days left, and the queue.
+- **One research at a time**: the others go **in the queue** (up to four) and start by themselves, in order. Starting
+  or queueing one costs a little money straight away, from 300 to 1,000; the real price is the points, from 100 to 400,
+  that is from one to a few weeks with one lab. You need at least one lab.
+- Some researches need the town hall at level II or III, or another research first: they stay visible with a
+  **padlock** and the reason.
+
+| Column | Research | What it does |
+|---|---|---|
+| Energy and grid | **Efficient panels**, then **Advanced panels** | solar farms: +10% output each |
+| Energy and grid | **Taller turbines** | wind farms: +10% output |
+| Energy and grid | **Bigger batteries** | batteries: +25% capacity |
+| Energy and grid | **Efficient boilers** | coal and gas power plants: less fuel for the same energy |
+| Energy and grid | **Pumped storage** (after Bigger batteries) | unlocks pumped storage |
+| Energy and grid | **High voltage** | unlocks level III power lines |
+| Town | **Home insulation** | districts: −15% heat demand |
+| Town | **Preventive medicine** | −20% illness |
+| Town | **Desalination** | unlocks the desalination plant |
+| Town | **Recycling** | −20% waste produced |
+| Industry and transport | **Prospecting** | shows the coal and stone reserve before you build the mine or quarry |
+| Industry and transport | **Deep mining** (after Prospecting) | mines and quarries built afterwards: +30% reserve |
+| Industry and transport | **Logistics** | trucks: +20% load |
+| Industry and transport | **Avenues** | unlocks the avenue |
+
+- Improvements apply to **every** building of that kind, including those already built.
+- In the list, buildings still to be researched have a padlock and «Requires the research …»; the **Upgrade road** and
+  **Upgrade line** tooltips also say which research is needed.
+- In the research lab's **Tile** panel: the points per day and the engineers at work. In the event log «Research
+  started» and «Research complete», with a notice above the map; among the current problems, a lab with no engineers
+  and «Labs idle: no research in progress». The **Town** tab of the charts shows the research points.
 
 ### Working hours and shifts
 
@@ -255,7 +343,7 @@ Every building with staff has its own working hours, shown in the **Tile** panel
 | Hours | Buildings | People per job |
 |---|---|---|
 | **Always open, 3 shifts (6, 14, 22)** | coal and gas power plants, wood-fired heating plants, coal mines, hospitals, cold stores, truck depots, pumped storage, desalination plants | about 4: one job covered day and night takes three shifts plus rest days |
-| **Open 8–17, Monday to Friday** | sawmills, quarries, cement works, depots | 1 |
+| **Open 8–17, Monday to Friday** | sawmills, quarries, cement works, depots, schools, research labs | 1 |
 | **Open 8–17, every day** | farms, fishing boats, greenhouses, parks, Workshops, waste collection centres, the services of the districts | about 1.4, for the days off |
 
 - A coal power plant with all its jobs filled employs about **17 people**: plan your districts accordingly.
@@ -300,7 +388,8 @@ running low.
 
 ### Wages, households and bills
 
-- The town pays a **wage** for every job that's filled, a little more for night shifts.
+- The town pays a **wage** for every job that's filled, a little more for night shifts and for qualified jobs (see
+  [Education](#education)).
 - Staff gain **experience**: people who stay in the same job produce up to **15%** more, but they also earn more.
   When the staff change, experience drops: keeping your workers pays off. The Tile panel shows the experience and
   wages of every building.
@@ -357,7 +446,7 @@ running low.
 | **Well** | 3 per hour, a little less in summer | plains, hills | village | 350 and 5 cement, 8 hours |
 | **Water tower** | holds up to 60, range 4 tiles | plains, hills | small town | 500 and 20 cement, 12 hours |
 | **Lake intake** | 8 per hour, with little energy | next to a lake | small town | 900 and 15 cement, 16 hours |
-| **Desalination plant** | 6 per hour in every season, a lot of energy, 1 job | coast | town | 2,200, 40 cement and 5 copper, 40 hours |
+| **Desalination plant** | 6 per hour in every season, a lot of energy, 1 technician | coast | town, with the Desalination research | 2,200, 40 cement and 5 copper, 40 hours |
 
 - A **water tower** gives its water to the homes within 4 tiles. It's filled by the pumps that have it within their
   range, never by another tower: placed at the edge of a well's range, it takes water one step further. The Tile
@@ -424,15 +513,15 @@ under the price, with small icons; hover over the button to read them in full.
   highway.
 - **Road** tool (**R** key, or the first button of the list): click or drag to lay **dirt roads**. A road can run
   under a power line, but not under other buildings.
-- **Upgrade road** tool (**M** key): **dirt road → paved road** (from level II) **→ avenue** (from level III).
-  Each level carries more traffic and is
-  faster, but costs cement.
+- **Upgrade road** tool (**M** key): **dirt road → paved road** (from level II) **→ avenue** (from level III, after
+  the **Avenues** research). Each level carries more traffic and is faster, but costs cement.
 - **Roads are built as construction sites**: you pay straight away, then cones appear on the tile and a **crew**
-  works on it for **1 hour** (dirt road), **2 hours** (paved road) or **4 hours** (avenue), from 8 to 17. Buildings
-  and roads wait for the crews in the same queue, in the order you started them; the Road and Upgrade road tools
-  show the hours next to the cost.
-- During an **upgrade** the road is **closed**: no traffic, and buildings that only faced that road are left
-  without one until the work is finished. Upgrade when the crews are free and there's another road to get through.
+  works on it for **1 hour** (dirt road), **2 hours** (paved road) or **4 hours** (avenue), **at night, from 22 to 6**,
+  so daytime work isn't held up. Buildings and roads wait for the crews in the same queue, in the order you started
+  them; the Road and Upgrade road tools show the hours next to the cost.
+- During an **upgrade**, by day traffic uses the old road at its old level. The tile is **closed** only in the hours
+  the crew is working on it: no traffic, and no freight gets through. People cut off only by roadworks **keep their
+  job and their experience**. A new road, on the other hand, can only be used once it's finished.
 - **Commuters**: workers travel from the districts to work when their hours start and go home when they end:
   around 8 and 17 for most buildings, and at 6, 14 and 22 for the shifts of buildings that are always open. At the
   weekend industries are closed and the roads are quieter. If the roads are full, everyone slows down: late workers produce less, and the previous day's delays cost **happiness**
@@ -481,7 +570,8 @@ under the price, with small icons; hover over the button to read them in full.
 - A power plant's energy is partly lost along the lines on the way to the nearest **node**: the **town hall** or a
   **transformer** (built from the list). The farther the plant, the more it loses; the Tile panel shows how much.
 - **Upgrade line** tool (**L** key): lines go from level **I** to **II** and **III** and lose less, but cost
-  **copper**, which is bought from outside and arrives through the highway.
+  **copper**, which is bought from outside and arrives through the highway. Level **III** needs the **High voltage**
+  research.
 - The **Energy** chart at the bottom has a bar for losses.
 
 ### Mines and lakes
@@ -493,7 +583,8 @@ under the price, with small icons; hover over the button to read them in full.
   - cools nearby **coal power plants**, which produce a little more;
   - pleases the **districts** next to it, like a park;
   - can host **fishing boats**;
-  - allows **pumped storage**, a big battery that can only be built next to a lake.
+  - allows **pumped storage**, a big battery that can only be built next to a lake (after the **Pumped storage**
+    research).
 
 ### Names
 
@@ -506,7 +597,8 @@ under the price, with small icons; hover over the button to read them in full.
 - The **bell** at the top counts new events; it turns red when one is serious.
 - The **Events** panel (**E** key or the bell) shows the **current problems** at the top: debt, buildings that are
   not connected or have no staff or no road, full yards, mines running out, imported food, homes without water or out
-  of range, wells with polluted groundwater, full landfills, waste in the streets. Below is the **log** of
+  of range, wells with polluted groundwater, full landfills, waste in the streets, missing qualified workers, schools
+  with no teachers, labs with no engineers or nothing to research. Below is the **log** of
   what happened, with filters by type.
 - Click a line to centre the map on the spot and open the Tile panel.
 
@@ -540,7 +632,7 @@ under the price, with small icons; hover over the button to read them in full.
 ### Work priorities
 
 - **Work** panel (**P** key or the hard-hat button at the top): the six work categories (**Energy and transport**,
-  **Food**, **Hospitals, heat and water**, **Industry and waste**, **Mines**, **Districts and parks**), with the jobs
+  **Food**, **Hospitals, schools, services**, **Industry and waste**, **Mines**, **Districts and parks**), with the jobs
   filled in each. Workers go to the categories at the top first: if there aren't enough, the last ones go without
   staff.
 - Use the **arrows** to move a category up or down; **Reset** goes back to the starting order.
@@ -561,7 +653,8 @@ over a column to read the exact values of that hour.
 - **Money**: income above zero, spending below, and the balance, with sales and purchases at the Market, the gas
   bought, the water bills and the waste charge.
 - **Materials**: how much of each material is produced and used, and the stock; pick the material with the buttons next to the chart.
-- **Town**: food produced and food eaten, the food stock, happiness and health, heat needed and heat supplied.
+- **Town**: food produced and food eaten, the food stock, happiness and health, heat needed and heat supplied,
+  skilled workers, technicians and engineers, research points.
 - **Transport**: people going to work and going home, trucks on the road, and how loaded the roads are.
 - **Utilities**: water needed and water supplied, energy used by the pumps, waste in the streets.
 - **Goals**: residents and pollution since the start of the game, the goal line and the forecast as a dashed line
@@ -576,7 +669,7 @@ and how much energy it produces or uses.
 
 | Control | What it does |
 |---|---|
-| Keys **1–9** and **0** | Pick what to build: Power line, Coal mine, Coal power plant, Solar farm, Wind farm, Battery, District, Farm, Fishing boat, Greenhouse. The other buildings (cold store, park, hospital, industries, depots, transformer, pumped storage, Market, Workshop, water and waste) are in the list on the left, in seven tabs: Energy, Grid, Transport, Town, Utilities, Food, Industry |
+| Keys **1–9** and **0** | Pick what to build: Power line, Coal mine, Coal power plant, Solar farm, Wind farm, Battery, District, Farm, Fishing boat, Greenhouse. The other buildings (cold store, park, hospital, industries, depots, transformer, pumped storage, Market, Workshop, water and waste, schools, research lab) are in the list on the left, in seven tabs: Energy, Grid, Transport, Town, Utilities, Food, Industry |
 | **Left click** | Places the chosen building. With nothing chosen, selects a tile and shows its details |
 | **Right click** (on a tablet: long press) | With a building chosen, cancels the choice. With nothing chosen, asks to confirm demolition (half the cost refunded) |
 | **Esc** | Cancels the choice or switches off the map view; if there's nothing to cancel, opens the **pause menu** (Resume, Save as…, Quick save, Load game, Save and quit to menu, New game, Settings) |
@@ -601,6 +694,7 @@ and how much energy it produces or uses.
 | **K** or the scales button (at the top) | Market panel: buy and sell materials and food |
 | **U** or the tap button (at the top) | Water and waste panel: water, pumps, collection and landfills |
 | **P** or the hard-hat button (at the top) | Work panel: the order in which workers go to buildings |
+| **C** or the test-tube button (at the top) | Research panel: the current research, the queue and the 15 researches |
 | **Rename** button (in the Tile panel) | Renames a street, district, hospital or park |
 | **Demolish** button (icon in the Tile panel) | Demolishes the selected building or construction site (half the cost refunded) |
 | **Upgrade** button (icon in the town hall's Tile panel) | Raises the town hall to the next level, once the goals of the level are complete |
@@ -642,7 +736,7 @@ On a phone held **sideways** the game uses a layout made for small screens:
   the description and the **Build** button;
 - the panels (Tile, Weather, Goals, charts and the others) slide up from the bottom; tap a column of a chart to read
   its values;
-- **Water & waste** and **Work** open from the **More** sheet; the views button is on the map, at the top left;
+- **Water & waste**, **Work** and **Research** open from the **More** sheet; the views button is on the map, at the top left;
 - every sheet closes with the **×**; a **long tap** on an icon or a row shows the explanation that on a computer is
   in the tooltip.
 
@@ -725,6 +819,10 @@ The layout is picked automatically; you can switch between phone and computer in
     the waste in the streets keeps growing.
 22. Short of workers? Open the **Work** panel (P): move what matters most to the top, or **suspend** an industry for
     a few days.
+23. Open a **vocational school** early, and a **technical college** at small town: training takes weeks, and the
+    qualified workers you start with won't be enough for a growing town.
+24. At small town, build a **research lab** and open the **Research** panel (C): queue a few researches so the labs
+    are never idle. Labs need engineers, and from town level the university trains them.
 
 ## Saves
 
@@ -795,6 +893,10 @@ time to place your wells. A 0.13.0 save doesn't open in earlier versions.
 **From 0.14.0** the format changes again: roadworks. Saves from earlier versions load with all their roads already
 finished. A 0.14.0 save doesn't open in earlier versions.
 
+**From 0.15.0** the format changes again: education and research. Saves from earlier versions load: the researches for
+what you've already built (avenues, pumped storage, desalination plants, level III lines) count as done, so you lose
+nothing. A 0.15.0 save doesn't open in earlier versions.
+
 Saves from one alpha version might not work with the next one: the [changelog](CHANGELOG.md) says so when it
 happens.
 
@@ -802,8 +904,9 @@ happens.
 
 What's already planned, roughly in this order. Plans may change.
 
-- **Education**: schools, and skilled workers for the most demanding buildings.
-- **Research**: technologies to discover that unlock new buildings, such as oil and gas extraction.
+- **Building levels**: solar and wind farms, power plants and industries that level up and produce more.
+- **Oil and a refinery**: oil and gas fields to tap, and a refinery.
+- **Energy transition**: research that helps you leave coal and gas behind, with technologies such as heat pumps.
 - **Wear and repairs**: buildings wear out and crews repair them with the materials you have; then strikes and
   emergencies, for those who choose them.
 - **New maps**: maps of different sizes, a different map every game, rivers and bridges, and a minimap.
@@ -813,12 +916,15 @@ What's already planned, roughly in this order. Plans may change.
 
 ## Known issues
 
+- Games saved with **0.14 or earlier** load **without qualified workers** (skilled workers, technicians, engineers): schools and the laboratory stay unstaffed. To enjoy education and research, start a new game; the fix comes in the next version.
 - The **Windows** and **macOS** versions haven't been tested on real computers yet: if something goes wrong,
   [let us know](#reporting-a-problem-or-an-idea).
 - The **Android** version is installed by hand, outside the Play Store.
 - The **phone** layout has been tried on simulated screens and on a real Android phone, not yet in a phone's
   browser. If something doesn't work, [let us know](#reporting-a-problem-or-an-idea).
 - In the **web** version saves live in your browser: if you clear the site's data, you lose them.
+- On **Android** some hints still mention computer keys, such as Space or F5.
+- On a **phone**, the padlock on locked building tiles covers one digit of the cost.
 - It's an **alpha**: the game's balance (costs, production, growth, traffic) still changes from one version to
   the next. Industries produce a lot in a few hours: if their yards fill up, build a truck depot early.
 - The German, French and Spanish translations haven't been reviewed by a native speaker yet: reports of

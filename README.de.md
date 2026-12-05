@@ -20,7 +20,8 @@
 
 **Du betreibst das Stromnetz einer wachsenden Kleinstadt.** Jede Stunde braucht die Stadt Strom: wenig in der
 Nacht, viel am Abend. Baue Kraftwerke, Solarparks, Windparks und Batterien, verbinde alles mit Stromleitungen und
-Straßen, finde Leute, die dort arbeiten, Schicht für Schicht, versorge alle mit Nahrung, halte im Winter die Häuser warm, bring
+Straßen, finde Leute, die dort arbeiten, Schicht für Schicht, bilde in deinen Schulen Facharbeiter, Techniker und
+Ingenieure aus, erforsche neue Technologien, versorge alle mit Nahrung, halte im Winter die Häuser warm, bring
 Wasser in die Häuser, schaff den Abfall von den Straßen, bringe Waren und Baustoffe mit Lkw ans Ziel, ohne den Verkehr lahmzulegen, und lass dein Dorf **innerhalb von zwei Spieljahren auf 400
 Einwohner** wachsen, ohne ständige Stromausfälle, ohne Schulden und ohne es in Abgasen zu ersticken.
 
@@ -148,6 +149,9 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
   Einwohner unzufrieden und werden krank. Siehe [Wasser](#wasser).
 - **Abfall**: Er muss abgeholt und auf die Deponie oder aus der Stadt gebracht werden; Abfall auf den Straßen macht
   die Stadt unzufriedener. Siehe [Abfall](#abfall).
+- **Bildung und Forschung**: Manche Gebäude brauchen Facharbeiter, Techniker oder Ingenieure, und die kommen nur aus
+  den Schulen; Forschungslabore schalten neue Gebäude frei und verbessern die vorhandenen. Siehe [Bildung](#bildung)
+  und [Forschung](#forschung).
 
 ### Neues Spiel
 
@@ -178,13 +182,13 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
 
 | Stufe | Gebäude |
 |---|---|
-| **I Dorf** | Stromleitungen, Feldwege, Wohnviertel, Solarparks, Windparks, Kohlekraftwerke und Kohleminen, Batterien, Bauernhöfe, Parks, Brunnen, Entsorgungshöfe, Deponien |
-| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen; Wasserquellen der Stufe II |
-| **III Stadt** | Alleen, Zementwerke, Umspannwerke, Krankenhäuser, Pumpspeicher, Entsalzungsanlagen; Wasserquellen der Stufe III |
+| **I Dorf** | Stromleitungen, Feldwege, Wohnviertel, Solarparks, Windparks, Kohlekraftwerke und Kohleminen, Batterien, Bauernhöfe, Parks, Brunnen, Entsorgungshöfe, Deponien, Berufsschulen |
+| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore; Wasserquellen der Stufe II |
+| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen und Stromleitungen der Stufe III (siehe [Forschung](#forschung)) |
 | **IV Großstadt** | vorerst nichts Neues, außer dass der Brunnen des Rathauses weiter reicht: Die Stufe ist für die Gebäude der nächsten Updates da |
 
 - In der Liste sind noch gesperrte Gebäude ausgegraut, mit einem **Schloss**; fährst du mit der Maus darüber, siehst
-  du die nötige Stufe. Den **Markt** gibt es nur einmal pro Stadt: Nach dem ersten wird er grau.
+  du die nötige Stufe oder „Erfordert die Forschung …“. Den **Markt** gibt es nur einmal pro Stadt: Nach dem ersten wird er grau.
 - Das Fenster **Ziele** hat zwei Reiter: **Partie** (das Endziel und die Prognose) und **Stufe** (die Ziele der Stufe
   und wie viele erfüllt sind). Manche Ziele, etwa die Zufriedenheit, zählen erst um Mitternacht: Das Fenster schreibt
   „erreicht: zählt um Mitternacht“.
@@ -198,8 +202,11 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
   für einen Park, 12 für einen Solarpark, 24 für einen Windpark, 48 für ein Kohlekraftwerk oder ein Krankenhaus.
   Stromleitungen entstehen weiterhin sofort; auch Straßen haben ihre Baustellen (siehe
   [Straßen und Verkehr](#straßen-und-verkehr)).
-- Die Trupps arbeiten **von 8 bis 17 Uhr**, jeden Tag. Das Rathaus hat **2**: Gibt es mehr Baustellen, stellen sie
-  sich **in die Warteschlange** und warten auf einen freien Trupp.
+- Die Trupps arbeiten an Gebäuden **von 8 bis 17 Uhr** und an Straßen **nachts, von 22 bis 6 Uhr**, jeden Tag. Das
+  Rathaus hat **2**: Gibt es mehr Baustellen, stellen sie sich **in die Warteschlange** und warten auf einen freien
+  Trupp.
+- Ein Trupp, der eine Straße begonnen hat, bleibt bei ihr, bis sie fertig ist: Tagsüber wartet er auf die Nacht und
+  arbeitet in dieser Zeit nicht an Gebäuden.
 - Der **Bauhof** (Reiter Stadt, ab Stufe II) bringt **2 Trupps** dazu, die von dort losfahren: Er lohnt sich, wenn
   Baustellen lange warten oder weit vom Rathaus entfernt sind. Er braucht Personal, Strom und eine Straße.
 - Die Trupps sammeln **Erfahrung** im Bau, bei Elektro- und Mechanikarbeiten: Je mehr sie arbeiten, desto schneller
@@ -248,18 +255,105 @@ Gebäude brauchen Leute, die sie betreiben.
   Arbeitskräften eine Stelle haben.
 - **Kohlekraftwerke**, **Kohleminen**, **Industrie**, die Gebäude für **Nahrung**, **Krankenhäuser**, **Parks**,
   **Kühlhäuser**, **Lager**, **Bauhöfe**, **Pumpspeicher**, **Gaskraftwerke**, **Holzheizwerke**,
-  **Entsalzungsanlagen** und **Entsorgungshöfe** brauchen Personal. **Solarparks**, **Windparks**, **Batterien**,
+  **Entsalzungsanlagen**, **Entsorgungshöfe**, **Schulen** und **Forschungslabore** brauchen Personal. Manche Stellen
+  verlangen Facharbeiter, Techniker oder Ingenieure: siehe [Bildung](#bildung). **Solarparks**, **Windparks**, **Batterien**,
   Stromleitungen, Umspannwerke, **Brunnen**, **Wassertürme**, **Seepumpen** und **Deponien** laufen von selbst.
 - Das Fenster **Feld** zeigt, wie viele Stellen besetzt sind, zum Beispiel **Personal: 4/4**, und wie viele
   Menschen dafür nötig sind, alle Schichten eingerechnet.
 - Mit zu wenig Personal produziert ein Gebäude weniger; **ganz ohne Personal steht es still** und zeigt das
   Signal **„ohne Personal“**.
 - Zu Beginn gehen die Arbeitskräfte **zuerst zu Energie und Transport**, dann **zur Nahrung**, dann **zu
-  Krankenhäusern, Wärme und Wasser**, dann **zu Industrie und Müll**, dann **zu den Minen**, dann **zu Wohnvierteln
+  Kliniken, Schulen und Diensten** (Wärme und Wasser eingeschlossen), dann **zu Industrie, Forschungslaboren und
+  Müll**, dann **zu den Minen**, dann **zu Wohnvierteln
   und Parks**. Die Reihenfolge änderst du im Fenster **Arbeit**: siehe [Arbeitsprioritäten](#arbeitsprioritäten).
   Wohnviertel funktionieren auch dann, wenn ihren Diensten Personal fehlt.
 - **Arbeitslosigkeit** kostet: Wer keine Arbeit hat, zahlt keine Einkommensteuer und bekommt Arbeitslosengeld von
   der Stadt; ist sie hoch, sind die Einwohner weniger zufrieden.
+
+### Bildung
+
+- Die Arbeitskräfte haben **vier Stufen**: **Ungelernte**, **Facharbeiter**, **Techniker** und **Ingenieure**. Eine
+  Stelle besetzt jemand derselben Stufe **oder einer höheren**: Ein Techniker kann als Facharbeiter arbeiten, aber nicht
+  umgekehrt.
+- Manche Gebäude brauchen qualifiziertes Personal:
+
+| Gebäude | Qualifizierte Stellen |
+|---|---|
+| Kohlekraftwerk, Sägewerk, Steinbruch, Holzheizwerk | 1 Facharbeiter |
+| Zementwerk | 2 Facharbeiter |
+| Krankenhaus, Bauhof | 2 Techniker |
+| Pumpspeicher, Entsalzungsanlage | 1 Techniker (die einzige Stelle) |
+| Forschungslabor, Universität | 1 Techniker und 2 Ingenieure |
+
+- Die Stadt beginnt mit einem **kleinen Grundstock**: etwa ein Facharbeiter auf fünf Arbeitskräfte, ein Techniker auf
+  zehn und ein paar Ingenieure. Wer zuzieht, ist ungelernt: Qualifizierte kommen **nur aus den Schulen**, und wächst
+  die Stadt ohne Schulen, sinkt ihr Anteil.
+- Die **Schulen** (Registerkarte **Versorgung** der Liste) nehmen ihre Schüler aus der Stufe darunter und heben sie um
+  eine Stufe. Wer lernt, arbeitet nicht. Schulen haben von 8 bis 17 Uhr geöffnet, Montag bis Freitag, und brauchen
+  Strom; ohne Lehrkräfte gibt es keinen Unterricht.
+
+| Schule | Bildet aus | Schüler | Lehrkräfte | Ab | Kosten |
+|---|---|---|---|---|---|
+| **Berufsschule** | Facharbeiter, aus Ungelernten, in 240 Unterrichtsstunden | 6 | 2 Facharbeiter | Dorf | 700 und 20 Zement, 24 Stunden |
+| **Technikerschule** | Techniker, aus Facharbeitern, in 360 Unterrichtsstunden | 5 | 2 Techniker | Kleinstadt | 1.600 und 40 Zement, 36 Stunden |
+| **Universität** | Ingenieure, aus Technikern, in 480 Unterrichtsstunden | 4 | 1 Techniker und 2 Ingenieure | Stadt | 3.800, 80 Zement und 10 Kupfer, 60 Stunden |
+
+- Die Ausbildung dauert **Wochen Spielzeit**: Eröffne Schulen, bevor dir die Qualifizierten ausgehen.
+- Schulen bekommen ihre **Lehrkräfte vor allen anderen Gebäuden**, bis zu ihren Stellen: So bleibt keine Schule leer,
+  weil Kraftwerke und Industrie alle Techniker genommen haben.
+- Qualifizierte kosten mehr: Der **Lohn** einer Facharbeiterstelle ist das 1,3-Fache des Grundlohns, einer
+  Technikerstelle das 1,8-Fache, einer Ingenieurstelle das 2,5-Fache. Es zählt die Stelle, nicht die Person: Ein
+  Techniker auf einer Facharbeiterstelle bekommt den Facharbeiterlohn.
+- Wo du es siehst:
+  - im Fenster **Feld** die Stellen nach Stufe; bei einer Schule die Schüler, die Abschlüsse pro Monat oder „Keine
+    Lehrkräfte: kein Unterricht“;
+  - im Tooltip der Gebäude in der Liste die Stellen nach Stufe und die Unterrichtsstunden;
+  - im Fenster **Arbeit** und im Tooltip der Arbeit in der oberen Leiste die Menschen jeder Stufe und wie viele in
+    Ausbildung sind;
+  - unter den **aktuellen Problemen** des Ereignisprotokolls „Zu wenig Techniker: N Stellen unbesetzt“ (oder
+    Facharbeiter, oder Ingenieure) und Schulen ohne Lehrkräfte;
+  - im Reiter **Stadt** der Diagramme Facharbeiter, Techniker und Ingenieure Stunde für Stunde.
+
+### Forschung
+
+- Das **Forschungslabor** (Registerkarte **Versorgung**, ab Kleinstadt) treibt die Forschung voran: Jeder Ingenieur
+  bei der Arbeit gibt der laufenden Forschung **1 Forschungspunkt pro Stunde**. Es braucht 2 Ingenieure und 1
+  Techniker, verbraucht 1 MW, hat von 8 bis 17 Uhr geöffnet, Montag bis Freitag, wird auf Ebene oder Hügel gebaut und
+  kostet 2.500, 40 Zement und 10 Kupfer (48 Stunden). Pro Stadt gibt es **höchstens zwei**: Ihre Punkte zählen
+  zusammen.
+- Fenster **Forschung** (Taste **C** oder der Knopf mit dem Reagenzglas oben; auf dem Smartphone über das Blatt
+  **Mehr**): die **15 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
+  die laufende Forschung mit Balken, Punkten pro Tag und den restlichen Tagen, dazu die Warteschlange.
+- **Eine Forschung auf einmal**: Die anderen kommen **in die Warteschlange** (bis zu vier) und starten von selbst, der
+  Reihe nach. Starten oder Einreihen kostet sofort etwas Geld, 300 bis 1.000; der eigentliche Preis sind die Punkte,
+  100 bis 400, also eine bis einige Wochen mit einem Labor. Du brauchst mindestens ein Labor.
+- Manche Forschungen verlangen das Rathaus auf Stufe II oder III oder vorher eine andere Forschung: Sie bleiben mit
+  **Schloss** und Grund sichtbar.
+
+| Spalte | Forschung | Wirkung |
+|---|---|---|
+| Energie und Netz | **Effiziente Module**, danach **Fortschrittliche Module** | Solarparks: jeweils +10 % Leistung |
+| Energie und Netz | **Höhere Turbinen** | Windparks: +10 % Leistung |
+| Energie und Netz | **Größere Batterien** | Batterien: +25 % Kapazität |
+| Energie und Netz | **Effiziente Kessel** | Kohle- und Gaskraftwerke: weniger Brennstoff für dieselbe Energie |
+| Energie und Netz | **Pumpspeicher** (nach Größere Batterien) | schaltet den Pumpspeicher frei |
+| Energie und Netz | **Hochspannung** | schaltet Stromleitungen der Stufe III frei |
+| Stadt | **Wärmedämmung** | Wohnviertel: −15 % Wärmebedarf |
+| Stadt | **Vorsorgemedizin** | −20 % Krankheiten |
+| Stadt | **Entsalzung** | schaltet die Entsalzungsanlage frei |
+| Stadt | **Recycling** | −20 % erzeugter Abfall |
+| Industrie und Verkehr | **Prospektion** | zeigt die Kohle- und Steinreserve, bevor du die Mine oder den Steinbruch baust |
+| Industrie und Verkehr | **Tiefbau** (nach Prospektion) | danach gebaute Minen und Steinbrüche: +30 % Reserve |
+| Industrie und Verkehr | **Logistik** | Lastwagen: +20 % Ladung |
+| Industrie und Verkehr | **Alleen** | schaltet die Allee frei |
+
+- Verbesserungen gelten für **alle** Gebäude dieser Art, auch für die schon gebauten.
+- In der Liste tragen noch zu erforschende Gebäude ein Schloss und „Erfordert die Forschung …“; auch die Tooltips von
+  **Straße ausbauen** und **Leitung ausbauen** nennen die nötige Forschung.
+- Im Fenster **Feld** des Labors: Punkte pro Tag und Ingenieure bei der Arbeit. Im Ereignisprotokoll „Forschung
+  gestartet“ und „Forschung abgeschlossen“, mit einer Meldung über der Karte; unter den aktuellen Problemen ein Labor
+  ohne Ingenieure und „Labore ohne Arbeit: keine laufende Forschung“. Der Reiter **Stadt** der Diagramme zeigt die
+  Forschungspunkte.
 
 ### Arbeitszeiten und Schichten
 
@@ -268,7 +362,7 @@ Jedes Gebäude mit Personal hat eigene Arbeitszeiten, die das Fenster **Feld** a
 | Arbeitszeit | Gebäude | Menschen pro Stelle |
 |---|---|---|
 | **Immer geöffnet, 3 Schichten (6, 14, 22)** | Kohle- und Gaskraftwerke, Holzheizwerke, Kohleminen, Krankenhäuser, Kühlhäuser, Fuhrparks, Pumpspeicher, Entsalzungsanlagen | etwa 4: Eine Stelle, die Tag und Nacht besetzt ist, braucht drei Schichten plus Ruhetage |
-| **Geöffnet 8–17, Montag bis Freitag** | Sägewerke, Steinbrüche, Zementwerke, Lager | 1 |
+| **Geöffnet 8–17, Montag bis Freitag** | Sägewerke, Steinbrüche, Zementwerke, Lager, Schulen, Forschungslabore | 1 |
 | **Geöffnet 8–17, jeden Tag** | Bauernhöfe, Fischkutter, Gewächshäuser, Parks, Bauhöfe, Entsorgungshöfe, die Dienste der Wohnviertel | etwa 1,4, für die freien Tage |
 
 - Ein Kohlekraftwerk mit allen Stellen besetzt beschäftigt etwa **17 Menschen**: Plane deine Wohnviertel danach.
@@ -317,7 +411,8 @@ knapp wird.
 
 ### Löhne, Haushalte und Rechnungen
 
-- Die Stadt zahlt für jede besetzte Stelle einen **Lohn**, für Nachtschichten etwas mehr.
+- Die Stadt zahlt für jede besetzte Stelle einen **Lohn**, für Nachtschichten und qualifizierte Stellen etwas mehr
+  (siehe [Bildung](#bildung)).
 - Das Personal sammelt **Erfahrung**: Wer an derselben Stelle bleibt, erzeugt bis zu **15 %** mehr, verdient aber
   auch mehr. Wechselt das Personal, sinkt die Erfahrung: Es lohnt sich, die Arbeitskräfte zu halten. Das Fenster Feld
   zeigt Erfahrung und Löhne jedes Gebäudes.
@@ -376,7 +471,7 @@ knapp wird.
 | **Brunnen** | 3 pro Stunde, im Sommer etwas weniger | Ebene, Hügel | Dorf | 350 und 5 Zement, 8 Stunden |
 | **Wasserturm** | fasst bis zu 60, Reichweite 4 Felder | Ebene, Hügel | Kleinstadt | 500 und 20 Zement, 12 Stunden |
 | **Seepumpe** | 8 pro Stunde, mit wenig Strom | neben einem See | Kleinstadt | 900 und 15 Zement, 16 Stunden |
-| **Entsalzungsanlage** | 6 pro Stunde in jeder Jahreszeit, viel Strom, 1 Arbeitsstelle | Küste | Stadt | 2.200, 40 Zement und 5 Kupfer, 40 Stunden |
+| **Entsalzungsanlage** | 6 pro Stunde in jeder Jahreszeit, viel Strom, 1 Techniker | Küste | Stadt, mit der Forschung Entsalzung | 2.200, 40 Zement und 5 Kupfer, 40 Stunden |
 
 - Der **Wasserturm** gibt sein Wasser an die Häuser in bis zu 4 Feldern Entfernung. Gefüllt wird er von den Pumpen, in
   deren Reichweite er steht, nie von einem anderen Turm: Am Rand der Reichweite eines Brunnens bringt er das Wasser
@@ -454,15 +549,16 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 - Werkzeug **Straße** (Taste **R** oder der erste Knopf der Liste): klicken oder ziehen, um **Feldwege** zu legen.
   Eine Straße kann unter einer Stromleitung verlaufen, aber nicht unter anderen Gebäuden.
 - Werkzeug **Straße ausbauen** (Taste **M**): **Feldweg → asphaltierte Straße** (ab Stufe II) **→ Allee** (ab
-  Stufe III). Jede Stufe trägt mehr
-  Verkehr und ist schneller, kostet aber Zement.
+  Stufe III, nach der Forschung **Alleen**). Jede Stufe trägt mehr Verkehr und ist schneller, kostet aber Zement.
 - **Straßen werden als Baustelle gebaut**: Du zahlst sofort, dann erscheinen Leitkegel auf dem Feld, und ein **Trupp**
-  arbeitet dort **1 Stunde** (Feldweg), **2 Stunden** (asphaltierte Straße) oder **4 Stunden** (Allee), von 8 bis
-  17 Uhr. Gebäude und Straßen warten in derselben Warteschlange auf die Trupps, in der Reihenfolge, in der du sie
-  begonnen hast; die Werkzeuge Straße und Straße ausbauen zeigen die Stunden neben den Kosten.
-- Während eines **Ausbaus** ist die Straße **gesperrt**: kein Verkehr, und Gebäude, die nur an ihr lagen, bleiben
-  ohne Straße, bis die Baustelle fertig ist. Baue am besten aus, wenn die Trupps frei sind und es eine andere
-  Straße zum Ausweichen gibt.
+  arbeitet dort **1 Stunde** (Feldweg), **2 Stunden** (asphaltierte Straße) oder **4 Stunden** (Allee), **nachts, von
+  22 bis 6 Uhr**, damit die Arbeit am Tag nicht stockt. Gebäude und Straßen warten in derselben Warteschlange auf die
+  Trupps, in der Reihenfolge, in der du sie begonnen hast; die Werkzeuge Straße und Straße ausbauen zeigen die Stunden
+  neben den Kosten.
+- Während eines **Ausbaus** fährt der Verkehr tagsüber über die alte Straße, auf ihrer alten Stufe. Gesperrt ist das
+  Feld nur in den Stunden, in denen der Trupp dort arbeitet: kein Verkehr, und keine Waren kommen durch. Wer nur wegen
+  einer Straßenbaustelle keinen Zugang hat, **verliert weder Stelle noch Erfahrung**. Eine neue Straße ist dagegen erst
+  nutzbar, wenn sie fertig ist.
 - **Pendler**: Die Arbeitskräfte fahren aus den Wohnvierteln zur Arbeit, wenn ihre Arbeitszeit beginnt, und nach
   Hause, wenn sie endet: gegen 8 und 17 Uhr bei den meisten Gebäuden, um 6, 14 und 22 Uhr bei den Schichten der
   Gebäude, die immer geöffnet sind. Am Wochenende ist die Industrie geschlossen, und auf den Straßen ist es ruhiger.
@@ -515,7 +611,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   **Rathaus** oder einem **Umspannwerk** (in der Liste baubar). Je weiter das Kraftwerk entfernt ist, desto mehr
   verliert es; das Fenster Feld zeigt, wie viel.
 - Werkzeug **Leitung ausbauen** (Taste **L**): Leitungen gehen von Stufe **I** auf **II** und **III** und verlieren
-  weniger, kosten aber **Kupfer**, das von außen gekauft wird und über die Bundesstraße ankommt.
+  weniger, kosten aber **Kupfer**, das von außen gekauft wird und über die Bundesstraße ankommt. Stufe **III** braucht
+  die Forschung **Hochspannung**.
 - Das Diagramm **Energie** unten hat einen Balken für die Verluste.
 
 ### Minen und Seen
@@ -527,7 +624,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   - kühlt die **Kohlekraftwerke** in der Nähe, die dadurch etwas mehr erzeugen;
   - freut die **Wohnviertel** daneben, wie ein Park;
   - bietet Platz für **Fischkutter**;
-  - ermöglicht den **Pumpspeicher**, eine große Batterie, die nur neben einem See gebaut werden kann.
+  - ermöglicht den **Pumpspeicher**, eine große Batterie, die nur neben einem See gebaut werden kann (nach der
+    Forschung **Pumpspeicher**).
 
 ### Namen
 
@@ -540,7 +638,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 - Die **Glocke** oben zählt die neuen Ereignisse; sie wird rot, wenn eines ernst ist.
 - Das Fenster **Ereignisse** (Taste **E** oder die Glocke) zeigt oben die **aktuellen Probleme**: Schulden, Gebäude
   ohne Netz, ohne Personal oder ohne Straße, volle Höfe, Minen, die zur Neige gehen, importierte Nahrung, Häuser ohne
-  Wasser oder außer Reichweite, Brunnen mit verschmutztem Grundwasser, volle Deponien, Abfall auf den Straßen. Darunter
+  Wasser oder außer Reichweite, Brunnen mit verschmutztem Grundwasser, volle Deponien, Abfall auf den Straßen, fehlende Qualifizierte,
+  Schulen ohne Lehrkräfte, Labore ohne Ingenieure oder ohne Forschung. Darunter
   steht der **Verlauf** des Geschehens, mit Filtern nach Art.
 - Ein Klick auf eine Zeile zentriert die Karte auf die Stelle und öffnet das Fenster Feld.
 
@@ -576,7 +675,7 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 ### Arbeitsprioritäten
 
 - Fenster **Arbeit** (Taste **P** oder der Knopf mit dem Schutzhelm oben): die sechs Arbeitskategorien (**Energie und
-  Transport**, **Nahrung**, **Krankenhäuser, Wärme, Wasser**, **Industrie und Müll**, **Bergwerke**, **Wohnviertel und
+  Transport**, **Nahrung**, **Kliniken, Schulen, Dienste**, **Industrie und Müll**, **Bergwerke**, **Wohnviertel und
   Parks**) mit den besetzten Stellen jeder Kategorie. Die Arbeitskräfte gehen zuerst zu den oberen Kategorien:
   Reichen sie nicht, bleiben die letzten ohne Personal.
 - Mit den **Pfeilen** schiebst du eine Kategorie nach oben oder unten; **Zurücksetzen** stellt die Reihenfolge vom
@@ -601,7 +700,7 @@ Stunde; die siebte, **Ziele**, das ganze Spiel mit der Prognose. Ein Klick auf e
 - **Materialien**: wie viel von jedem Material erzeugt und verbraucht wird, und der Vorrat; das Material wählst du
   mit den Knöpfen neben dem Diagramm.
 - **Stadt**: erzeugte und verzehrte Nahrung, der Nahrungsvorrat, Zufriedenheit und Gesundheit, Wärmebedarf und
-  gelieferte Wärme.
+  gelieferte Wärme, Facharbeiter, Techniker und Ingenieure, Forschungspunkte.
 - **Verkehr**: Menschen auf dem Weg zur Arbeit und nach Hause, Lkw unterwegs und die Straßenauslastung.
 - **Versorgung**: Wasserbedarf und geliefertes Wasser, Strom der Pumpen, Abfall auf den Straßen.
 - **Ziele**: Einwohner und Verschmutzung seit Spielbeginn, die Ziellinie und die Prognose gestrichelt (siehe
@@ -617,7 +716,7 @@ auf der Karte stehen, siehst du seinen Zustand und wie viel Strom es erzeugt ode
 
 | Steuerung | Was sie tut |
 |---|---|
-| Tasten **1–9** und **0** | Wählen, was gebaut wird: Stromleitung, Kohlemine, Kohlekraftwerk, Solarpark, Windpark, Batterie, Wohnviertel, Bauernhof, Fischkutter, Gewächshaus. Die übrigen Gebäude (Kühlhaus, Park, Krankenhaus, Industrie, Lager, Fuhrpark, Umspannwerk, Pumpspeicher, Markt, Bauhof, Wasser und Abfall) stehen in der Liste links, auf sieben Reitern: Energie, Netz, Verkehr, Stadt, Versorgung, Nahrung, Industrie |
+| Tasten **1–9** und **0** | Wählen, was gebaut wird: Stromleitung, Kohlemine, Kohlekraftwerk, Solarpark, Windpark, Batterie, Wohnviertel, Bauernhof, Fischkutter, Gewächshaus. Die übrigen Gebäude (Kühlhaus, Park, Krankenhaus, Industrie, Lager, Fuhrpark, Umspannwerk, Pumpspeicher, Markt, Bauhof, Wasser und Abfall, Schulen, Forschungslabor) stehen in der Liste links, auf sieben Reitern: Energie, Netz, Verkehr, Stadt, Versorgung, Nahrung, Industrie |
 | **Linksklick** | Setzt das gewählte Gebäude. Ohne Auswahl wählt er ein Feld und zeigt dessen Details |
 | **Rechtsklick** (auf dem Tablet: langes Drücken) | Mit gewähltem Gebäude: hebt die Auswahl auf. Ohne Auswahl: fragt nach, ob abgerissen werden soll (die Hälfte der Kosten wird erstattet) |
 | **Esc** | Hebt die Auswahl auf oder schaltet die Kartenansicht aus; gibt es nichts aufzuheben, öffnet es das **Pausenmenü** (Weiter, Speichern unter…, Schnellspeichern, Spiel laden, Speichern und zum Menü, Neues Spiel, Einstellungen) |
@@ -642,6 +741,7 @@ auf der Karte stehen, siehst du seinen Zustand und wie viel Strom es erzeugt ode
 | **K** oder der Knopf mit der Waage (oben) | Fenster Markt: Baustoffe und Nahrung kaufen und verkaufen |
 | **U** oder der Knopf mit dem Wasserhahn (oben) | Fenster Wasser und Abfall: Wasser, Pumpen, Abholung und Deponien |
 | **P** oder der Knopf mit dem Schutzhelm (oben) | Fenster Arbeit: in welcher Reihenfolge die Arbeitskräfte zu den Gebäuden gehen |
+| **C** oder der Knopf mit dem Reagenzglas (oben) | Fenster Forschung: die laufende Forschung, die Warteschlange und die 15 Forschungen |
 | Knopf **Umbenennen** (im Fenster Feld) | Benennt eine Straße, ein Wohnviertel, ein Krankenhaus oder einen Park um |
 | Knopf **Abreißen** (Symbol im Fenster Feld) | Reißt das gewählte Gebäude oder die gewählte Baustelle ab (die Hälfte der Kosten wird erstattet) |
 | Knopf **Ausbauen** (Symbol im Fenster Feld des Rathauses) | Hebt das Rathaus auf die nächste Stufe, wenn die Ziele der Stufe erfüllt sind |
@@ -684,7 +784,7 @@ Auf einem Smartphone im **Querformat** verwendet das Spiel eine Anordnung für k
   Karte mit der Beschreibung und dem Knopf **Bauen**;
 - die Fenster (Feld, Wetter, Ziele, Diagramme und die anderen) gleiten von unten herein; die Werte des Diagramms
   liest du, indem du auf eine Spalte tippst;
-- **Wasser & Müll** und **Arbeit** öffnest du über das Blatt **Mehr**; der Knopf der Ansichten liegt auf der Karte, oben
+- **Wasser & Müll**, **Arbeit** und **Forschung** öffnest du über das Blatt **Mehr**; der Knopf der Ansichten liegt auf der Karte, oben
   links;
 - jedes Blatt schließt du mit dem **×**; **langes Tippen** auf ein Symbol oder eine Zeile zeigt die Erklärung, die am
   Computer im Tooltip steht.
@@ -775,6 +875,11 @@ Die Anordnung wird automatisch gewählt; in den Einstellungen kannst du zwischen
     wenn der Abfall auf den Straßen wächst.
 22. Fehlen Arbeitskräfte, öffne das Fenster **Arbeit** (P): Schieb nach oben, was am meisten zählt, oder **lege** ein
     Industriegebäude für ein paar Tage **still**.
+23. Eröffne früh eine **Berufsschule** und als Kleinstadt eine **Technikerschule**: Die Ausbildung dauert Wochen, und
+    die Qualifizierten vom Anfang reichen einer wachsenden Stadt nicht.
+24. Baue als Kleinstadt ein **Forschungslabor** und öffne das Fenster **Forschung** (C): Reihe ein paar Forschungen
+    ein, damit die Labore nie stillstehen. Die Labore brauchen Ingenieure, und ab Stufe Stadt bildet die Universität
+    sie aus.
 
 ## Spielstände
 
@@ -849,6 +954,10 @@ Ein Spielstand der 0.13.0 öffnet sich nicht in früheren Versionen.
 **Ab 0.14.0** ändert sich das Format erneut: Baustellen der Straßen. Spielstände früherer Versionen laden mit allen
 Straßen schon fertig. Ein Spielstand der 0.14.0 öffnet sich nicht in früheren Versionen.
 
+**Ab 0.15.0** ändert sich das Format erneut: Bildung und Forschung. Spielstände früherer Versionen laden: Die
+Forschungen für das, was du schon gebaut hast (Alleen, Pumpspeicher, Entsalzungsanlagen, Leitungen der Stufe III),
+gelten als erledigt, du verlierst also nichts. Ein Spielstand der 0.15.0 öffnet sich nicht in früheren Versionen.
+
 Spielstände einer Alpha-Version funktionieren in der nächsten vielleicht nicht: Das [Changelog](CHANGELOG.md) sagt
 es, wenn das passiert.
 
@@ -856,8 +965,9 @@ es, wenn das passiert.
 
 Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich ändern.
 
-- **Bildung**: Schulen und qualifizierte Arbeitskräfte für die schwierigeren Gebäude.
-- **Forschung**: Technologien zum Entdecken, die neue Gebäude freischalten, etwa die Förderung von Öl und Gas.
+- **Gebäudestufen**: Solar- und Windparks, Kraftwerke und Industrie steigen auf und produzieren mehr.
+- **Öl und Raffinerie**: Öl- und Gasfelder zum Erschließen und eine Raffinerie.
+- **Energiewende**: Forschung, die hilft, Kohle und Gas hinter dir zu lassen, mit Technologien wie Wärmepumpen.
 - **Verschleiß und Reparaturen**: Gebäude nutzen sich ab, und die Trupps reparieren sie mit deinen Baustoffen; danach
   Streiks und Notfälle, für alle, die sie wählen.
 - **Neue Karten**: Karten in verschiedenen Größen, in jedem Spiel eine andere Karte, Flüsse und Brücken und eine
@@ -869,6 +979,7 @@ Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich änd
 
 ## Bekannte Probleme
 
+- Mit **0.14 oder früher** gespeicherte Spiele werden **ohne Fachkräfte** geladen (Facharbeiter, Techniker, Ingenieure): Schulen und Labor bleiben ohne Personal. Für Bildung und Forschung beginnst du am besten ein neues Spiel; die Korrektur kommt mit der nächsten Version.
 - Die Versionen für **Windows** und **macOS** wurden noch nicht auf echten Computern getestet: Wenn etwas nicht
   klappt, [sag Bescheid](#ein-problem-oder-eine-idee-melden).
 - Die **Android**-Version wird von Hand installiert, außerhalb des Play Store.
@@ -876,6 +987,8 @@ Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich änd
   ausprobiert, noch nicht im Browser eines Telefons. Wenn etwas nicht klappt,
   [sag Bescheid](#ein-problem-oder-eine-idee-melden).
 - In der **Web**-Version liegen die Spielstände im Browser: Löschst du die Daten der Seite, sind sie weg.
+- Unter **Android** nennen manche Hinweise noch Computertasten wie Leertaste oder F5.
+- Auf dem **Smartphone** verdeckt bei gesperrten Gebäuden das Schloss auf der Kachel eine Ziffer der Kosten.
 - Es ist eine **Alpha**: Das Gleichgewicht des Spiels (Kosten, Produktion, Wachstum, Verkehr) ändert sich noch von
   Version zu Version. Die Industrie produziert in wenigen Stunden viel: Wenn ihre Höfe voll werden, baue früh einen
   Fuhrpark.

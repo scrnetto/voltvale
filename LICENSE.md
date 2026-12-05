@@ -1,8 +1,8 @@
-# Licenza d'uso di Energy Grid Tycoon
+# Licenza d'uso di Voltvale: Energy Grid Tycoon
 
 Copyright © 2026 Marco Scarlino. Tutti i diritti riservati.
 
-Energy Grid Tycoon (il «Gioco»), compresi i file eseguibili, la grafica, i testi e questa pagina, è distribuito
+Voltvale: Energy Grid Tycoon (il «Gioco»), compresi i file eseguibili, la grafica, i testi e questa pagina, è distribuito
 **gratuitamente** alle condizioni seguenti.
 
 **Puoi:**
@@ -25,6 +25,6 @@ Per richieste di permesso: apri una segnalazione nella pagina Issues di questo r
 
 ---
 
-*English summary:* Energy Grid Tycoon is free to download and play for personal use. Redistribution, sale,
+*English summary:* Voltvale: Energy Grid Tycoon is free to download and play for personal use. Redistribution, sale,
 modification and extraction of its contents are not allowed without the author's written permission. Share the
 link to this page instead. Provided "as is", without warranty. © 2026 Marco Scarlino, all rights reserved.
