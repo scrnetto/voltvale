@@ -142,7 +142,10 @@
     "prezzo_importazione": {
       "legname": 10,
       "cemento": 22,
-      "rame": 40
+      "rame": 40,
+      "greggio": 4,
+      "bitume": 20,
+      "plastica": 40
     }
   },
   "mercato": {
@@ -155,9 +158,10 @@
     }
   },
   "strade": {
-    "_nota": "CR-1a (BRIEF «CR: cantieri delle strade»): cantieri = true → posa e miglioramento aprono un cantiere di squadra che chiude la casella per le ore_costruzione del livello di arrivo; spento, tutto resta com'è oggi (compreso il cantiere E5c dei miglioramenti). CN-1 (BRIEF «CN: cantieri delle strade di notte»): lavori_notte = true → i cantieri delle strade lavorano solo di notte (ore_notte_dalle→ore_notte_alle) e quelli degli edifici solo di giorno; le caselle in miglioramento restano aperte finché la squadra non ci lavora.",
+    "_nota": "CR-1a (BRIEF «CR: cantieri delle strade»): cantieri = true → posa e miglioramento aprono un cantiere di squadra che chiude la casella per le ore_costruzione del livello di arrivo; spento, tutto resta com'è oggi (compreso il cantiere E5c dei miglioramenti). CN-1 (BRIEF «CN: cantieri delle strade di notte»): lavori_notte = true → i cantieri delle strade lavorano solo di notte (ore_notte_dalle→ore_notte_alle) e quelli degli edifici solo di giorno; le caselle in miglioramento restano aperte finché la squadra non ci lavora. SR (BRIEF «SR: costruzioni raggiungibili su strada»): raggiungibilita = true → una posa è accettata solo se la squadra può raggiungere il cantiere su strada (esistente, già in cantiere o tracciabile dalla posa); le linee elettriche sono escluse, le batterie seguono la regola; spento, tutto resta com'è oggi.",
     "obbligatorie": true,
     "cantieri": true,
+    "raggiungibilita": true,
     "lavori_notte": true,
     "ore_notte_dalle": 22,
     "ore_notte_alle": 6,
@@ -178,6 +182,7 @@
         "id": "strada",
         "costo": 20,
         "materiali": {"cemento": 2},
+        "materiali_idrocarburi": {"cemento": 1, "bitume": 1},
         "manutenzione": 0.01,
         "portata_per_senso": 90,
         "velocita": 40,
@@ -188,6 +193,7 @@
         "id": "viale",
         "costo": 40,
         "materiali": {"cemento": 6},
+        "materiali_idrocarburi": {"cemento": 3, "bitume": 3},
         "manutenzione": 0.03,
         "portata_per_senso": 225,
         "velocita": 60,
@@ -237,6 +243,19 @@
         "materiali": {"rame": 3, "cemento": 2}
       }
     ]
+  },
+  "idrocarburi": {
+    "_nota": "O2: giacimenti nel sottosuolo, pozzi, raffineria e fertilizzante; spento mantiene il gioco precedente.",
+    "attivo": true,
+    "campi": { "lato": 2, "distanza_min": 6, "distanza_max": 12, "secondo_campo": 0.5 },
+    "profondi": { "lato": 3, "distanza_min": 8, "distanza_max": 14, "secondo_campo": 0.5, "riserva": 2.5, "costo_posa": 1.6, "energia": 2.0 },
+    "riserva": { "petrolio": { "min": 6000, "max": 15000 }, "gas": { "min": 40000, "max": 100000 } },
+    "giorni_smontaggio": 3,
+    "fertilizzante": { "resa": 1.2, "gas_ora": 2 },
+    "combustibili_mercato": ["gas", "carburante"],
+    "serbatoi": { "base": { "gas": 300, "greggio": 60, "carburante": 30 } },
+    "moltiplicatore_crisi_gas": 4.0,
+    "guasto": { "giorno_minimo": 30, "massimo_anno": 2, "distanza_min_giorni": 60, "durata_min_giorni": 2, "durata_max_giorni": 4, "probabilita_giorno_inverno": 0.02, "probabilita_giorno": 0.005, "mesi_inverno": [11, 12, 1, 2] }
   },
   "giacimenti": {
     "riserva_min": 4000,
@@ -496,5 +515,10 @@
     "attivo": true,
     "quote_iniziali": [0, 0.20, 0.10, 0.08],
     "stipendio_livello": [1, 1.3, 1.8, 2.5]
+  },
+  "potenziamento": {
+    "_nota": "PE-1a (BRIEF «PE: livelli degli edifici», punti 2 e 4): i livelli II/III delle sei costruzioni (solare, eolico, batteria, centrale_carbone, cementificio, fattoria) sono in buildings.json. attivo = false: nessun potenziamento, tutto come prima; i test dei sistemi lo spengono in TestSetup. produzione_in_cantiere: quota di produzione (0,25) durante il cantiere di potenziamento. PE-3n (04/12/2026): acceso dopo la taratura.",
+    "attivo": true,
+    "produzione_in_cantiere": 0.25
   }
 }

@@ -225,6 +225,11 @@
           "livello": "viale"
         }
       ]
-    }
+    },
+    {"id": "raffinazione", "ramo": "industria", "municipio_minimo": 3, "richiede": [], "punti": 300, "costo": 900, "attiva_con": "idrocarburi", "effetti": [{"tipo": "sblocca_costruzione", "costruzione": "raffineria"}]},
+    {"id": "petrolchimica", "ramo": "industria", "municipio_minimo": 3, "richiede": ["raffinazione"], "punti": 350, "costo": 1000, "attiva_con": "idrocarburi", "effetti": [{"tipo": "produzione_materiale", "costruzione": "raffineria", "delta": {"carburante": -0.6, "plastica": 0.6}}]},
+    {"id": "rilievi_sismici", "ramo": "industria", "municipio_minimo": 3, "richiede": ["prospezione"], "punti": 300, "costo": 900, "attiva_con": "idrocarburi", "effetti": [{"tipo": "rivela_profondi"}]},
+    {"id": "fertilizzanti", "ramo": "citta", "municipio_minimo": 2, "richiede": [], "punti": 150, "costo": 450, "attiva_con": "idrocarburi", "effetti": [{"tipo": "fertilizzante"}]}
+
   ]
 }
