@@ -21,7 +21,7 @@
 **You run the power grid of a growing town.** Every hour the town needs energy: a little at night, a lot in the
 evening. Build power plants, solar farms, wind farms and batteries, connect everything with power lines and
 roads, find people to work in them, shift after shift, train skilled workers, technicians and engineers in your
-schools, research new technologies, feed everyone, keep their homes warm in winter, bring water to
+schools, research new technologies, feed everyone, keep their homes warm in winter, drill for oil and gas, bring water to
 their homes and clear the waste from the streets, move freight and materials by truck without jamming the traffic, and grow your village to **400 residents within two game years**, without constant blackouts, without debt
 and without choking it with pollution.
 
@@ -114,7 +114,8 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
   and extend it, diagonals included. A building is connected if it touches the town hall, a line or another
   connected building: a group of buildings side by side is connected if one of them touches the grid.
 - **Roads**: besides power, every building must touch, with one side, a **road connected to the town hall** (power
-  lines don't need one). See [Roads and traffic](#roads-and-traffic).
+  lines don't need one), and you can only place it where a crew can get to it by road. See
+  [Roads and traffic](#roads-and-traffic).
 - **Demand and energy**: the town uses little energy at night and a lot in the evening, around 7 pm. If there
   isn't enough, even with the energy bought from outside, there's a **blackout**: residents get angry and some leave.
 - **Energy sources**:
@@ -125,8 +126,8 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
     hour for the day ahead;
   - **coal** produces day and night, but it pollutes, burns the coal dug up by the **mines** and changes output
     slowly, by at most a quarter of its capacity per hour;
-  - **gas** only switches on when energy is short, for the evening peaks, but the gas comes from the mainland and
-    costs money every hour.
+  - **gas** only switches on when energy is short, for the evening peaks; you buy the gas from the mainland, hour by
+    hour, or you extract it yourself from your own wells.
 - **Batteries** store the extra energy and give it back when needed, for example in the evening.
 - **Energy from outside**: surplus energy is **sold**, and what's missing is **bought** at twice the price, through
   the **border line** next to the bridge; the more you sell in an hour, the less it's worth. See
@@ -145,6 +146,10 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
 - **Education and research**: some buildings need skilled workers, technicians or engineers, who only come from
   schools; research labs unlock new buildings and improve the ones you have. See [Education](#education) and
   [Research](#research).
+- **Building levels**: solar farms, wind farms, batteries, coal power plants, cement works and farms can be upgraded
+  up to level III and produce more. See [Building levels](#building-levels).
+- **Oil and gas**: under the map there are deposits to tap with wells, and the refinery turns crude oil into fuel and
+  bitumen. See [Oil and gas](#oil-and-gas).
 
 ### New game
 
@@ -175,8 +180,8 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 | Level | Buildings |
 |---|---|
 | **I village** | power lines, dirt roads, districts, solar farms, wind farms, coal power plants and mines, batteries, farms, parks, wells, waste collection centres, landfills, vocational schools |
-| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs; level II water sources |
-| **III town** | cement works, transformers, hospitals, universities; level III water sources. With research: avenues, pumped storage, desalination plants and level III power lines (see [Research](#research)) |
+| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs, oil wells and gas wells, storage tanks; level II water sources; level II of buildings |
+| **III town** | cement works, transformers, hospitals, universities; level III water sources; level III of buildings. With research: avenues, pumped storage, desalination plants, level III power lines and the refinery (see [Research](#research)) |
 | **IV city** | nothing new for now, except that the town hall's well reaches further: it's there for the buildings of upcoming updates |
 
 - In the list, buildings that are still locked are greyed out with a **padlock**; hover over them to see the level
@@ -205,6 +210,24 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
   is on its way or at work, and how many hours are left. The town hall's and the Workshop's Tile panels show their
   crews, what they're doing and their experience.
 - A construction site can be demolished like a building, with half the cost refunded.
+- Building **upgrades** also wait for the crews in the same queue (see
+  [Building levels](#building-levels)).
+
+### Building levels
+
+- **Solar farms**, **wind farms**, **batteries**, **coal power plants**, **cement works** and **farms** go up to
+  **level II** (from small town) and **level III** (from town). You upgrade them from the **Tile** panel, with
+  **Upgrade** (the arrow icon); the tooltip tells you the cost, materials, time, effect and what's missing.
+- **Level II** produces **25%** more and needs **one more technician**; **level III** produces **50%** more than level
+  I and also needs **an engineer**. Research bonuses add up with the level's. An upgraded cement works uses more
+  power.
+- An upgrade costs money and materials (for example a solar farm: level II 480, 12 cement and 4 plastic, 6 hours;
+  level III 800, 30 cement and 5 copper, 12 hours) and opens a **construction site**: until the crew has finished, the
+  building produces **a quarter** of its usual output.
+- Some levels need a research: solar level II **Efficient panels** and level III **Advanced panels**, wind level II
+  **Taller turbines**, battery level II **Bigger batteries**, coal power plant level II **Efficient boilers**.
+- Upgraded buildings have their own look for each level, and the Tile panel shows the current level and the hours left
+  on an upgrade in progress.
 
 ### Links to the mainland
 
@@ -303,7 +326,7 @@ Buildings need people to run them.
   point per hour** to the current research. It needs 2 engineers and 1 technician, uses 1 MW, is open from 8 to 17
   Monday to Friday, is built on plains or hills and costs 2,500, 40 cement and 10 copper (48 hours). You can have **up
   to two** per town: their points add up.
-- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **15
+- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **19
   researches** in three columns, **Energy and grid**, **Town** and **Industry and transport**. At the top, the current
   research with its bar, the points per day and the days left, and the queue.
 - **One research at a time**: the others go **in the queue** (up to four) and start by themselves, in order. Starting
@@ -324,10 +347,14 @@ Buildings need people to run them.
 | Town | **Preventive medicine** | −20% illness |
 | Town | **Desalination** | unlocks the desalination plant |
 | Town | **Recycling** | −20% waste produced |
-| Industry and transport | **Prospecting** | shows the coal and stone reserve before you build the mine or quarry |
+| Town | **Fertilisers** | farms use a little gas and harvest 20% more |
+| Industry and transport | **Prospecting** | shows the coal, stone, oil and gas reserve before you build the mine, quarry or well |
 | Industry and transport | **Deep mining** (after Prospecting) | mines and quarries built afterwards: +30% reserve |
 | Industry and transport | **Logistics** | trucks: +20% load |
 | Industry and transport | **Avenues** | unlocks the avenue |
+| Industry and transport | **Seismic surveys** (after Prospecting) | shows the deep oil and gas deposits |
+| Industry and transport | **Refining** | unlocks the refinery |
+| Industry and transport | **Petrochemicals** (after Refining) | the refinery also makes plastic, in place of some of the fuel |
 
 - Improvements apply to **every** building of that kind, including those already built.
 - In the list, buildings still to be researched have a padlock and «Requires the research …»; the **Upgrade road** and
@@ -407,7 +434,8 @@ running low.
 - **Heat**: when the temperature drops below **15 °C**, homes need heat, more the colder it is and the more residents
   there are. The game starts in autumn, so you need it from the very first nights; in summer you don't.
 - Heat comes first from **wood-fired heating plants**, then from the **gas boilers** of the districts. You don't
-  build the boilers: they're already there and buy gas from the mainland.
+  build the boilers: they're already there, use the town's own gas first (wells and storage tanks) and buy the rest
+  from the mainland.
 - **Cold homes**: the heat that's missing takes up to 20 points of **happiness** («Cold homes» in the happiness
   tooltip) and makes **health** worse. Districts in the cold show a snowflake, and the «Cold homes» warning appears
   above the map and in the event log.
@@ -419,16 +447,55 @@ running low.
 - **Gas power plant** (Energy tab, from level II): 15 MW, it costs 900 and 30 cement and takes 24 hours to build. It
   switches on **only when energy is short**: after the batteries and before power is bought. It doesn't produce to
   sell. At full power it burns 42 gas per hour, and it pollutes less than coal.
-- **Gas and fuel** are bought hour by hour, only as much as needed, through the **highway**, as long as there's
-  money: gas costs 1.20 a unit, fuel 6, less with a Market in town. The Market panel shows today's prices.
+- **Gas and fuel**: the town's own come first, then the rest is bought hour by hour, only as much as needed, through
+  the **highway**, as long as there's money: gas costs 1.20 a unit, fuel 6, less with a Market in town. The Market
+  panel shows today's prices. To build up a stock, see [Oil and gas](#oil-and-gas).
 - **Gas crisis**: once every winter, between mid-November and the end of January (never in the first two months of a
-  game), for two or three weeks gas costs **2.7 times** as much and fuel 1.5 times. The «Gas tensions» warning
+  game), for two or three weeks bought gas costs **4 times** as much and fuel 1.5 times. Gas from your own wells and
+  storage tanks doesn't get dearer. The «Gas tensions» warning
   arrives three days before. During the crisis households pay half of the extra heating cost and the town pays the
   other half, and buying power is often cheaper than running the gas power plant.
 - **Coal is slow**: a coal power plant changes its output by at most a quarter of its capacity per hour, so a new one
   takes 4 hours to reach full power. When the grid has nowhere to put the energy (batteries full, sales at the
   limit), it turns down and burns less coal, but then it can't climb back fast for the evening peak. The Tile panel
   says whether it's ramping up or down.
+- **Pipeline failure**: suddenly, at most twice a year and more often in winter, gas from the mainland stops arriving
+  for two to four days (never during the crisis). Homes only use gas from storage tanks and wells, and gas power
+  plants stay off. The warning arrives when it happens; the Households panel says how many hours are left.
+
+### Oil and gas
+
+- **Deposits**: under the map there are **oil** and **gas** deposits, blocks of 2×2 plains tiles a few tiles from the
+  town hall; every game has at least one of each, sometimes two. On the map they look like plains: the **Deposits**
+  view shows them (see [Map views](#map-views)), and the Tile panel tells you what's underneath.
+- **Oil well** (Industry tab, from small town): it can only be placed on an oil deposit, pumps **3 crude oil per
+  hour**, costs 1,200, 15 cement and 5 copper (24 hours), uses 0.8 MW and needs 2 workers and a skilled worker.
+- **Gas well** (Industry tab, from small town): only on a gas deposit, **20 gas per hour**, costs 1,000 and 15
+  cement (24 hours), uses 0.5 MW and needs a worker and a skilled worker.
+- Wells work **day and night**, every day; trucks carry what they extract into town.
+- **A deposit runs out**: the well stops and after **3 days** the crew takes it down by itself, with no refund; the
+  tile goes back to free plains. If you want the tile straight away, demolish it first, with the normal refund. With
+  the **Prospecting** research you can see how much is left.
+- **Deep deposits**: with the **Seismic surveys** research, fields of 3×3 tiles show up, two and a half times richer;
+  a well there costs 60% more and uses twice the power.
+- **Refinery** (Industry tab, from town, after the **Refining** research; **one per town**): every hour it turns 6
+  crude oil into **3 fuel** and **2 bitumen**. It costs 4,000, 80 cement and 15 copper (72 hours), uses 3 MW, needs 6
+  workers, 2 skilled workers, 2 technicians and an engineer, works day and night and **pollutes** a lot. Without
+  crude oil it stops («Stopped: no crude oil»). With the **Petrochemicals** research it also makes **plastic**, in
+  place of some of the fuel.
+- **Storage tanks** (Transport tab, from small town; 700, 20 cement and 2 copper): the town hall holds **300 gas, 60
+  crude oil and 30 fuel**, and every connected storage tank with its worker adds **600, 120 and 60**. When the tanks
+  are full, trucks don't collect and wells stop.
+- **Whoever uses gas and fuel** (boilers, gas power plants, trucks and, with the **Fertilisers** research, farms)
+  takes it **from the town first**, then buys the rest.
+- **Bitumen and plastic**: a paved road uses 1 cement and 1 bitumen, an avenue 3 and 3; level II of solar farms, wind
+  farms and batteries also uses plastic. Without a refinery they're bought from outside (bitumen 20, plastic 40,
+  crude oil 4 each), like the other materials.
+- **Market**: crude oil, bitumen and plastic are bought and sold like the other materials. Gas and fuel sell at 70%
+  of the normal price and, with the **«Buy below»** threshold, they're bought to build up a stock until the tanks are
+  full; during the crisis and during a pipeline failure nothing is bought for stock, only what's needed that hour.
+- The **Stocks** panel and the charts also show crude oil, gas, fuel, bitumen and plastic; in the traffic, tanker
+  trucks have a colour of their own.
 
 ### Water
 
@@ -501,7 +568,8 @@ under the price, with small icons; hover over the button to read them in full.
   coal mines.
 - **If you don't have enough materials** when you build, the missing part is bought from outside straight away
   (timber 10, cement 22 each). You can play without industries, but it costs more.
-- You start with 200 timber and 200 cement.
+- You start with 200 timber and 200 cement. Oil also brings **bitumen** and **plastic** (see
+  [Oil and gas](#oil-and-gas)).
 - The **Stocks** button, next to coal in the top bar, opens a small panel with coal, timber, stone, cement and
   food, and how much comes in and goes out each hour (timber burned by heating plants included). Click outside it or press **Esc** to close it.
 - The **Tile** panel shows what an industry produces and uses, and «stopped: no stone» when it has run out.
@@ -511,10 +579,13 @@ under the price, with small icons; hover over the button to read them in full.
 - Every building except power lines must touch, with one side, a **road connected to the town hall**. Without one
   it stops and shows the «no road» signal. You start with four dirt roads around the town hall and one to the
   highway.
+- **You can only build where a crew can get to**: you need a road, a road construction site already open, or at least
+  a free path a road could take to get there. Otherwise placing is refused: «No road can reach here». Power lines can
+  go anywhere; batteries follow the rule.
 - **Road** tool (**R** key, or the first button of the list): click or drag to lay **dirt roads**. A road can run
   under a power line, but not under other buildings.
 - **Upgrade road** tool (**M** key): **dirt road → paved road** (from level II) **→ avenue** (from level III, after
-  the **Avenues** research). Each level carries more traffic and is faster, but costs cement.
+  the **Avenues** research). Each level carries more traffic and is faster, but costs cement and bitumen.
 - **Roads are built as construction sites**: you pay straight away, then cones appear on the tile and a **crew**
   works on it for **1 hour** (dirt road), **2 hours** (paved road) or **4 hours** (avenue), **at night, from 22 to 6**,
   so daytime work isn't held up. Buildings and roads wait for the crews in the same queue, in the order you started
@@ -563,7 +634,8 @@ under the price, with small icons; hover over the button to read them in full.
   **«Sell 10»** buttons work straight away, even outside opening hours.
 - Sales and purchases show up in the event log and in the **Money** tab of the chart.
 - The **Imported fuels** box shows today's prices of gas and fuel, even before you build a Market. With a Market in
-  town they cost less, without the import surcharge. They can't be stored or sold.
+  town they cost less, without the import surcharge, and you can also sell them or buy them to build up a stock
+  (see [Oil and gas](#oil-and-gas)).
 
 ### Line losses
 
@@ -615,15 +687,17 @@ under the price, with small icons; hover over the button to read them in full.
 ### Map views
 
 - The **Views** button at the top left of the map (**I** key) colours the map by theme: **Traffic**, **Power grid**,
-  **Water** or **Waste and landfills**. The rest of the map goes dark, and a **legend** at the bottom left explains the
+  **Water**, **Waste and landfills** or **Deposits**. The rest of the map goes dark, and a **legend** at the bottom left explains the
   colours and tells you what's under the mouse. **Esc** switches the view off.
   - **Traffic**: roads by how busy they are.
   - **Power grid**: connected and unconnected buildings, lines by level.
   - **Water**: the range of the sources, homes supplied, partly supplied, without water or out of range; with the view
     on, upgraded sources carry a II or III tag.
   - **Waste and landfills**: how full the landfills are, the area of the smell and of the groundwater, stopped wells.
+  - **Deposits**: coal, oil and gas; with the Prospecting research also how much is left, with Seismic surveys the
+    deep deposits (hatched); a cross on depleted deposits.
 - **While placing, the right view opens by itself**: roads for traffic, lines and transformers for the grid, water
-  sources and districts for water, landfills and collection centres for waste. When you're done, the previous view
+  sources and districts for water, landfills and collection centres for waste, oil wells and gas wells for deposits. When you're done, the previous view
   comes back. Switch this off in the Settings («Automatic views while placing»).
 - When you pick a water source, the square of its range follows the mouse and the legend says how many homes it
   would reach and how many of them are without water today.
@@ -904,19 +978,17 @@ happens.
 
 What's already planned, roughly in this order. Plans may change.
 
-- **Building levels**: solar and wind farms, power plants and industries that level up and produce more.
-- **Oil and a refinery**: oil and gas fields to tap, and a refinery.
 - **Energy transition**: research that helps you leave coal and gas behind, with technologies such as heat pumps.
 - **Wear and repairs**: buildings wear out and crews repair them with the materials you have; then strikes and
   emergencies, for those who choose them.
 - **New maps**: maps of different sizes, a different map every game, rivers and bridges, and a minimap.
+- **More languages**: Russian, Chinese, Japanese, Korean, Portuguese and Polish.
 - **Tutorial in levels**: a guide at the start, then levels with a few buildings at a time, explained with examples.
 - **Beta**: after the tutorial the game moves to the beta stage, with all the main parts in place.
 - **After 1.0**: several towns linked together and an isometric view.
 
 ## Known issues
 
-- Games saved with **0.14 or earlier** load **without qualified workers** (skilled workers, technicians, engineers): schools and the laboratory stay unstaffed. To enjoy education and research, start a new game; the fix comes in the next version.
 - The **Windows** and **macOS** versions haven't been tested on real computers yet: if something goes wrong,
   [let us know](#reporting-a-problem-or-an-idea).
 - The **Android** version is installed by hand, outside the Play Store.
@@ -959,6 +1031,8 @@ modify it: to let someone else play, send them the link to this page. The detail
 (in Italian, with a summary in English).
 
 ## Credits
+
+In the game, the **Credits** page opens from the start menu.
 
 Designed and made by **Marco Scarlino**, with Unity and with the help of AI tools for code, graphics and
 translations.

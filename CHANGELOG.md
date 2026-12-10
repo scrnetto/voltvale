@@ -12,6 +12,81 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.16.0-alpha.1] - 2026-12-10
+
+Petrolio e gas da estrarre, una raffineria, edifici che salgono di livello, una schermata di avvio tutta nuova con i
+Crediti. *Oil and gas to extract, a refinery, buildings that level up, and a brand-new start screen with Credits.*
+
+### Novità
+- **Petrolio e gas**:
+  - sotto la mappa ci sono **giacimenti di petrolio e di gas**, blocchi di 2×2 caselle di pianura a qualche casella dal
+    municipio: almeno uno per tipo in ogni partita, a volte due. Sulla mappa sembrano pianura: li mostra la vista nuova
+    **Giacimenti** (pulsante **Viste**, tasto **I**), che fa vedere anche i giacimenti di carbone e quelli esauriti, e
+    che si apre da sola quando scegli un pozzo. La Casella dice che cosa c'è sotto la casella;
+  - **pozzo di petrolio** e **pozzo di gas** (scheda Industria, da paese): si posano solo sul giacimento del loro tipo,
+    lavorano giorno e notte e vogliono personale, un operaio compreso. Il pozzo di petrolio estrae **greggio** (3 all'ora),
+    quello di gas **gas** (20 all'ora); i camion li portano in città come gli altri materiali;
+  - un giacimento si **esaurisce**: il pozzo si ferma, dopo 3 giorni la squadra lo smonta da sola e la casella torna
+    pianura libera. Prima puoi demolirlo tu, con il rimborso normale. Con la ricerca **Prospezione** la vista e la
+    Casella mostrano anche quanto resta;
+  - la **raffineria** (scheda Industria, da cittadina, dopo la ricerca **Raffinazione**; una per città) trasforma 6 di
+    greggio all'ora in 3 di **carburante** e 2 di **bitume**. Consuma 3 MW, vuole undici persone fra cui operai, tecnici
+    e un ingegnere, e inquina parecchio;
+  - il **serbatoio** (scheda Trasporti, da paese) tiene più gas, greggio e carburante: il municipio da solo tiene 300 di
+    gas, 60 di greggio e 30 di carburante, ogni serbatoio ne aggiunge 600, 120 e 60. A serbatoi pieni i camion non
+    raccolgono e i pozzi si fermano;
+  - caldaie, centrali a gas e camion usano **prima il gas e il carburante della città**, e comprano solo quello che
+    manca. Il gas dei tuoi serbatoi non risente della crisi;
+  - materiali nuovi: il **bitume** serve alle strade (una strada asfaltata usa 1 di cemento e 1 di bitume, un viale 3 e
+    3) e la **plastica** ai livelli II di impianti solari, parchi eolici e batterie. Chi non ha la raffineria li compra
+    da fuori, come gli altri materiali;
+  - quattro **ricerche nuove**, per un totale di 19: **Raffinazione** (sblocca la raffineria), **Petrolchimica** (la
+    raffineria fa anche plastica, al posto di parte del carburante), **Rilievi sismici** (mostra i **giacimenti
+    profondi**, 3×3, più ricchi di due volte e mezzo: il pozzo costa il 60 % in più e consuma il doppio) e
+    **Fertilizzanti** (le fattorie usano un po' di gas e raccolgono il 20 % in più);
+  - **guasto al gasdotto**: all'improvviso, al più due volte l'anno e più spesso d'inverno, il gas da fuori non arriva
+    per due-quattro giorni. Le case usano solo il gas dei serbatoi e dei pozzi, le centrali a gas restano ferme. Mai
+    insieme alla crisi dei prezzi;
+  - **Mercato**: greggio, bitume e plastica si comprano e si vendono come gli altri materiali; gas e carburante si
+    vendono e si comprano anche per fare scorta, con la soglia «Compra sotto», fino a riempire i serbatoi. Durante la
+    crisi e durante il guasto non si compra per fare scorta. Nel traffico le autocisterne hanno un colore loro;
+  - Scorte, grafici, avvisi e problemi in corso hanno le righe nuove.
+- **Livelli degli edifici**: impianti solari, parchi eolici, batterie, centrali a carbone, cementifici e fattorie salgono
+  al **livello II** (da paese) e al **livello III** (da cittadina) con **Potenzia**, l'icona con la freccia nella
+  Casella:
+  - il livello II produce il **25 %** in più e vuole un tecnico in più, il III il **50 %** in più e anche un ingegnere;
+  - costa denaro e materiali e apre un cantiere che aspetta le squadre come gli altri; durante i lavori l'edificio
+    produce un quarto del solito;
+  - alcuni livelli vogliono una ricerca: il solare II **Pannelli efficienti** e il III **Pannelli avanzati**, l'eolico II
+    **Turbine più alte**, la batteria II **Batterie capienti**, la centrale a carbone II **Caldaie efficienti**. Il
+    cementificio potenziato consuma più corrente;
+  - gli edifici potenziati hanno un **disegno proprio** per livello;
+  - nella Casella il livello attuale e le ore del potenziamento; nel tooltip di Potenzia costo, materiali, durata,
+    effetto e che cosa manca.
+- **Schermata di avvio**: il gioco si apre con il logo di Voltvale, una barra che segue il caricamento vero e un
+  **consiglio di gioco** a caso. Resta almeno due secondi e mezzo, il tempo di leggerlo; un clic o un tasto la salta
+  appena il caricamento è finito.
+- **Crediti**: voce nuova nel menu iniziale, con l'autore, i caratteri, la musica, gli strumenti usati e Unity.
+
+### Modifiche
+- **Le costruzioni si posano solo dove una squadra può arrivare su strada**: serve una strada, un cantiere di strada
+  già aperto o almeno un passaggio libero da cui una strada potrebbe arrivarci. Altrimenti la posa è rifiutata con «Nessuna strada può
+  arrivare qui». Le linee elettriche restano libere; le batterie seguono la regola.
+- La **crisi del gas** è più dura: il gas costa **4 volte** tanto invece di 2,7, perché ora i serbatoi possono
+  attenuarla.
+- Le strade asfaltate e i viali usano metà cemento e metà bitume; i livelli II di solare, eolico e batteria usano anche
+  la plastica.
+- All'avvio non c'è più il logo di Unity.
+
+### Correzioni
+- Le partite salvate con la **0.14 o prima** ora si caricano con la dotazione iniziale di operai, tecnici e ingegneri:
+  scuole e laboratorio tornano ad avere personale.
+
+### Da sapere
+- I salvataggi della **0.16.0** hanno un formato nuovo: quelli delle versioni precedenti si caricano (le costruzioni
+  restano al livello I, nessun guasto in corso), ma un salvataggio della 0.16.0 non si apre nelle versioni precedenti.
+- Le costruzioni già posate in una partita vecchia restano dove sono anche se una squadra non potrebbe più arrivarci.
+
 ## [0.15.0-alpha.1] - 2026-12-05
 
 Scuole e lavoratori qualificati, la ricerca con quindici tecnologie, e le strade che si fanno di notte. *Schools and

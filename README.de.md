@@ -21,7 +21,7 @@
 **Du betreibst das Stromnetz einer wachsenden Kleinstadt.** Jede Stunde braucht die Stadt Strom: wenig in der
 Nacht, viel am Abend. Baue Kraftwerke, Solarparks, Windparks und Batterien, verbinde alles mit Stromleitungen und
 Straßen, finde Leute, die dort arbeiten, Schicht für Schicht, bilde in deinen Schulen Facharbeiter, Techniker und
-Ingenieure aus, erforsche neue Technologien, versorge alle mit Nahrung, halte im Winter die Häuser warm, bring
+Ingenieure aus, erforsche neue Technologien, versorge alle mit Nahrung, halte im Winter die Häuser warm, fördere Öl und Gas, bring
 Wasser in die Häuser, schaff den Abfall von den Straßen, bringe Waren und Baustoffe mit Lkw ans Ziel, ohne den Verkehr lahmzulegen, und lass dein Dorf **innerhalb von zwei Spieljahren auf 400
 Einwohner** wachsen, ohne ständige Stromausfälle, ohne Schulden und ohne es in Abgasen zu ersticken.
 
@@ -118,7 +118,8 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
   verbundenes Gebäude berührt: Eine Gruppe nebeneinanderliegender Gebäude ist verbunden, wenn eines davon das Netz
   berührt.
 - **Straßen**: Außer dem Strom muss jedes Gebäude mit einer Seite eine **mit dem Rathaus verbundene Straße**
-  berühren (Stromleitungen brauchen keine). Siehe [Straßen und Verkehr](#straßen-und-verkehr).
+  berühren (Stromleitungen brauchen keine), und gebaut werden kann nur, wo ein Trupp über die Straße hinkommt. Siehe
+  [Straßen und Verkehr](#straßen-und-verkehr).
 - **Nachfrage und Strom**: Nachts verbraucht die Stadt wenig, abends gegen 19 Uhr viel. Reicht der Strom nicht,
   auch nicht mit dem von außen gekauften, gibt es einen **Stromausfall**: Die Einwohner ärgern sich, und manche ziehen
   weg.
@@ -131,8 +132,8 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
     Temperatur des kommenden Tages;
   - **Kohle** liefert Tag und Nacht, verschmutzt aber die Luft, verbrennt die Kohle aus den **Minen** und ändert ihre
     Leistung nur langsam, um höchstens ein Viertel der Kapazität pro Stunde;
-  - **Gas** springt nur ein, wenn Strom fehlt, für die Spitzen am Abend, aber das Gas kommt vom Festland und kostet
-    jede Stunde Geld.
+  - **Gas** springt nur ein, wenn Strom fehlt, für die Spitzen am Abend; das Gas kaufst du Stunde für Stunde vom
+    Festland, oder du förderst es selbst aus deinen Gasbohrungen.
 - **Batterien** speichern den überschüssigen Strom und geben ihn bei Bedarf ab, zum Beispiel am Abend.
 - **Strom von außen**: Überschüssiger Strom wird **verkauft**, und was fehlt, wird zum doppelten Preis **gekauft**,
   über die **Grenzleitung** neben der Brücke; je mehr du in einer Stunde verkaufst, desto weniger ist er wert. Siehe
@@ -152,6 +153,10 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
 - **Bildung und Forschung**: Manche Gebäude brauchen Facharbeiter, Techniker oder Ingenieure, und die kommen nur aus
   den Schulen; Forschungslabore schalten neue Gebäude frei und verbessern die vorhandenen. Siehe [Bildung](#bildung)
   und [Forschung](#forschung).
+- **Gebäudestufen**: Solarparks, Windparks, Batterien, Kohlekraftwerke, Zementwerke und Bauernhöfe lassen sich bis
+  Stufe III ausbauen und produzieren mehr. Siehe [Gebäudestufen](#gebäudestufen).
+- **Öl und Gas**: Unter der Karte liegen Vorkommen, die du mit Ölquellen und Gasbohrungen erschließt, und in der Raffinerie wird aus
+  Rohöl Kraftstoff und Bitumen. Siehe [Öl und Gas](#öl-und-gas).
 
 ### Neues Spiel
 
@@ -183,8 +188,8 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
 | Stufe | Gebäude |
 |---|---|
 | **I Dorf** | Stromleitungen, Feldwege, Wohnviertel, Solarparks, Windparks, Kohlekraftwerke und Kohleminen, Batterien, Bauernhöfe, Parks, Brunnen, Entsorgungshöfe, Deponien, Berufsschulen |
-| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore; Wasserquellen der Stufe II |
-| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen und Stromleitungen der Stufe III (siehe [Forschung](#forschung)) |
+| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore, Ölquellen und Gasbohrungen, Tanklager; Wasserquellen der Stufe II; Gebäudestufe II |
+| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III; Gebäudestufe III. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen, Stromleitungen der Stufe III und die Raffinerie (siehe [Forschung](#forschung)) |
 | **IV Großstadt** | vorerst nichts Neues, außer dass der Brunnen des Rathauses weiter reicht: Die Stufe ist für die Gebäude der nächsten Updates da |
 
 - In der Liste sind noch gesperrte Gebäude ausgegraut, mit einem **Schloss**; fährst du mit der Maus darüber, siehst
@@ -215,6 +220,24 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
   oder bei der Arbeit ist und wie viele Stunden fehlen. Die Fenster Feld von Rathaus und Bauhof zeigen ihre Trupps,
   was sie tun und ihre Erfahrung.
 - Eine Baustelle lässt sich wie ein Gebäude abreißen, die Hälfte der Kosten wird erstattet.
+- Auch die **Ausbauten** von Gebäuden warten in derselben Warteschlange auf die Trupps (siehe
+  [Gebäudestufen](#gebäudestufen)).
+
+### Gebäudestufen
+
+- **Solarparks**, **Windparks**, **Batterien**, **Kohlekraftwerke**, **Zementwerke** und **Bauernhöfe** steigen auf
+  **Stufe II** (ab Kleinstadt) und auf **Stufe III** (ab Stadt). Ausgebaut wird im Fenster **Feld** mit **Ausbauen**
+  (das Symbol mit dem Pfeil, oben); der Tooltip nennt Kosten, Baustoffe, Dauer, Wirkung und was noch fehlt.
+- **Stufe II** produziert **25 %** mehr und braucht **einen Techniker** mehr; **Stufe III** produziert **50 %** mehr als
+  Stufe I und braucht außerdem **einen Ingenieur**. Die Wirkungen der Forschung kommen zu denen der Stufe hinzu. Ein
+  ausgebautes Zementwerk verbraucht mehr Strom.
+- Der Ausbau kostet Geld und Baustoffe (zum Beispiel ein Solarpark: Stufe II 480, 12 Zement und 4 Kunststoff, 6
+  Stunden; Stufe III 800, 30 Zement und 5 Kupfer, 12 Stunden) und eröffnet eine **Baustelle**: Bis der Trupp fertig
+  ist, produziert das Gebäude **ein Viertel** des Üblichen.
+- Manche Stufen brauchen eine Forschung: Solar II **Effiziente Module** und III **Fortschrittliche Module**, Wind II
+  **Höhere Turbinen**, Batterie II **Größere Batterien**, Kohlekraftwerk II **Effiziente Kessel**.
+- Ausgebaute Gebäude haben für jede Stufe ein eigenes Aussehen, und das Fenster Feld zeigt die aktuelle Stufe und die
+  Stunden des laufenden Ausbaus.
 
 ### Verbindungen zum Festland
 
@@ -322,7 +345,7 @@ Gebäude brauchen Leute, die sie betreiben.
   kostet 2.500, 40 Zement und 10 Kupfer (48 Stunden). Pro Stadt gibt es **höchstens zwei**: Ihre Punkte zählen
   zusammen.
 - Fenster **Forschung** (Taste **C** oder der Knopf mit dem Reagenzglas oben; auf dem Smartphone über das Blatt
-  **Mehr**): die **15 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
+  **Mehr**): die **19 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
   die laufende Forschung mit Balken, Punkten pro Tag und den restlichen Tagen, dazu die Warteschlange.
 - **Eine Forschung auf einmal**: Die anderen kommen **in die Warteschlange** (bis zu vier) und starten von selbst, der
   Reihe nach. Starten oder Einreihen kostet sofort etwas Geld, 300 bis 1.000; der eigentliche Preis sind die Punkte,
@@ -342,10 +365,14 @@ Gebäude brauchen Leute, die sie betreiben.
 | Stadt | **Vorsorgemedizin** | −20 % Krankheiten |
 | Stadt | **Entsalzung** | schaltet die Entsalzungsanlage frei |
 | Stadt | **Recycling** | −20 % erzeugter Abfall |
-| Industrie und Verkehr | **Prospektion** | zeigt die Kohle- und Steinreserve, bevor du die Mine oder den Steinbruch baust |
+| Stadt | **Düngemittel** | Bauernhöfe brauchen etwas Gas und ernten 20 % mehr |
+| Industrie und Verkehr | **Prospektion** | zeigt die Reserve an Kohle, Stein, Öl und Gas, bevor du die Mine, den Steinbruch oder die Bohrung baust |
 | Industrie und Verkehr | **Tiefbau** (nach Prospektion) | danach gebaute Minen und Steinbrüche: +30 % Reserve |
 | Industrie und Verkehr | **Logistik** | Lastwagen: +20 % Ladung |
 | Industrie und Verkehr | **Alleen** | schaltet die Allee frei |
+| Industrie und Verkehr | **Seismische Erkundung** (nach Prospektion) | zeigt tiefe Öl- und Gasvorkommen |
+| Industrie und Verkehr | **Raffination** | schaltet die Raffinerie frei |
+| Industrie und Verkehr | **Petrochemie** (nach Raffination) | die Raffinerie stellt auch Kunststoff her, statt eines Teils des Kraftstoffs |
 
 - Verbesserungen gelten für **alle** Gebäude dieser Art, auch für die schon gebauten.
 - In der Liste tragen noch zu erforschende Gebäude ein Schloss und „Erfordert die Forschung …“; auch die Tooltips von
@@ -429,7 +456,7 @@ knapp wird.
 - **Wärme**: Fällt die Temperatur unter **15 °C**, brauchen die Häuser Wärme, umso mehr, je kälter es ist und je mehr
   Einwohner es gibt. Das Spiel beginnt im Herbst, also brauchst du sie schon in den ersten Nächten; im Sommer nicht.
 - Die Wärme kommt zuerst aus den **Holzheizwerken**, dann aus den **Gaskesseln** der Wohnviertel. Die Kessel baust du
-  nicht: Sie sind schon da und kaufen Gas vom Festland.
+  nicht: Sie sind schon da, nutzen zuerst das Gas der Stadt (Bohrungen und Tanklager) und kaufen den Rest vom Festland.
 - **Kalte Häuser**: Fehlende Wärme kostet bis zu 20 Punkte **Zufriedenheit** („Kalte Häuser“ im Tooltip der
   Zufriedenheit) und verschlechtert die **Gesundheit**. Kalte Wohnviertel zeigen eine Schneeflocke, und die Warnung
   „Kalte Häuser“ erscheint über der Karte und im Ereignisprotokoll.
@@ -442,11 +469,13 @@ knapp wird.
 - **Gaskraftwerk** (Registerkarte Energie, ab Stufe II): 15 MW, kostet 900 und 30 Zement und wird in 24 Stunden gebaut.
   Es springt **nur an, wenn Strom fehlt**: nach den Batterien und bevor Strom gekauft wird. Es produziert nicht für den
   Verkauf. Bei voller Leistung verbrennt es 42 Gas pro Stunde und verschmutzt weniger als Kohle.
-- **Gas und Kraftstoff** werden Stunde für Stunde gekauft, nur so viel wie nötig, über die **Bundesstraße**, solange
-  Geld da ist: Gas kostet 1,20 pro Einheit, Kraftstoff 6, mit einem Markt in der Stadt weniger. Das Fenster Markt zeigt
-  die heutigen Preise.
+- **Gas und Kraftstoff**: Zuerst wird verbraucht, was die Stadt selbst hat, dann wird Stunde für Stunde gekauft, nur
+  so viel wie nötig, über die **Bundesstraße**, solange Geld da ist: Gas kostet 1,20 pro Einheit, Kraftstoff 6, mit
+  einem Markt in der Stadt weniger. Das Fenster Markt zeigt die heutigen Preise. Wie du Vorräte anlegst, steht unter
+  [Öl und Gas](#öl-und-gas).
 - **Gaskrise**: Einmal pro Winter, zwischen Mitte November und Ende Januar (nie in den ersten zwei Monaten eines
-  Spiels), kostet Gas zwei oder drei Wochen lang das **2,7-Fache** und Kraftstoff das 1,5-Fache. Die Warnung
+  Spiels), kostet gekauftes Gas zwei oder drei Wochen lang das **4-Fache** und Kraftstoff das 1,5-Fache. Das Gas aus
+  deinen Bohrungen und Tanklagern wird nicht teurer. Die Warnung
   „Spannungen beim Gas“ kommt drei Tage vorher. Während der Krise zahlen die Haushalte die Hälfte der höheren
   Heizkosten und die Stadt die andere Hälfte, und Strom zu kaufen ist oft billiger, als das Gaskraftwerk laufen zu
   lassen.
@@ -454,6 +483,46 @@ knapp wird.
   ein neues braucht also 4 Stunden bis zur vollen Leistung. Weiß das Netz nicht wohin mit dem Strom (Batterien voll,
   Verkauf am Limit), fährt es herunter und verbrennt weniger Kohle, kommt aber für die Abendspitze nicht schnell wieder
   hoch. Das Fenster Feld zeigt, ob es hoch- oder herunterfährt.
+- **Pipeline-Störung**: Ganz plötzlich, höchstens zweimal im Jahr und öfter im Winter, kommt zwei bis vier Tage lang
+  kein Gas vom Festland (nie während der Krise). Die Häuser nutzen nur das Gas aus Tanklagern und Bohrungen, die
+  Gaskraftwerke stehen still. Die Warnung kommt, wenn es passiert; das Fenster Haushalte zeigt, wie viele Stunden noch
+  fehlen.
+
+### Öl und Gas
+
+- **Vorkommen**: Unter der Karte liegen **Öl**- und **Gasvorkommen**, Blöcke von 2×2 Feldern Ebene, ein paar Felder vom
+  Rathaus entfernt; jedes Spiel hat mindestens eins von jeder Art, manchmal zwei. Auf der Karte sehen sie wie Ebene
+  aus: Die Ansicht **Vorkommen** zeigt sie (siehe [Kartenansichten](#kartenansichten)), und das Fenster Feld sagt, was
+  darunter liegt.
+- **Ölquelle** (Reiter Industrie, ab Kleinstadt): nur auf einem Ölvorkommen, fördert **3 Rohöl pro Stunde**, kostet
+  1.200, 15 Zement und 5 Kupfer (24 Stunden), verbraucht 0,8 MW und braucht 2 Arbeitskräfte und einen Facharbeiter.
+- **Gasbohrung** (Reiter Industrie, ab Kleinstadt): nur auf einem Gasvorkommen, **20 Gas pro Stunde**, kostet 1.000 und
+  15 Zement (24 Stunden), verbraucht 0,5 MW und braucht eine Arbeitskraft und einen Facharbeiter.
+- Ölquellen und Gasbohrungen arbeiten **Tag und Nacht**, jeden Tag; Lkw bringen das Geförderte in die Stadt.
+- **Ein Vorkommen geht zu Ende**: Die Anlage steht still, und nach **3 Tagen** baut der Trupp sie von selbst ab, ohne
+  Erstattung; das Feld wird wieder freie Ebene. Willst du das Feld sofort, reiß sie vorher ab, mit der normalen
+  Erstattung. Mit der Forschung **Prospektion** siehst du, wie viel noch übrig ist.
+- **Tiefe Vorkommen**: Mit der Forschung **Seismische Erkundung** erscheinen Felder von 3×3, zweieinhalbmal so
+  ergiebig; eine Bohrung dort kostet 60 % mehr und verbraucht doppelt so viel Strom.
+- **Raffinerie** (Reiter Industrie, ab Stadt, nach der Forschung **Raffination**; **eine pro Stadt**): Jede Stunde macht
+  sie aus 6 Rohöl **3 Kraftstoff** und **2 Bitumen**. Sie kostet 4.000, 80 Zement und 15 Kupfer (72 Stunden),
+  verbraucht 3 MW, braucht 6 Arbeitskräfte, 2 Facharbeiter, 2 Techniker und einen Ingenieur, arbeitet Tag und Nacht und
+  **verschmutzt** stark. Ohne Rohöl steht sie still („Steht still: kein Rohöl“). Mit der Forschung **Petrochemie**
+  stellt sie auch **Kunststoff** her, statt eines Teils des Kraftstoffs.
+- **Tanklager** (Reiter Verkehr, ab Kleinstadt; 700, 20 Zement und 2 Kupfer): Das Rathaus fasst **300 Gas, 60 Rohöl
+  und 30 Kraftstoff**, jedes angeschlossene Tanklager mit seiner Arbeitskraft fasst zusätzlich **600, 120 und 60**. Sind
+  die Tanklager voll, holen die Lkw nichts mehr ab, und die Ölquellen und Gasbohrungen stehen still.
+- **Wer Gas und Kraftstoff braucht** (Kessel, Gaskraftwerke, Lkw und, mit der Forschung **Düngemittel**, die
+  Bauernhöfe), nimmt **zuerst aus der Stadt** und kauft dann den Rest.
+- **Bitumen und Kunststoff**: Eine asphaltierte Straße braucht 1 Zement und 1 Bitumen, eine Allee 3 und 3; die Stufe II
+  von Solarparks, Windparks und Batterien braucht auch Kunststoff. Ohne Raffinerie werden sie von außen gekauft
+  (Bitumen 20, Kunststoff 40, Rohöl 4 pro Einheit), wie die anderen Baustoffe.
+- **Markt**: Rohöl, Bitumen und Kunststoff werden wie die anderen Baustoffe gekauft und verkauft. Gas und Kraftstoff
+  verkaufst du zu 70 % des normalen Preises, und mit der Schwelle **„Kauf unter“** kaufst du auf Vorrat, bis die
+  Tanklager voll sind; während der Krise und während einer Pipeline-Störung wird nicht auf Vorrat gekauft, nur was in
+  der Stunde gebraucht wird.
+- Das Fenster **Vorräte** und die Diagramme zeigen auch Rohöl, Gas, Kraftstoff, Bitumen und Kunststoff; im Verkehr
+  haben die Tankwagen eine eigene Farbe.
 
 ### Wasser
 
@@ -533,7 +602,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   Krankenhäusern dorthin, und vor den Kohleminen.
 - **Reichen die Baustoffe beim Bauen nicht**, wird der fehlende Teil sofort von außen gekauft (Holz 10, Zement 22
   pro Einheit). Man kann auch ohne Industrie spielen, aber es kostet mehr.
-- Du beginnst mit 200 Holz und 200 Zement.
+- Du beginnst mit 200 Holz und 200 Zement. Mit dem Öl kommen auch **Bitumen** und **Kunststoff** dazu (siehe
+  [Öl und Gas](#öl-und-gas)).
 - Der Knopf **Vorräte** neben der Kohle in der Leiste oben öffnet ein kleines Fenster mit Kohle, Holz, Stein,
   Zement und Nahrung und zeigt, wie viel jede Stunde hinzukommt und verbraucht wird (auch das Holz, das die
   Heizwerke verbrennen). Ein Klick daneben oder **Esc**
@@ -546,10 +616,13 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 - Jedes Gebäude außer Stromleitungen muss mit einer Seite eine **mit dem Rathaus verbundene Straße** berühren. Ohne
   Straße steht es still und zeigt das Signal „ohne Straße“. Du beginnst mit vier Feldwegen rund um das Rathaus und
   einem zur Bundesstraße.
+- **Gebaut wird nur, wo ein Trupp hinkommt**: Es braucht eine Straße, eine schon begonnene Straßenbaustelle oder
+  wenigstens einen freien Weg, über den eine Straße dorthin führen könnte. Sonst wird das Platzieren abgelehnt: „Keine
+  Straße kann hierher führen“. Stromleitungen legst du, wo du willst; Batterien folgen der Regel.
 - Werkzeug **Straße** (Taste **R** oder der erste Knopf der Liste): klicken oder ziehen, um **Feldwege** zu legen.
   Eine Straße kann unter einer Stromleitung verlaufen, aber nicht unter anderen Gebäuden.
 - Werkzeug **Straße ausbauen** (Taste **M**): **Feldweg → asphaltierte Straße** (ab Stufe II) **→ Allee** (ab
-  Stufe III, nach der Forschung **Alleen**). Jede Stufe trägt mehr Verkehr und ist schneller, kostet aber Zement.
+  Stufe III, nach der Forschung **Alleen**). Jede Stufe trägt mehr Verkehr und ist schneller, kostet aber Zement und Bitumen.
 - **Straßen werden als Baustelle gebaut**: Du zahlst sofort, dann erscheinen Leitkegel auf dem Feld, und ein **Trupp**
   arbeitet dort **1 Stunde** (Feldweg), **2 Stunden** (asphaltierte Straße) oder **4 Stunden** (Allee), **nachts, von
   22 bis 6 Uhr**, damit die Arbeit am Tag nicht stockt. Gebäude und Straßen warten in derselben Warteschlange auf die
@@ -603,7 +676,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   Knöpfe **„10 kaufen“** und **„10 verkaufen“** wirken sofort, auch außerhalb der Öffnungszeiten.
 - Verkäufe und Käufe erscheinen im Ereignisprotokoll und auf der Registerkarte **Geld** des Diagramms.
 - Der Kasten **Importierte Brennstoffe** zeigt die heutigen Preise für Gas und Kraftstoff, auch bevor du einen Markt
-  baust. Mit einem Markt in der Stadt kosten sie weniger, ohne Aufschlag. Man kann sie weder lagern noch verkaufen.
+  baust. Mit einem Markt in der Stadt kosten sie weniger, ohne Aufschlag, und du kannst sie auch verkaufen oder auf
+  Vorrat kaufen (siehe [Öl und Gas](#öl-und-gas)).
 
 ### Leitungsverluste
 
@@ -656,7 +730,7 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 ### Kartenansichten
 
 - Der Knopf **Ansichten** oben links auf der Karte (Taste **I**) färbt die Karte nach einem Thema: **Verkehr**,
-  **Stromnetz**, **Wasser** oder **Abfall und Deponien**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
+  **Stromnetz**, **Wasser**, **Abfall und Deponien** oder **Vorkommen**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
   eine **Legende** die Farben und sagt, was unter der Maus liegt. **Esc** schaltet die Ansicht aus.
   - **Verkehr**: die Straßen nach ihrer Auslastung.
   - **Stromnetz**: verbundene und nicht verbundene Gebäude, Leitungen nach Stufe.
@@ -664,8 +738,10 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
     bei eingeschalteter Ansicht tragen ausgebaute Quellen das Schild II oder III.
   - **Abfall und Deponien**: wie voll die Deponien sind, der Bereich von Gestank und Grundwasser, stillstehende
     Brunnen.
+  - **Vorkommen**: Kohle, Öl und Gas; mit der Forschung Prospektion auch, wie viel noch übrig ist, mit Seismische
+    Erkundung die tiefen Vorkommen (gestrichelt); ein Kreuz auf erschöpften Vorkommen.
 - **Beim Platzieren öffnet sich die passende Ansicht von selbst**: Straßen für den Verkehr, Leitungen und Umspannwerke
-  für das Stromnetz, Wasserquellen und Wohnviertel für das Wasser, Deponien und Entsorgungshöfe für den Abfall. Danach
+  für das Stromnetz, Wasserquellen und Wohnviertel für das Wasser, Deponien und Entsorgungshöfe für den Abfall, Ölquellen und Gasbohrungen für die Vorkommen. Danach
   kommt die vorherige zurück. In den Einstellungen lässt sich das ausschalten („Automatische Ansichten beim
   Platzieren“).
 - Wählst du eine Wasserquelle, folgt das Quadrat ihrer Reichweite der Maus, und die Legende sagt, wie viele Häuser
@@ -965,13 +1041,12 @@ es, wenn das passiert.
 
 Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich ändern.
 
-- **Gebäudestufen**: Solar- und Windparks, Kraftwerke und Industrie steigen auf und produzieren mehr.
-- **Öl und Raffinerie**: Öl- und Gasfelder zum Erschließen und eine Raffinerie.
 - **Energiewende**: Forschung, die hilft, Kohle und Gas hinter dir zu lassen, mit Technologien wie Wärmepumpen.
 - **Verschleiß und Reparaturen**: Gebäude nutzen sich ab, und die Trupps reparieren sie mit deinen Baustoffen; danach
   Streiks und Notfälle, für alle, die sie wählen.
 - **Neue Karten**: Karten in verschiedenen Größen, in jedem Spiel eine andere Karte, Flüsse und Brücken und eine
   Minikarte.
+- **Mehr Sprachen**: Russisch, Chinesisch, Japanisch, Koreanisch, Portugiesisch und Polnisch.
 - **Tutorial in Stufen**: eine Anleitung zu Beginn, dann Level mit wenigen Gebäuden auf einmal, mit Beispielen
   erklärt.
 - **Beta**: Nach dem Tutorial geht das Spiel in die Beta-Phase, mit allen Hauptteilen.
@@ -979,7 +1054,6 @@ Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich änd
 
 ## Bekannte Probleme
 
-- Mit **0.14 oder früher** gespeicherte Spiele werden **ohne Fachkräfte** geladen (Facharbeiter, Techniker, Ingenieure): Schulen und Labor bleiben ohne Personal. Für Bildung und Forschung beginnst du am besten ein neues Spiel; die Korrektur kommt mit der nächsten Version.
 - Die Versionen für **Windows** und **macOS** wurden noch nicht auf echten Computern getestet: Wenn etwas nicht
   klappt, [sag Bescheid](#ein-problem-oder-eine-idee-melden).
 - Die **Android**-Version wird von Hand installiert, außerhalb des Play Store.
@@ -1024,6 +1098,8 @@ weiterverbreiten, verkaufen oder verändern: Wenn jemand anderes spielen soll, s
 Einzelheiten stehen in [LICENSE.md](LICENSE.md) (auf Italienisch, mit einer Zusammenfassung auf Englisch).
 
 ## Credits
+
+Im Spiel öffnest du die Seite **Mitwirkende** über das Startmenü.
 
 Entworfen und umgesetzt von **Marco Scarlino**, mit Unity und mit Hilfe von KI-Werkzeugen für Code, Grafik und
 Übersetzungen.

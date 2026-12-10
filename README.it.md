@@ -21,7 +21,7 @@
 **Sei il gestore elettrico di una cittadina che cresce.** Ogni ora la città chiede energia: poca di notte, tanta
 la sera. Costruisci centrali, impianti solari, parchi eolici e batterie, collega tutto con le linee elettriche e
 le strade, trova chi ci lavori, un turno dopo l'altro, forma operai, tecnici e ingegneri nelle scuole, fai ricerca
-per sbloccare tecnologie nuove, dai da mangiare a tutti, scalda le case d'inverno, porta
+per sbloccare tecnologie nuove, dai da mangiare a tutti, scalda le case d'inverno, estrai petrolio e gas, porta
 l'acqua nelle case e togli i rifiuti dalle strade, porta merci e materiali coi camion senza intasare il traffico, e fai crescere il villaggio fino a **400 abitanti in due anni di gioco**, senza blackout continui, senza
 debiti e senza soffocarlo di inquinamento.
 
@@ -115,7 +115,8 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
   oppure un'altra costruzione già collegata: un gruppo di costruzioni attaccate è collegato se una di loro tocca
   la rete.
 - **Le strade**: oltre alla corrente, ogni costruzione deve toccare con un lato una **strada collegata al
-  municipio** (le linee elettriche no). Vedi [Strade e traffico](#strade-e-traffico).
+  municipio** (le linee elettriche no), e si posa solo dove una squadra può arrivare su strada. Vedi
+  [Strade e traffico](#strade-e-traffico).
 - **Domanda ed energia**: la città consuma poco di notte e molto la sera, verso le 19. Se l'energia non basta, e
   nemmeno quella comprata da fuori, c'è il **blackout**: gli abitanti si arrabbiano e qualcuno se ne va.
 - **Le fonti**:
@@ -126,8 +127,8 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
     del giorno che viene;
   - il **carbone** produce giorno e notte, ma inquina, consuma il carbone estratto dalle **miniere** e cambia
     potenza piano, al più di un quarto della capacità all'ora;
-  - il **gas** si accende solo quando l'energia manca, per i picchi della sera, ma il gas arriva dalla terraferma e
-    costa denaro a ogni ora.
+  - il **gas** si accende solo quando l'energia manca, per i picchi della sera; il gas si compra dalla terraferma,
+    ora per ora, oppure lo estrai tu dai tuoi pozzi.
 - **Batterie**: accumulano l'energia in più e la restituiscono quando serve, per esempio la sera.
 - **Corrente da fuori**: l'energia in più si **vende** e quella che manca si **compra**, al doppio del prezzo, dalla
   **linea di confine** accanto al ponte; più ne vendi in un'ora, meno vale. Vedi
@@ -147,6 +148,10 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
 - **Istruzione e ricerca**: alcune costruzioni vogliono operai, tecnici o ingegneri, che vengono solo dalle scuole; i
   laboratori fanno ricerca, che sblocca costruzioni nuove e migliora quelle che hai. Vedi [Istruzione](#istruzione) e
   [Ricerca](#ricerca).
+- **Livelli degli edifici**: impianti solari, parchi eolici, batterie, centrali a carbone, cementifici e fattorie si
+  potenziano fino al livello III e producono di più. Vedi [Livelli degli edifici](#livelli-degli-edifici).
+- **Petrolio e gas**: sotto la mappa ci sono giacimenti da sfruttare con i pozzi, e il greggio diventa carburante e
+  bitume in raffineria. Vedi [Petrolio e gas](#petrolio-e-gas).
 
 ### Nuova partita
 
@@ -176,8 +181,8 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
 | Livello | Costruzioni |
 |---|---|
 | **I villaggio** | linee, sterrate, quartieri, impianti solari, parchi eolici, centrali e miniere di carbone, batterie, fattorie, parchi, pozzi, centri di raccolta, discariche, scuole professionali |
-| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori; fonti d'acqua di livello II |
-| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III. Con la ricerca: viali, pompaggio, desalinizzatori e linee di livello III (vedi [Ricerca](#ricerca)) |
+| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori, pozzi di petrolio e di gas, serbatoi; fonti d'acqua di livello II; livello II degli edifici |
+| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III; livello III degli edifici. Con la ricerca: viali, pompaggio, desalinizzatori, linee di livello III e la raffineria (vedi [Ricerca](#ricerca)) |
 | **IV città** | per ora niente di nuovo, salvo il pozzo del municipio che arriva più lontano: servirà alle costruzioni dei prossimi aggiornamenti |
 
 - Nella lista le costruzioni ancora bloccate sono spente, con il **lucchetto**; passando il mouse si legge il livello
@@ -207,6 +212,24 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
   lavoro e quante ore mancano. Le Caselle del municipio e dell'Officina mostrano le squadre, che cosa fanno e la loro
   esperienza.
 - Un cantiere si demolisce come una costruzione, con il rimborso di metà della spesa.
+- Anche i **potenziamenti** degli edifici aspettano le squadre nella stessa fila (vedi
+  [Livelli degli edifici](#livelli-degli-edifici)).
+
+### Livelli degli edifici
+
+- **Impianti solari**, **parchi eolici**, **batterie**, **centrali a carbone**, **cementifici** e **fattorie** salgono al
+  **livello II** (da paese) e al **livello III** (da cittadina). Si potenziano dalla **Casella**, con **Potenzia**
+  (l'icona con la freccia in alto); il tooltip dice costo, materiali, durata, effetto e che cosa manca.
+- Il **livello II** produce il **25 %** in più e vuole **un tecnico** in più; il **livello III** produce il **50 %** in
+  più rispetto al I e vuole anche **un ingegnere**. Gli effetti della ricerca si sommano a quelli del livello. Il
+  cementificio potenziato consuma più corrente.
+- Il potenziamento costa denaro e materiali (per esempio un impianto solare: livello II 480, 12 di cemento e 4 di
+  plastica, 6 ore; livello III 800, 30 di cemento e 5 di rame, 12 ore) e apre un **cantiere**: finché la squadra non ha
+  finito, l'edificio produce **un quarto** del solito.
+- Alcuni livelli vogliono una ricerca: il solare II **Pannelli efficienti** e il III **Pannelli avanzati**, l'eolico II
+  **Turbine più alte**, la batteria II **Batterie capienti**, la centrale a carbone II **Caldaie efficienti**.
+- Gli edifici potenziati hanno un disegno proprio per ogni livello, e la Casella mostra il livello attuale e le ore del
+  potenziamento in corso.
 
 ### Collegamenti con la terraferma
 
@@ -306,7 +329,7 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
   ricerca all'ora** alla ricerca in corso. Vuole 2 ingegneri e 1 tecnico, consuma 1 MW, è aperto dalle 8 alle 17 dal
   lunedì al venerdì, si costruisce in pianura o in collina e costa 2 500, 40 di cemento e 10 di rame (48 ore). Se ne
   possono avere **al massimo due** per città: i punti si sommano.
-- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **15
+- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **19
   ricerche** in tre colonne, **Energia e rete**, **Città** e **Industria e trasporti**. In cima la ricerca in corso, con
   la barra, i punti al giorno e i giorni che mancano, e la coda.
 - **Una ricerca alla volta**: le altre si mettono **in coda** (fino a quattro) e partono da sole, nell'ordine. Avviarla
@@ -327,10 +350,14 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
 | Città | **Medicina preventiva** | −20 % di malattie |
 | Città | **Desalinizzazione** | sblocca il desalinizzatore |
 | Città | **Riciclo** | −20 % di rifiuti prodotti |
-| Industria e trasporti | **Prospezione** | mostra la riserva di carbone e di pietra prima di costruire la miniera o la cava |
+| Città | **Fertilizzanti** | le fattorie usano un po' di gas e raccolgono il 20 % in più |
+| Industria e trasporti | **Prospezione** | mostra la riserva di carbone, pietra, petrolio e gas prima di costruire la miniera, la cava o il pozzo |
 | Industria e trasporti | **Estrazione profonda** (dopo Prospezione) | miniere e cave costruite dopo: +30 % di riserva |
 | Industria e trasporti | **Logistica** | camion: +20 % di carico |
 | Industria e trasporti | **Viali** | sblocca il viale |
+| Industria e trasporti | **Rilievi sismici** (dopo Prospezione) | mostra i giacimenti profondi di petrolio e gas |
+| Industria e trasporti | **Raffinazione** | sblocca la raffineria |
+| Industria e trasporti | **Petrolchimica** (dopo Raffinazione) | la raffineria fa anche plastica, al posto di parte del carburante |
 
 - I miglioramenti valgono per **tutte** le costruzioni di quel tipo, anche quelle già costruite.
 - Nella lista le costruzioni ancora da ricercare hanno il lucchetto e «Serve la ricerca …»; anche i tooltip di
@@ -412,7 +439,7 @@ sta per finire.
 - **Calore**: quando la temperatura scende sotto i **15 °C** le case chiedono calore, tanto più quanto fa freddo e
   quanti più abitanti ci sono. La partita comincia in autunno, quindi serve già dalle prime notti; d'estate no.
 - Il calore lo danno prima le **centrali termiche a legna**, poi le **caldaie a gas** dei quartieri. Le caldaie non si
-  costruiscono: ci sono già e comprano il gas dalla terraferma.
+  costruiscono: ci sono già, usano prima il gas della città (pozzi e serbatoi) e comprano il resto dalla terraferma.
 - **Case al freddo**: il calore che manca toglie fino a 20 punti di **felicità** («Freddo nelle case» nel tooltip
   della felicità) e peggiora la **salute**. I quartieri al freddo mostrano un fiocco di neve, e l'avviso «Case al
   freddo» compare sopra la mappa e nel registro degli eventi.
@@ -426,16 +453,55 @@ sta per finire.
 - **Centrale a gas** (scheda Energia, da paese): 15 MW, costa 900 e 30 di cemento e si costruisce in 24 ore. Si accende
   **solo quando l'energia manca**: dopo le batterie e prima di comprare corrente. Non produce per vendere. A pieno
   brucia 42 di gas all'ora, e inquina meno del carbone.
-- **Gas e carburante** si comprano ora per ora, solo quanto serve, dalla **strada statale**, finché c'è denaro: il gas
-  costa 1,20 all'unità, il carburante 6, meno con un Mercato in città. Il pannello Mercato mostra i prezzi di oggi.
+- **Gas e carburante**: prima si usano quelli della città, poi si comprano ora per ora, solo quanto serve, dalla
+  **strada statale**, finché c'è denaro: il gas costa 1,20 all'unità, il carburante 6, meno con un Mercato in città. Il
+  pannello Mercato mostra i prezzi di oggi. Per farne scorta vedi [Petrolio e gas](#petrolio-e-gas).
 - **Crisi del gas**: una volta per inverno, fra metà novembre e fine gennaio (mai nei primi due mesi di partita), per
-  due o tre settimane il gas costa **2,7 volte** tanto e il carburante 1,5 volte. L'avviso «Tensioni sul gas» arriva
+  due o tre settimane il gas comprato costa **4 volte** tanto e il carburante 1,5 volte. Il gas dei tuoi pozzi e dei
+  tuoi serbatoi non rincara. L'avviso «Tensioni sul gas» arriva
   tre giorni prima. Durante la crisi metà del rincaro del riscaldamento lo pagano le famiglie e metà il comune, e
   comprare la corrente spesso costa meno che accendere la centrale a gas.
 - **Il carbone è lento**: una centrale a carbone cambia potenza al più di un quarto della sua capacità all'ora, quindi
   una nuova ci mette 4 ore ad arrivare al massimo. Quando la rete non sa dove mettere l'energia (batterie piene,
   vendita al limite) scende e brucia meno carbone, ma poi non risale in fretta per il picco della sera. La Casella dice
   se è in salita o in discesa.
+- **Guasto al gasdotto**: all'improvviso, al più due volte l'anno e più spesso d'inverno, il gas dalla terraferma non
+  arriva per due-quattro giorni (mai durante la crisi). Le case usano solo il gas dei serbatoi e dei pozzi, le centrali a
+  gas restano ferme. L'avviso arriva quando succede; il pannello Famiglie dice quante ore mancano.
+
+### Petrolio e gas
+
+- **Giacimenti**: sotto la mappa ci sono giacimenti di **petrolio** e di **gas**, blocchi di 2×2 caselle di pianura a
+  qualche casella dal municipio; ogni partita ne ha almeno uno per tipo, a volte due. Sulla mappa sembrano pianura: li
+  mostra la vista **Giacimenti** (vedi [Viste della mappa](#viste-della-mappa)), e la Casella dice che cosa c'è sotto.
+- **Pozzo di petrolio** (scheda Industria, da paese): si posa solo su un giacimento di petrolio, estrae **3 di greggio
+  all'ora**, costa 1 200, 15 di cemento e 5 di rame (24 ore), consuma 0,8 MW e vuole 2 lavoratori e un operaio.
+- **Pozzo di gas** (scheda Industria, da paese): solo su un giacimento di gas, **20 di gas all'ora**, costa 1 000 e 15 di
+  cemento (24 ore), consuma 0,5 MW e vuole un lavoratore e un operaio.
+- I pozzi lavorano **giorno e notte**, tutti i giorni; i camion portano quello che estraggono in città.
+- **Un giacimento finisce**: il pozzo si ferma e dopo **3 giorni** la squadra lo smonta da sola, senza rimborso; la
+  casella torna pianura libera. Se vuoi la casella subito, demoliscilo prima, con il rimborso normale. Con la ricerca
+  **Prospezione** vedi quanto resta.
+- **Giacimenti profondi**: con la ricerca **Rilievi sismici** compaiono campi di 3×3 caselle, due volte e mezzo più
+  ricchi; un pozzo lì costa il 60 % in più e consuma il doppio della corrente.
+- **Raffineria** (scheda Industria, da cittadina, dopo la ricerca **Raffinazione**; **una per città**): ogni ora
+  trasforma 6 di greggio in **3 di carburante** e **2 di bitume**. Costa 4 000, 80 di cemento e 15 di rame (72 ore),
+  consuma 3 MW, vuole 6 lavoratori, 2 operai, 2 tecnici e un ingegnere, lavora giorno e notte e **inquina** molto. Senza
+  greggio si ferma («Ferma: manca greggio»). Con la ricerca **Petrolchimica** fa anche **plastica**, al posto di parte
+  del carburante.
+- **Serbatoi** (scheda Trasporti, da paese; 700, 20 di cemento e 2 di rame): il municipio tiene **300 di gas, 60 di
+  greggio e 30 di carburante**, ogni serbatoio collegato e con il suo lavoratore ne aggiunge **600, 120 e 60**. A
+  serbatoi pieni i camion non raccolgono e i pozzi si fermano.
+- **Chi usa gas e carburante** (caldaie, centrali a gas, camion e, con la ricerca **Fertilizzanti**, le fattorie)
+  prende **prima dalla città**, poi compra il resto.
+- **Bitume e plastica**: una strada asfaltata usa 1 di cemento e 1 di bitume, un viale 3 e 3; i livelli II di impianti
+  solari, parchi eolici e batterie usano anche la plastica. Senza raffineria si comprano da fuori (bitume 20, plastica
+  40, greggio 4 l'unità), come gli altri materiali.
+- **Mercato**: greggio, bitume e plastica si comprano e si vendono come gli altri materiali. Gas e carburante si vendono
+  al 70 % del prezzo normale e, con la soglia **«Compra sotto»**, si comprano per fare scorta fino a riempire i serbatoi;
+  durante la crisi e durante il guasto non si compra per fare scorta, solo quello che serve nell'ora.
+- Il pannello **Scorte** e i grafici hanno anche greggio, gas, carburante, bitume e plastica; nel traffico le
+  autocisterne hanno un colore loro.
 
 ### Acqua
 
@@ -508,7 +574,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   ospedali, e prima delle miniere di carbone.
 - **Se i materiali non bastano** quando costruisci, la parte che manca si compra subito da fuori (legname 10,
   cemento 22 l'unità). Si può giocare anche senza industrie, ma costa di più.
-- Si parte con 200 di legname e 200 di cemento.
+- Si parte con 200 di legname e 200 di cemento. Con il petrolio arrivano anche **bitume** e **plastica** (vedi
+  [Petrolio e gas](#petrolio-e-gas)).
 - Il pulsante **Scorte**, accanto al carbone nella barra in alto, apre un piccolo pannello con carbone, legname,
   pietra, cemento e cibo, e quanto entra ed esce ogni ora (compreso il legname bruciato dalle centrali termiche). Si chiude con un clic fuori o con **Esc**.
 - Il pannello **Casella** mostra quanto produce e consuma un'industria, e «fermo: manca pietra» quando è finita.
@@ -518,10 +585,13 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 - Ogni costruzione, linee escluse, deve toccare con un lato una **strada collegata al municipio**. Senza strada è
   ferma e mostra il segnale «senza strada». Si parte con quattro sterrate attorno al municipio e una verso la strada
   statale.
+- **Si posa solo dove una squadra può arrivare**: serve una strada, un cantiere di strada già aperto o almeno un
+  passaggio libero da cui una strada potrebbe arrivarci. Altrimenti la posa è rifiutata: «Nessuna strada può arrivare
+  qui». Le linee elettriche si stendono dove vuoi; le batterie seguono la regola.
 - Strumento **Strada** (tasto **R**, o il primo pulsante della lista): clic o trascina per posare le **sterrate**.
   Una strada può passare sotto una linea elettrica, ma non sotto altre costruzioni.
 - Strumento **Migliora strada** (tasto **M**): **sterrata → strada asfaltata** (da paese) **→ viale** (da
-  cittadina, dopo la ricerca **Viali**). Ogni livello porta più traffico ed è più veloce, ma costa cemento.
+  cittadina, dopo la ricerca **Viali**). Ogni livello porta più traffico ed è più veloce, ma costa cemento e bitume.
 - **Le strade si costruiscono in cantiere**: paghi subito, poi sulla casella compaiono i coni e una **squadra** la
   lavora per **1 ora** (sterrata), **2 ore** (strada asfaltata) o **4 ore** (viale), **di notte, dalle 22 alle 6**, per
   non fermare il lavoro di giorno. Edifici e strade aspettano le squadre nella stessa fila, nell'ordine in cui li hai
@@ -571,7 +641,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   **«Compra 10»** e **«Vendi 10»** valgono subito, anche fuori orario.
 - Vendite e acquisti compaiono nel registro degli eventi e nella scheda **Denaro** del grafico.
 - Il riquadro **Combustibili importati** mostra i prezzi di oggi di gas e carburante, anche prima di costruire il
-  Mercato. Con un Mercato in città costano meno, senza sovrapprezzo. Non si tengono in magazzino e non si vendono.
+  Mercato. Con un Mercato in città costano meno, senza sovrapprezzo, e si possono anche vendere o comprare per fare scorta
+  (vedi [Petrolio e gas](#petrolio-e-gas)).
 
 ### Perdite di linea
 
@@ -622,15 +693,17 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 ### Viste della mappa
 
 - Il pulsante **Viste** in alto a sinistra sulla mappa (tasto **I**) colora la mappa secondo un tema: **Traffico**,
-  **Rete elettrica**, **Acqua** o **Rifiuti e discariche**. Il resto della mappa si scurisce, e in basso a sinistra una
+  **Rete elettrica**, **Acqua**, **Rifiuti e discariche** o **Giacimenti**. Il resto della mappa si scurisce, e in basso a sinistra una
   **legenda** spiega i colori e dice che cosa c'è sotto il mouse. **Esc** spegne la vista.
   - **Traffico**: le strade secondo quanto sono cariche.
   - **Rete elettrica**: costruzioni collegate e scollegate, linee per livello.
   - **Acqua**: il raggio delle fonti, le case servite, servite in parte, senz'acqua o fuori dal raggio; con la vista
     accesa le fonti potenziate portano la targhetta II o III.
   - **Rifiuti e discariche**: quanto sono piene le discariche, l'area dell'odore e della falda, i pozzi fermi.
+  - **Giacimenti**: carbone, petrolio e gas; con la ricerca Prospezione anche quanto resta, con Rilievi sismici i
+    giacimenti profondi (tratteggiati); una croce sui giacimenti esauriti.
 - **Durante la posa la vista giusta si apre da sola**: strade per il traffico, linee e trasformatori per la rete,
-  fonti d'acqua e quartieri per l'acqua, discariche e centri di raccolta per i rifiuti. Finita la posa torna quella di
+  fonti d'acqua e quartieri per l'acqua, discariche e centri di raccolta per i rifiuti, pozzi di petrolio e di gas per i giacimenti. Finita la posa torna quella di
   prima. Si spegne nelle Impostazioni («Viste automatiche durante la posa»).
 - Quando scegli una fonte d'acqua, il quadrato del suo raggio segue il mouse e la legenda dice quante case entrerebbero
   e quante oggi sono senz'acqua.
@@ -919,20 +992,18 @@ I salvataggi di una versione alpha potrebbero non funzionare con la versione suc
 
 Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 
-- **Livelli degli edifici**: impianti, centrali e industrie che salgono di livello e producono di più.
-- **Petrolio e raffineria**: giacimenti di petrolio e gas da sfruttare, e una raffineria.
 - **Transizione energetica**: con la ricerca, tecnologie per lasciarsi alle spalle carbone e gas, come le pompe di
   calore.
 - **Usura e riparazioni**: le costruzioni si consumano e le squadre le riparano con i materiali che hai; poi scioperi
   ed emergenze, per chi le sceglie.
 - **Mappe nuove**: mappe di dimensioni diverse, una mappa diversa a ogni partita, fiumi e ponti, e una minimappa.
+- **Più lingue**: russo, cinese, giapponese, coreano, portoghese e polacco.
 - **Tutorial a livelli**: una guida all'inizio, poi livelli con poche costruzioni alla volta, spiegate con esempi.
 - **Beta**: dopo il tutorial il gioco passa alla fase beta, con tutte le parti principali.
 - **Dopo la 1.0**: più città collegate fra loro e la vista isometrica.
 
 ## Problemi noti
 
-- Le partite salvate con la **0.14 o prima** si caricano **senza lavoratori qualificati** (operai, tecnici, ingegneri): scuole e laboratorio restano senza personale. Per l'istruzione e la ricerca conviene cominciare una partita nuova; la correzione arriva nella prossima versione.
 - Le versioni per **Windows** e **macOS** non sono ancora state provate su computer veri: se qualcosa non va,
   [segnalalo](#segnalare-un-problema-o-unidea).
 - La versione **Android** si installa a mano, fuori dal Play Store.
@@ -975,6 +1046,8 @@ modificarlo: per farlo giocare a qualcuno, mandagli il link di questa pagina. I 
 [LICENSE.md](LICENSE.md).
 
 ## Crediti
+
+Nel gioco la pagina **Crediti** si apre dal menu iniziale.
 
 Ideazione e realizzazione di **Marco Scarlino**, con Unity e con l'aiuto di strumenti di intelligenza artificiale
 per il codice, la grafica e le traduzioni.

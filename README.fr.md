@@ -22,7 +22,7 @@
 peu la nuit, beaucoup le soir. Construis des centrales, des centrales solaires, des parcs éoliens et des batteries,
 relie le tout par des lignes électriques et des routes, trouve des gens pour y travailler, équipe après équipe,
 forme des ouvriers, des techniciens et des ingénieurs dans tes écoles, recherche de nouvelles technologies, nourris tout
-le monde, chauffe les maisons en hiver, apporte l'eau aux maisons et débarrasse les rues des déchets,
+le monde, chauffe les maisons en hiver, extrais du pétrole et du gaz, apporte l'eau aux maisons et débarrasse les rues des déchets,
 transporte marchandises et matériaux en camion sans bloquer la circulation, et fais grandir
 ton village jusqu'à **400 habitants en deux ans de jeu**, sans pannes à répétition, sans dettes et sans l'étouffer
 sous la pollution.
@@ -121,7 +121,8 @@ par exemple « Jour 1 · dim 18/10/2020 · 08:00 ».
   mairie et la prolongent, y compris en diagonale. Un bâtiment est raccordé s'il touche la mairie, une ligne ou un
   autre bâtiment raccordé : un groupe de bâtiments accolés est raccordé si l'un d'eux touche le réseau.
 - **Les routes** : en plus du courant, chaque bâtiment doit toucher par un côté une **route reliée à la mairie**
-  (les lignes électriques n'en ont pas besoin). Voir [Routes et trafic](#routes-et-trafic).
+  (les lignes électriques n'en ont pas besoin), et il ne se pose que là où une équipe peut arriver par la route. Voir
+  [Routes et trafic](#routes-et-trafic).
 - **Demande et énergie** : la ville consomme peu la nuit et beaucoup le soir, vers 19 h. S'il n'y a pas assez
   d'énergie, même avec celle achetée à l'extérieur, c'est la **panne** : les habitants se fâchent et certains s'en
   vont.
@@ -134,8 +135,8 @@ par exemple « Jour 1 · dim 18/10/2020 · 08:00 ».
     vent et la température de la journée qui vient ;
   - le **charbon** produit jour et nuit, mais il pollue, brûle le charbon extrait par les **mines** et change de
     puissance lentement, d'un quart de sa capacité par heure au plus ;
-  - le **gaz** ne s'allume que quand l'énergie manque, pour les pointes du soir, mais le gaz vient du continent et
-    coûte de l'argent à chaque heure.
+  - le **gaz** ne s'allume que quand l'énergie manque, pour les pointes du soir ; le gaz s'achète au continent,
+    heure par heure, ou bien tu l'extrais toi-même de tes puits.
 - **Les batteries** stockent l'énergie en trop et la restituent quand il le faut, par exemple le soir.
 - **Le courant de l'extérieur** : l'énergie en trop est **vendue**, et celle qui manque est **achetée** au double du
   prix, par la **ligne frontalière** à côté du pont ; plus tu en vends en une heure, moins elle vaut. Voir
@@ -155,6 +156,10 @@ par exemple « Jour 1 · dim 18/10/2020 · 08:00 ».
 - **Éducation et recherche** : certains bâtiments veulent des ouvriers, des techniciens ou des ingénieurs, qui ne
   viennent que des écoles ; les laboratoires débloquent de nouveaux bâtiments et améliorent ceux que tu as. Voir
   [Éducation](#éducation) et [Recherche](#recherche).
+- **Niveaux des bâtiments** : centrales solaires, parcs éoliens, batteries, centrales à charbon, cimenteries et fermes
+  s'améliorent jusqu'au niveau III et produisent plus. Voir [Niveaux des bâtiments](#niveaux-des-bâtiments).
+- **Pétrole et gaz** : sous la carte, il y a des gisements à exploiter avec des puits, et la raffinerie transforme le
+  pétrole brut en carburant et en bitume. Voir [Pétrole et gaz](#pétrole-et-gaz).
 
 ### Nouvelle partie
 
@@ -185,8 +190,8 @@ La mairie grandit avec la ville : **I village**, **II bourg**, **III petite vill
 | Niveau | Bâtiments |
 |---|---|
 | **I village** | lignes, chemins de terre, quartiers, centrales solaires, parcs éoliens, centrales et mines de charbon, batteries, fermes, parcs, puits, centres de collecte, décharges, écoles professionnelles |
-| **II bourg** | routes goudronnées, entrepôts, parcs de camions, scieries, carrières, serres, entrepôts frigorifiques, bateaux de pêche, centrales à gaz, chaufferies au bois, Marché, Atelier municipal, châteaux d'eau, prises d'eau du lac, instituts techniques, laboratoires ; sources d'eau de niveau II |
-| **III petite ville** | cimenteries, transformateurs, hôpitaux, universités ; sources d'eau de niveau III. Avec la recherche : avenues, stations de pompage, usines de dessalement et lignes de niveau III (voir [Recherche](#recherche)) |
+| **II bourg** | routes goudronnées, entrepôts, parcs de camions, scieries, carrières, serres, entrepôts frigorifiques, bateaux de pêche, centrales à gaz, chaufferies au bois, Marché, Atelier municipal, châteaux d'eau, prises d'eau du lac, instituts techniques, laboratoires, puits de pétrole et de gaz, réservoirs ; sources d'eau de niveau II ; niveau II des bâtiments |
+| **III petite ville** | cimenteries, transformateurs, hôpitaux, universités ; sources d'eau de niveau III ; niveau III des bâtiments. Avec la recherche : avenues, stations de pompage, usines de dessalement, lignes de niveau III et la raffinerie (voir [Recherche](#recherche)) |
 | **IV ville** | rien de nouveau pour l'instant, sauf le puits de la mairie qui porte plus loin : ce niveau servira aux bâtiments des prochaines mises à jour |
 
 - Dans la liste, les bâtiments encore bloqués sont grisés, avec un **cadenas** ; en passant la souris dessus, tu lis
@@ -216,6 +221,26 @@ La mairie grandit avec la ville : **I village**, **II bourg**, **III petite vill
   travail et combien d'heures il reste. Les panneaux Case de la mairie et de l'Atelier municipal montrent leurs
   équipes, ce qu'elles font et leur expérience.
 - Un chantier se démolit comme un bâtiment, avec le remboursement de la moitié du coût.
+- Les **améliorations** des bâtiments attendent elles aussi les équipes dans la même file (voir
+  [Niveaux des bâtiments](#niveaux-des-bâtiments)).
+
+### Niveaux des bâtiments
+
+- Les **centrales solaires**, **parcs éoliens**, **batteries**, **centrales à charbon**, **cimenteries** et **fermes**
+  montent au **niveau II** (à partir du bourg) et au **niveau III** (à partir de la petite ville). On les améliore
+  depuis le panneau **Case**, avec **Améliorer** (l'icône avec la flèche vers le haut) ; l'info-bulle indique le coût,
+  les matériaux, la durée, l'effet et ce qui manque.
+- Le **niveau II** produit **25 %** de plus et veut **un technicien** de plus ; le **niveau III** produit **50 %** de
+  plus que le niveau I et veut aussi **un ingénieur**. Les effets de la recherche s'ajoutent à ceux du niveau. La
+  cimenterie améliorée consomme plus d'électricité.
+- L'amélioration coûte de l'argent et des matériaux (par exemple une centrale solaire : niveau II 480, 12 de ciment et
+  4 de plastique, 6 heures ; niveau III 800, 30 de ciment et 5 de cuivre, 12 heures) et ouvre un **chantier** : tant
+  que l'équipe n'a pas fini, le bâtiment produit **un quart** de sa production habituelle.
+- Certains niveaux demandent une recherche : le solaire II **Panneaux efficaces** et le III **Panneaux avancés**,
+  l'éolien II **Éoliennes plus hautes**, la batterie II **Batteries plus grandes**, la centrale à charbon II
+  **Chaudières efficaces**.
+- Les bâtiments améliorés ont un dessin propre à chaque niveau, et le panneau Case montre le niveau actuel et les
+  heures de l'amélioration en cours.
 
 ### Liaisons avec le continent
 
@@ -323,7 +348,7 @@ Les bâtiments ont besoin de gens pour les faire tourner.
   1 MW, est ouvert de 8 h à 17 h du lundi au vendredi, se construit en plaine ou en colline et coûte 2 500, 40 de
   ciment et 10 de cuivre (48 heures). On peut en avoir **deux au plus** par ville : leurs points s'additionnent.
 - Panneau **Recherche** (touche **C** ou le bouton à l'éprouvette en haut ; sur téléphone depuis la feuille **Plus**) :
-  les **15 recherches** en trois colonnes, **Énergie et réseau**, **Ville** et **Industrie et transports**. En haut, la
+  les **19 recherches** en trois colonnes, **Énergie et réseau**, **Ville** et **Industrie et transports**. En haut, la
   recherche en cours avec sa barre, les points par jour et les jours restants, et la file.
 - **Une recherche à la fois** : les autres vont **dans la file** (jusqu'à quatre) et démarrent toutes seules, dans
   l'ordre. La lancer ou la mettre en file coûte tout de suite un peu d'argent, de 300 à 1 000 ; le vrai prix, ce sont
@@ -343,10 +368,14 @@ Les bâtiments ont besoin de gens pour les faire tourner.
 | Ville | **Médecine préventive** | −20 % de maladies |
 | Ville | **Dessalement** | débloque l'usine de dessalement |
 | Ville | **Recyclage** | −20 % de déchets produits |
-| Industrie et transports | **Prospection** | montre la réserve de charbon et de pierre avant de construire la mine ou la carrière |
+| Ville | **Engrais** | les fermes utilisent un peu de gaz et récoltent 20 % de plus |
+| Industrie et transports | **Prospection** | montre la réserve de charbon, de pierre, de pétrole et de gaz avant de construire la mine, la carrière ou le puits |
 | Industrie et transports | **Extraction profonde** (après Prospection) | mines et carrières construites ensuite : +30 % de réserve |
 | Industrie et transports | **Logistique** | camions : +20 % de chargement |
 | Industrie et transports | **Avenues** | débloque l'avenue |
+| Industrie et transports | **Relevés sismiques** (après Prospection) | montre les gisements profonds de pétrole et de gaz |
+| Industrie et transports | **Raffinage** | débloque la raffinerie |
+| Industrie et transports | **Pétrochimie** (après Raffinage) | la raffinerie fait aussi du plastique, à la place d'une partie du carburant |
 
 - Les améliorations valent pour **tous** les bâtiments de ce type, même ceux déjà construits.
 - Dans la liste, les bâtiments encore à rechercher ont le cadenas et « Nécessite la recherche … » ; les info-bulles
@@ -433,7 +462,8 @@ blé, et passent au rouge quand elles s'épuisent.
   fait froid et que les habitants sont nombreux. La partie commence en automne : il en faut dès les premières nuits ;
   en été, non.
 - La chaleur vient d'abord des **chaufferies au bois**, puis des **chaudières à gaz** des quartiers. Les chaudières ne
-  se construisent pas : elles sont déjà là et achètent le gaz au continent.
+  se construisent pas : elles sont déjà là, utilisent d'abord le gaz de la ville (puits et réservoirs) et achètent le
+  reste au continent.
 - **Maisons froides** : la chaleur qui manque enlève jusqu'à 20 points de **bonheur** (« Maisons froides » dans
   l'info-bulle du bonheur) et dégrade la **santé**. Les quartiers dans le froid affichent un flocon de neige, et
   l'avertissement « Maisons froides » apparaît au-dessus de la carte et dans le journal des événements.
@@ -448,18 +478,60 @@ blé, et passent au rouge quand elles s'épuisent.
   en 24 heures. Elle ne s'allume **que quand l'énergie manque** : après les batteries et avant d'acheter du courant.
   Elle ne produit pas pour vendre. À plein régime, elle brûle 42 de gaz par heure, et elle pollue moins que le
   charbon.
-- **Le gaz et le carburant** s'achètent heure par heure, juste ce qu'il faut, par la **route nationale**, tant qu'il
-  y a de l'argent : le gaz coûte 1,20 l'unité, le carburant 6, moins avec un Marché en ville. Le panneau du Marché
-  montre les prix du jour.
+- **Le gaz et le carburant** : on utilise d'abord ceux de la ville, puis on achète le reste heure par heure, juste ce
+  qu'il faut, par la **route nationale**, tant qu'il y a de l'argent : le gaz coûte 1,20 l'unité, le carburant 6,
+  moins avec un Marché en ville. Le panneau du Marché montre les prix du jour. Pour en faire des réserves, voir
+  [Pétrole et gaz](#pétrole-et-gaz).
 - **Crise du gaz** : une fois par hiver, entre la mi-novembre et la fin janvier (jamais pendant les deux premiers mois
-  d'une partie), pendant deux ou trois semaines, le gaz coûte **2,7 fois** plus cher et le carburant 1,5 fois.
-  L'avertissement « Tensions sur le gaz » arrive trois jours avant. Pendant la crise, les ménages paient la moitié du
+  d'une partie), pendant deux ou trois semaines, le gaz acheté coûte **4 fois** plus cher et le carburant 1,5 fois. Le
+  gaz de tes puits et de tes réservoirs ne coûte pas plus cher. L'avertissement « Tensions sur le gaz » arrive trois jours avant. Pendant la crise, les ménages paient la moitié du
   surcoût du chauffage et la ville l'autre moitié, et acheter du courant coûte souvent moins cher que de faire tourner
   la centrale à gaz.
 - **Le charbon est lent** : une centrale à charbon change de puissance d'un quart de sa capacité par heure au plus ;
   une nouvelle met donc 4 heures à atteindre sa pleine puissance. Quand le réseau ne sait pas où mettre l'énergie
   (batteries pleines, vente au maximum), elle baisse et brûle moins de charbon, mais ensuite elle ne remonte pas vite
   pour la pointe du soir. Le panneau Case dit si elle monte ou descend.
+- **Panne du gazoduc** : tout à coup, deux fois par an au plus et plus souvent en hiver, le gaz du continent n'arrive
+  plus pendant deux à quatre jours (jamais pendant la crise). Les maisons n'utilisent que le gaz des réservoirs et des
+  puits, et les centrales à gaz restent à l'arrêt. L'avertissement arrive quand cela se produit ; le panneau Ménages dit
+  combien d'heures il reste.
+
+### Pétrole et gaz
+
+- **Gisements** : sous la carte, il y a des gisements de **pétrole** et de **gaz**, des blocs de 2×2 cases de plaine à
+  quelques cases de la mairie ; chaque partie en a au moins un de chaque type, parfois deux. Sur la carte, ils
+  ressemblent à de la plaine : la vue **Gisements** les montre (voir [Vues de la carte](#vues-de-la-carte)), et le
+  panneau Case dit ce qu'il y a dessous.
+- **Puits de pétrole** (onglet Industrie, à partir du bourg) : il ne se pose que sur un gisement de pétrole, extrait
+  **3 de pétrole brut par heure**, coûte 1 200, 15 de ciment et 5 de cuivre (24 heures), consomme 0,8 MW et veut
+  2 travailleurs et un ouvrier.
+- **Puits de gaz** (onglet Industrie, à partir du bourg) : seulement sur un gisement de gaz, **20 de gaz par heure**,
+  coûte 1 000 et 15 de ciment (24 heures), consomme 0,5 MW et veut un travailleur et un ouvrier.
+- Les puits travaillent **jour et nuit**, tous les jours ; les camions apportent en ville ce qu'ils extraient.
+- **Un gisement s'épuise** : le puits s'arrête et, **3 jours** plus tard, l'équipe le démonte toute seule, sans
+  remboursement ; la case redevient une plaine libre. Si tu veux la case tout de suite, démolis-le avant, avec le
+  remboursement habituel. Avec la recherche **Prospection**, tu vois combien il en reste.
+- **Gisements profonds** : avec la recherche **Relevés sismiques** apparaissent des champs de 3×3 cases, deux fois et
+  demie plus riches ; un puits y coûte 60 % de plus et consomme deux fois plus d'électricité.
+- **Raffinerie** (onglet Industrie, à partir de la petite ville, après la recherche **Raffinage** ; **une par ville**) :
+  chaque heure, elle transforme 6 de pétrole brut en **3 de carburant** et **2 de bitume**. Elle coûte 4 000, 80 de
+  ciment et 15 de cuivre (72 heures), consomme 3 MW, veut 6 travailleurs, 2 ouvriers, 2 techniciens et un ingénieur,
+  travaille jour et nuit et **pollue** beaucoup. Sans pétrole brut, elle s'arrête (« À l'arrêt : pas de pétrole
+  brut »). Avec la recherche **Pétrochimie**, elle fait aussi du **plastique**, à la place d'une partie du carburant.
+- **Réservoirs** (onglet Transports, à partir du bourg ; 700, 20 de ciment et 2 de cuivre) : la mairie garde **300 de
+  gaz, 60 de pétrole brut et 30 de carburant**, et chaque réservoir raccordé, avec son travailleur, en ajoute **600,
+  120 et 60**. Quand les réservoirs sont pleins, les camions ne ramassent plus et les puits s'arrêtent.
+- **Ceux qui utilisent du gaz et du carburant** (chaudières, centrales à gaz, camions et, avec la recherche
+  **Engrais**, les fermes) prennent **d'abord à la ville**, puis achètent le reste.
+- **Bitume et plastique** : une route goudronnée utilise 1 de ciment et 1 de bitume, une avenue 3 et 3 ; le niveau II
+  des centrales solaires, des parcs éoliens et des batteries utilise aussi du plastique. Sans raffinerie, ils
+  s'achètent à l'extérieur (bitume 20, plastique 40, pétrole brut 4 l'unité), comme les autres matériaux.
+- **Marché** : le pétrole brut, le bitume et le plastique s'achètent et se vendent comme les autres matériaux. Le gaz
+  et le carburant se vendent à 70 % du prix normal et, avec le seuil **« Acheter en dessous »**, s'achètent pour faire
+  des réserves jusqu'à remplir les réservoirs ; pendant la crise et pendant la panne, on n'achète pas pour faire des
+  réserves, seulement ce qu'il faut pour l'heure.
+- Le panneau **Stocks** et les graphiques comptent aussi le pétrole brut, le gaz, le carburant, le bitume et le
+  plastique ; dans le trafic, les camions-citernes ont leur propre couleur.
 
 ### Eau
 
@@ -537,7 +609,8 @@ entier.
   nourriture et les hôpitaux, et avant les mines de charbon.
 - **Si les matériaux ne suffisent pas** quand tu construis, la partie qui manque est achetée tout de suite à
   l'extérieur (bois 10, ciment 22 l'unité). On peut jouer sans industries, mais cela coûte plus cher.
-- Tu commences avec 200 de bois et 200 de ciment.
+- Tu commences avec 200 de bois et 200 de ciment. Avec le pétrole arrivent aussi le **bitume** et le **plastique**
+  (voir [Pétrole et gaz](#pétrole-et-gaz)).
 - Le bouton **Stocks**, à côté du charbon dans la barre du haut, ouvre un petit panneau avec le charbon, le bois,
   la pierre, le ciment et la nourriture, et ce qui entre et sort chaque heure (y compris le bois brûlé par les
   chaufferies). Un clic à côté ou **Échap** le
@@ -550,11 +623,14 @@ entier.
 - Chaque bâtiment, sauf les lignes électriques, doit toucher par un côté une **route reliée à la mairie**. Sans
   route, il est à l'arrêt et affiche le signal « sans route ». Tu commences avec quatre chemins de terre autour de la
   mairie et un vers la route nationale.
+- **On ne pose que là où une équipe peut arriver** : il faut une route, un chantier de route déjà ouvert ou au moins
+  un passage libre par lequel une route pourrait y arriver. Sinon, la pose est refusée : « Aucune route ne peut arriver
+  ici ». Les lignes électriques se tirent où tu veux ; les batteries suivent la règle.
 - Outil **Route** (touche **R**, ou le premier bouton de la liste) : clique ou fais glisser pour poser des **chemins
   de terre**. Une route peut passer sous une ligne électrique, mais pas sous d'autres bâtiments.
 - Outil **Améliorer la route** (touche **M**) : **chemin de terre → route goudronnée** (à partir du niveau II)
   **→ avenue** (à partir du niveau III, après la recherche **Avenues**). Chaque niveau absorbe plus de trafic et va
-  plus vite, mais coûte du ciment.
+  plus vite, mais coûte du ciment et du bitume.
 - **Les routes se construisent en chantier** : tu paies tout de suite, puis des cônes apparaissent sur la case et une
   **équipe** y travaille **1 heure** (chemin de terre), **2 heures** (route goudronnée) ou **4 heures** (avenue),
   **la nuit, de 22 h à 6 h**, pour ne pas bloquer le travail de jour. Bâtiments et routes attendent les équipes dans la
@@ -611,7 +687,8 @@ entier.
   les boutons **« Acheter 10 »** et **« Vendre 10 »** agissent tout de suite, même en dehors des horaires.
 - Ventes et achats apparaissent dans le journal des événements et dans l'onglet **Argent** du graphique.
 - L'encadré **Combustibles importés** montre les prix du jour du gaz et du carburant, même avant de construire le
-  Marché. Avec un Marché en ville, ils coûtent moins cher, sans surcoût. On ne peut ni les stocker ni les vendre.
+  Marché. Avec un Marché en ville, ils coûtent moins cher, sans surcoût, et on peut aussi les vendre ou en acheter pour
+  faire des réserves (voir [Pétrole et gaz](#pétrole-et-gaz)).
 
 ### Pertes en ligne
 
@@ -664,15 +741,18 @@ entier.
 ### Vues de la carte
 
 - Le bouton **Vues** en haut à gauche de la carte (touche **I**) colore la carte selon un thème : **Trafic**,
-  **Réseau électrique**, **Eau** ou **Déchets et décharges**. Le reste de la carte s'assombrit, et en bas à gauche une
+  **Réseau électrique**, **Eau**, **Déchets et décharges** ou **Gisements**. Le reste de la carte s'assombrit, et en bas à gauche une
   **légende** explique les couleurs et dit ce qu'il y a sous la souris. **Échap** éteint la vue.
   - **Trafic** : les routes selon leur charge.
   - **Réseau électrique** : bâtiments raccordés et non raccordés, lignes par niveau.
   - **Eau** : le rayon des sources, les maisons desservies, desservies en partie, sans eau ou hors du rayon ; avec la
     vue allumée, les sources améliorées portent l'étiquette II ou III.
   - **Déchets et décharges** : le remplissage des décharges, la zone de l'odeur et de la nappe, les puits arrêtés.
+  - **Gisements** : charbon, pétrole et gaz ; avec la recherche Prospection, aussi ce qu'il en reste, avec Relevés
+    sismiques les gisements profonds (hachurés) ; une croix sur les gisements épuisés.
 - **Pendant la pose, la bonne vue s'ouvre toute seule** : routes pour le trafic, lignes et transformateurs pour le
-  réseau, sources d'eau et quartiers pour l'eau, décharges et centres de collecte pour les déchets. Une fois la pose
+  réseau, sources d'eau et quartiers pour l'eau, décharges et centres de collecte pour les déchets, puits de pétrole et
+  de gaz pour les gisements. Une fois la pose
   finie, la vue d'avant revient. Cela se désactive dans les Paramètres (« Vues automatiques pendant la pose »).
 - Quand tu choisis une source d'eau, le carré de son rayon suit la souris et la légende dit combien de maisons y
   entreraient et combien sont aujourd'hui sans eau.
@@ -978,15 +1058,13 @@ Les sauvegardes d'une version alpha pourraient ne pas fonctionner avec la suivan
 
 Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent changer.
 
-- **Niveaux des bâtiments** : centrales solaires, parcs éoliens, centrales et industries qui montent de niveau et
-  produisent plus.
-- **Pétrole et raffinerie** : des gisements de pétrole et de gaz à exploiter, et une raffinerie.
 - **Transition énergétique** : une recherche qui aide à laisser derrière soi le charbon et le gaz, avec des
   technologies comme les pompes à chaleur.
 - **Usure et réparations** : les bâtiments s'usent et les équipes les réparent avec tes matériaux ; puis grèves et
   urgences, pour qui les choisit.
 - **Nouvelles cartes** : des cartes de tailles différentes, une carte différente à chaque partie, des rivières et des
   ponts, et une mini-carte.
+- **Plus de langues** : russe, chinois, japonais, coréen, portugais et polonais.
 - **Tutoriel par niveaux** : un guide au début, puis des niveaux avec peu de bâtiments à la fois, expliqués avec
   des exemples.
 - **Bêta** : après le tutoriel, le jeu passe en phase bêta, avec toutes les parties principales.
@@ -994,7 +1072,6 @@ Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent chang
 
 ## Problèmes connus
 
-- Les parties sauvegardées avec la **0.14 ou avant** se chargent **sans travailleurs qualifiés** (ouvriers, techniciens, ingénieurs) : les écoles et le laboratoire restent sans personnel. Pour profiter de l'éducation et de la recherche, mieux vaut commencer une nouvelle partie ; la correction arrive dans la prochaine version.
 - Les versions **Windows** et **macOS** n'ont pas encore été testées sur de vrais ordinateurs : si quelque chose ne
   va pas, [signale-le](#signaler-un-problème-ou-une-idée).
 - La version **Android** s'installe à la main, en dehors du Play Store.
@@ -1040,6 +1117,8 @@ redistribuer, le vendre ni le modifier : pour faire jouer quelqu'un d'autre, env
 détails sont dans [LICENSE.md](LICENSE.md) (en italien, avec un résumé en anglais).
 
 ## Crédits
+
+Dans le jeu, la page **Crédits** s'ouvre depuis le menu de départ.
 
 Conçu et réalisé par **Marco Scarlino**, avec Unity et avec l'aide d'outils d'intelligence artificielle pour le
 code, les graphismes et les traductions.

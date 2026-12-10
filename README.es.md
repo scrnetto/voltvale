@@ -22,7 +22,7 @@
 noche, mucha por la tarde. Construye centrales, plantas solares, parques eólicos y baterías, conéctalo todo con
 líneas eléctricas y carreteras, encuentra gente que trabaje en ellas, turno tras turno, forma obreros, técnicos e
 ingenieros en tus escuelas, investiga tecnologías nuevas, da de comer a todos, calienta las casas en
-invierno, lleva el agua a las casas y quita la basura de las calles, lleva mercancías y materiales en camión sin atascar el tráfico, y haz crecer tu aldea hasta **400 habitantes en dos años
+invierno, extrae petróleo y gas, lleva el agua a las casas y quita la basura de las calles, lleva mercancías y materiales en camión sin atascar el tráfico, y haz crecer tu aldea hasta **400 habitantes en dos años
 de juego**, sin apagones continuos, sin deudas y sin ahogarla en contaminación.
 
 Un juego original de **Marco Scarlino**. Gratuito. Sitio oficial: **[voltvale.it](https://voltvale.it/es/)**.
@@ -118,7 +118,8 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
   ayuntamiento y lo prolongan, también en diagonal. Un edificio está conectado si toca el ayuntamiento, una línea u
   otro edificio ya conectado: un grupo de edificios pegados está conectado si uno de ellos toca la red.
 - **Las carreteras**: además de la electricidad, cada edificio debe tocar con un lado una **carretera conectada al
-  ayuntamiento** (las líneas eléctricas no la necesitan). Consulta [Carreteras y tráfico](#carreteras-y-tráfico).
+  ayuntamiento** (las líneas eléctricas no la necesitan), y solo se coloca donde una cuadrilla puede llegar por
+  carretera. Consulta [Carreteras y tráfico](#carreteras-y-tráfico).
 - **Demanda y energía**: la ciudad consume poco de noche y mucho por la tarde, hacia las 19. Si la energía no
   alcanza, ni siquiera con la que se compra fuera, hay **apagón**: los habitantes se enfadan y algunos se van.
 - **Las fuentes**:
@@ -130,8 +131,8 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
     temperatura del día siguiente;
   - el **carbón** produce día y noche, pero contamina, quema el carbón que extraen las **minas** y cambia de potencia
     despacio, como mucho una cuarta parte de su capacidad por hora;
-  - el **gas** solo se enciende cuando falta energía, para los picos de la tarde, pero el gas llega de tierra firme y
-    cuesta dinero cada hora.
+  - el **gas** solo se enciende cuando falta energía, para los picos de la tarde; el gas se compra a tierra firme,
+    hora a hora, o lo extraes tú de tus pozos.
 - **Las baterías** almacenan la energía sobrante y la devuelven cuando hace falta, por ejemplo por la tarde.
 - **Electricidad de fuera**: la energía sobrante se **vende**, y la que falta se **compra** al doble de precio, por
   la **línea fronteriza** junto al puente; cuanta más vendes en una hora, menos vale. Consulta
@@ -151,6 +152,10 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
 - **Educación e investigación**: algunos edificios piden obreros, técnicos o ingenieros, que solo salen de las
   escuelas; los laboratorios desbloquean edificios nuevos y mejoran los que tienes. Consulta
   [Educación](#educación) e [Investigación](#investigación).
+- **Niveles de los edificios**: plantas solares, parques eólicos, baterías, centrales de carbón, cementeras y granjas
+  se mejoran hasta el nivel III y producen más. Consulta [Niveles de los edificios](#niveles-de-los-edificios).
+- **Petróleo y gas**: bajo el mapa hay yacimientos que explotar con pozos, y el crudo se convierte en combustible y
+  betún en la refinería. Consulta [Petróleo y gas](#petróleo-y-gas).
 
 ### Nueva partida
 
@@ -182,8 +187,8 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
 | Nivel | Edificios |
 |---|---|
 | **I aldea** | líneas, caminos de tierra, barrios, plantas solares, parques eólicos, centrales y minas de carbón, baterías, granjas, parques, pozos, centros de recogida, vertederos, escuelas profesionales |
-| **II pueblo** | carreteras asfaltadas, almacenes, parques de camiones, aserraderos, canteras, invernaderos, almacenes frigoríficos, pesqueros, centrales de gas, centrales térmicas de leña, Mercado, Taller, torres de agua, tomas del lago, institutos técnicos, laboratorios; fuentes de agua de nivel II |
-| **III villa** | cementeras, transformadores, hospitales, universidades; fuentes de agua de nivel III. Con la investigación: avenidas, bombeo, desalinizadoras y líneas de nivel III (consulta [Investigación](#investigación)) |
+| **II pueblo** | carreteras asfaltadas, almacenes, parques de camiones, aserraderos, canteras, invernaderos, almacenes frigoríficos, pesqueros, centrales de gas, centrales térmicas de leña, Mercado, Taller, torres de agua, tomas del lago, institutos técnicos, laboratorios, pozos de petróleo y de gas, depósitos; fuentes de agua de nivel II; nivel II de los edificios |
+| **III villa** | cementeras, transformadores, hospitales, universidades; fuentes de agua de nivel III; nivel III de los edificios. Con la investigación: avenidas, bombeo, desalinizadoras, líneas de nivel III y la refinería (consulta [Investigación](#investigación)) |
 | **IV ciudad** | nada nuevo por ahora, salvo el pozo del ayuntamiento, que llega más lejos: servirá para los edificios de las próximas actualizaciones |
 
 - En la lista, los edificios aún bloqueados están apagados, con un **candado**; al pasar el ratón por encima se lee
@@ -213,6 +218,26 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
   trabajando y cuántas horas faltan. Los paneles Casilla del ayuntamiento y del Taller muestran sus cuadrillas, qué
   hacen y su experiencia.
 - Una obra se puede demoler como un edificio, y se devuelve la mitad del coste.
+- También las **mejoras** de los edificios esperan a las cuadrillas en la misma cola (consulta
+  [Niveles de los edificios](#niveles-de-los-edificios)).
+
+### Niveles de los edificios
+
+- Las **plantas solares**, los **parques eólicos**, las **baterías**, las **centrales de carbón**, las **cementeras** y
+  las **granjas** suben al **nivel II** (desde pueblo) y al **nivel III** (desde villa). Se mejoran desde el panel
+  **Casilla**, con **Mejorar** (el icono de la flecha hacia arriba); la descripción emergente dice el coste, los
+  materiales, la duración, el efecto y lo que falta.
+- El **nivel II** produce un **25 %** más y pide **un técnico** más; el **nivel III** produce un **50 %** más que el I
+  y pide además **un ingeniero**. Los efectos de la investigación se suman a los del nivel. La cementera mejorada
+  consume más electricidad.
+- La mejora cuesta dinero y materiales (por ejemplo, una planta solar: nivel II 480, 12 de cemento y 4 de plástico, 6
+  horas; nivel III 800, 30 de cemento y 5 de cobre, 12 horas) y abre una **obra**: hasta que la cuadrilla termina, el
+  edificio produce **una cuarta parte** de lo normal.
+- Algunos niveles piden una investigación: la planta solar II **Paneles eficientes** y la III **Paneles avanzados**,
+  el parque eólico II **Turbinas más altas**, la batería II **Baterías más grandes**, la central de carbón II
+  **Calderas eficientes**.
+- Los edificios mejorados tienen un dibujo propio para cada nivel, y el panel Casilla muestra el nivel actual y las
+  horas de la mejora en curso.
 
 ### Conexiones con tierra firme
 
@@ -317,7 +342,7 @@ Los edificios necesitan gente que los haga funcionar.
   de 8 a 17 de lunes a viernes, se construye en llanura o colina y cuesta 2500, 40 de cemento y 10 de cobre (48 horas).
   Se pueden tener **como máximo dos** por ciudad: sus puntos se suman.
 - Panel **Investigación** (tecla **C** o el botón del tubo de ensayo, arriba; en el teléfono desde la hoja **Más**):
-  las **15 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
+  las **19 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
   investigación en curso con su barra, los puntos al día y los días que faltan, y la cola.
 - **Una investigación cada vez**: las demás van **a la cola** (hasta cuatro) y empiezan solas, por orden. Iniciarla o
   ponerla en cola cuesta en el acto un poco de dinero, de 300 a 1000; el precio de verdad son los puntos, de 100 a 400,
@@ -337,10 +362,14 @@ Los edificios necesitan gente que los haga funcionar.
 | Ciudad | **Medicina preventiva** | −20 % de enfermedades |
 | Ciudad | **Desalinización** | desbloquea la desalinizadora |
 | Ciudad | **Reciclaje** | −20 % de residuos producidos |
-| Industria y transporte | **Prospección** | muestra la reserva de carbón y de piedra antes de construir la mina o la cantera |
+| Ciudad | **Fertilizantes** | las granjas usan un poco de gas y cosechan un 20 % más |
+| Industria y transporte | **Prospección** | muestra la reserva de carbón, piedra, petróleo y gas antes de construir la mina, la cantera o el pozo |
 | Industria y transporte | **Extracción profunda** (después de Prospección) | minas y canteras construidas después: +30 % de reserva |
 | Industria y transporte | **Logística** | camiones: +20 % de carga |
 | Industria y transporte | **Avenidas** | desbloquea la avenida |
+| Industria y transporte | **Estudios sísmicos** (después de Prospección) | muestra los yacimientos profundos de petróleo y gas |
+| Industria y transporte | **Refinado** | desbloquea la refinería |
+| Industria y transporte | **Petroquímica** (después de Refinado) | la refinería produce también plástico, en lugar de parte del combustible |
 
 - Las mejoras valen para **todos** los edificios de ese tipo, también los ya construidos.
 - En la lista, los edificios que aún hay que investigar llevan el candado y «Requiere la investigación …»; las
@@ -426,7 +455,8 @@ en rojo cuando se están acabando.
   cuantos más habitantes hay. La partida empieza en otoño, así que hace falta desde las primeras noches; en verano,
   no.
 - El calor lo dan primero las **centrales térmicas de leña** y luego las **calderas de gas** de los barrios. Las
-  calderas no se construyen: ya están ahí y compran el gas a tierra firme.
+  calderas no se construyen: ya están ahí, usan primero el gas de la ciudad (pozos y depósitos) y compran el resto a
+  tierra firme.
 - **Casas frías**: el calor que falta quita hasta 20 puntos de **felicidad** («Casas frías» en la información de la
   felicidad) y empeora la **salud**. Los barrios con frío muestran un copo de nieve, y el aviso «Casas frías» aparece
   sobre el mapa y en el registro de eventos.
@@ -440,11 +470,13 @@ en rojo cuando se están acabando.
 - **Central de gas** (pestaña Energía, desde el nivel II): 15 MW, cuesta 900 y 30 de cemento y se construye en 24
   horas. Se enciende **solo cuando falta energía**: después de las baterías y antes de comprar electricidad. No
   produce para vender. A pleno rendimiento quema 42 de gas por hora, y contamina menos que el carbón.
-- **El gas y el combustible** se compran hora a hora, solo lo que hace falta, por la **carretera nacional**, mientras
-  haya dinero: el gas cuesta 1,20 la unidad y el combustible 6, menos con un Mercado en la ciudad. El panel del
-  Mercado muestra los precios de hoy.
+- **El gas y el combustible**: primero se usan los de la ciudad, y luego se compran hora a hora, solo lo que hace
+  falta, por la **carretera nacional**, mientras haya dinero: el gas cuesta 1,20 la unidad y el combustible 6, menos
+  con un Mercado en la ciudad. El panel del Mercado muestra los precios de hoy. Para hacer reservas consulta
+  [Petróleo y gas](#petróleo-y-gas).
 - **Crisis del gas**: una vez cada invierno, entre mediados de noviembre y finales de enero (nunca en los dos primeros
-  meses de una partida), durante dos o tres semanas el gas cuesta **2,7 veces** más y el combustible 1,5 veces. El
+  meses de una partida), durante dos o tres semanas el gas comprado cuesta **4 veces** más y el combustible 1,5 veces.
+  El gas de tus pozos y de tus depósitos no se encarece. El
   aviso «Tensiones en el gas» llega tres días antes. Durante la crisis las familias pagan la mitad del encarecimiento
   de la calefacción y el ayuntamiento la otra mitad, y comprar electricidad suele salir más barato que encender la
   central de gas.
@@ -452,6 +484,47 @@ en rojo cuando se están acabando.
   hora, así que una nueva tarda 4 horas en llegar a plena potencia. Cuando la red no sabe dónde meter la energía
   (baterías llenas, venta al límite), baja y quema menos carbón, pero luego no vuelve a subir deprisa para el pico de
   la tarde. El panel Casilla dice si está subiendo o bajando.
+- **Avería del gasoducto**: de repente, como mucho dos veces al año y más a menudo en invierno, el gas de tierra firme
+  deja de llegar durante dos a cuatro días (nunca durante la crisis). Las casas solo usan el gas de los depósitos y de
+  los pozos, y las centrales de gas se quedan paradas. El aviso llega cuando ocurre; el panel de las familias dice
+  cuántas horas faltan.
+
+### Petróleo y gas
+
+- **Yacimientos**: bajo el mapa hay yacimientos de **petróleo** y de **gas**, bloques de 2×2 casillas de llanura a
+  pocas casillas del ayuntamiento; cada partida tiene al menos uno de cada tipo, a veces dos. En el mapa parecen
+  llanura: los muestra la vista **Yacimientos** (consulta [Vistas del mapa](#vistas-del-mapa)), y el panel Casilla dice
+  qué hay debajo.
+- **Pozo de petróleo** (pestaña Industria, desde pueblo): solo se coloca sobre un yacimiento de petróleo, extrae **3 de
+  crudo por hora**, cuesta 1200, 15 de cemento y 5 de cobre (24 horas), consume 0,8 MW y pide 2 trabajadores y un
+  obrero.
+- **Pozo de gas** (pestaña Industria, desde pueblo): solo sobre un yacimiento de gas, **20 de gas por hora**, cuesta
+  1000 y 15 de cemento (24 horas), consume 0,5 MW y pide un trabajador y un obrero.
+- Los pozos trabajan **día y noche**, todos los días; los camiones llevan a la ciudad lo que extraen.
+- **Un yacimiento se agota**: el pozo se para y a los **3 días** la cuadrilla lo desmonta sola, sin reembolso; la
+  casilla vuelve a ser llanura libre. Si quieres la casilla enseguida, demuélelo antes, con el reembolso normal. Con la
+  investigación **Prospección** ves cuánto queda.
+- **Yacimientos profundos**: con la investigación **Estudios sísmicos** aparecen campos de 3×3 casillas, dos veces y
+  media más ricos; un pozo allí cuesta un 60 % más y consume el doble de electricidad.
+- **Refinería** (pestaña Industria, desde villa, después de la investigación **Refinado**; **una por ciudad**): cada
+  hora convierte 6 de crudo en **3 de combustible** y **2 de betún**. Cuesta 4000, 80 de cemento y 15 de cobre (72
+  horas), consume 3 MW, pide 6 trabajadores, 2 obreros, 2 técnicos y un ingeniero, trabaja día y noche y **contamina**
+  mucho. Sin crudo se para («Parada: falta crudo»). Con la investigación **Petroquímica** produce también
+  **plástico**, en lugar de parte del combustible.
+- **Depósitos** (pestaña Transporte, desde pueblo; 700, 20 de cemento y 2 de cobre): el ayuntamiento guarda **300 de
+  gas, 60 de crudo y 30 de combustible**, y cada depósito conectado y con su trabajador añade **600, 120 y 60**. Con los
+  depósitos llenos los camiones no recogen y los pozos se paran.
+- **Quien usa gas y combustible** (calderas, centrales de gas, camiones y, con la investigación **Fertilizantes**, las
+  granjas) toma **primero de la ciudad**, y luego compra el resto.
+- **Betún y plástico**: una carretera asfaltada usa 1 de cemento y 1 de betún, una avenida 3 y 3; los niveles II de
+  plantas solares, parques eólicos y baterías usan también plástico. Sin refinería se compran fuera (betún 20, plástico
+  40, crudo 4 la unidad), como los demás materiales.
+- **Mercado**: el crudo, el betún y el plástico se compran y se venden como los demás materiales. El gas y el
+  combustible se venden al 70 % del precio normal y, con el umbral **«Comprar por debajo»**, se compran para hacer
+  reservas hasta llenar los depósitos; durante la crisis y durante la avería no se compra para hacer reservas, solo lo
+  que hace falta en esa hora.
+- El panel **Reservas** y los gráficos incluyen también crudo, gas, combustible, betún y plástico; en el tráfico los
+  camiones cisterna tienen su propio color.
 
 ### Agua
 
@@ -527,7 +600,8 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   comida y los hospitales, y antes que a las minas de carbón.
 - **Si los materiales no alcanzan** al construir, la parte que falta se compra fuera al momento (madera 10, cemento
   22 la unidad). Se puede jugar sin industrias, pero cuesta más.
-- Empiezas con 200 de madera y 200 de cemento.
+- Empiezas con 200 de madera y 200 de cemento. Con el petróleo llegan también el **betún** y el **plástico** (consulta
+  [Petróleo y gas](#petróleo-y-gas)).
 - El botón **Reservas**, junto al carbón en la barra de arriba, abre un pequeño panel con el carbón, la madera, la
   piedra, el cemento y la comida, y cuánto entra y sale cada hora (también la madera que queman las centrales
   térmicas). Se cierra con un clic fuera o con **Esc**.
@@ -539,11 +613,14 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
 - Todos los edificios, salvo las líneas, deben tocar con un lado una **carretera conectada al ayuntamiento**. Sin
   carretera están parados y muestran la señal «sin carretera». Empiezas con cuatro caminos de tierra alrededor del
   ayuntamiento y uno hacia la carretera nacional.
+- **Solo se coloca donde una cuadrilla puede llegar**: hace falta una carretera, una obra de carretera ya abierta o al
+  menos un paso libre por el que podría llegar una carretera. Si no, la colocación se rechaza: «Ninguna carretera puede
+  llegar aquí». Las líneas eléctricas se tienden donde quieras; las baterías siguen la regla.
 - Herramienta **Carretera** (tecla **R**, o el primer botón de la lista): haz clic o arrastra para poner **caminos
   de tierra**. Una carretera puede pasar bajo una línea eléctrica, pero no bajo otros edificios.
 - Herramienta **Mejorar carretera** (tecla **M**): **camino de tierra → carretera asfaltada** (desde el nivel II)
   **→ avenida** (desde el nivel III, después de la investigación **Avenidas**). Cada nivel soporta más tráfico y es
-  más rápido, pero cuesta cemento.
+  más rápido, pero cuesta cemento y betún.
 - **Las carreteras se construyen en obras**: pagas en el acto, luego aparecen conos en la casilla y una **cuadrilla**
   trabaja en ella **1 hora** (camino de tierra), **2 horas** (carretera asfaltada) o **4 horas** (avenida), **de noche,
   de 22 a 6**, para no frenar el trabajo de día. Edificios y carreteras esperan a las cuadrillas en la misma cola, en el
@@ -596,7 +673,8 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   **«Comprar 10»** y **«Vender 10»** valen al momento, también fuera de horario.
 - Ventas y compras aparecen en el registro de eventos y en la pestaña **Dinero** del gráfico.
 - El recuadro **Combustibles importados** muestra los precios de hoy del gas y del combustible, también antes de
-  construir el Mercado. Con un Mercado en la ciudad cuestan menos, sin recargo. No se pueden almacenar ni vender.
+  construir el Mercado. Con un Mercado en la ciudad cuestan menos, sin recargo, y también se pueden vender o comprar
+  para hacer reservas (consulta [Petróleo y gas](#petróleo-y-gas)).
 
 ### Pérdidas en la línea
 
@@ -648,15 +726,18 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
 ### Vistas del mapa
 
 - El botón **Vistas** arriba a la izquierda del mapa (tecla **I**) colorea el mapa según un tema: **Tráfico**,
-  **Red eléctrica**, **Agua** o **Residuos y vertederos**. El resto del mapa se oscurece, y abajo a la izquierda una
+  **Red eléctrica**, **Agua**, **Residuos y vertederos** o **Yacimientos**. El resto del mapa se oscurece, y abajo a la izquierda una
   **leyenda** explica los colores y dice qué hay bajo el ratón. **Esc** apaga la vista.
   - **Tráfico**: las carreteras según su carga.
   - **Red eléctrica**: edificios conectados y desconectados, líneas por nivel.
   - **Agua**: el radio de las fuentes, las casas abastecidas, abastecidas en parte, sin agua o fuera del radio; con la
     vista encendida, las fuentes mejoradas llevan la placa II o III.
   - **Residuos y vertederos**: lo llenos que están los vertederos, la zona del olor y del acuífero, los pozos parados.
+  - **Yacimientos**: carbón, petróleo y gas; con la investigación Prospección también cuánto queda, con Estudios
+    sísmicos los yacimientos profundos (con trama); una cruz sobre los yacimientos agotados.
 - **Al colocar, la vista adecuada se abre sola**: carreteras para el tráfico, líneas y transformadores para la red,
-  fuentes de agua y barrios para el agua, vertederos y centros de recogida para los residuos. Al terminar vuelve la
+  fuentes de agua y barrios para el agua, vertederos y centros de recogida para los residuos, pozos de petróleo y de
+  gas para los yacimientos. Al terminar vuelve la
   de antes. Se desactiva en los Ajustes («Vistas automáticas al colocar»).
 - Cuando eliges una fuente de agua, el cuadrado de su radio sigue al ratón y la leyenda dice cuántas casas entrarían
   y cuántas están hoy sin agua.
@@ -955,14 +1036,12 @@ Las partidas guardadas de una versión alpha podrían no funcionar con la siguie
 
 Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 
-- **Niveles de los edificios**: plantas solares, parques eólicos, centrales e industrias que suben de nivel y
-  producen más.
-- **Petróleo y refinería**: yacimientos de petróleo y gas que explotar, y una refinería.
 - **Transición energética**: investigación que ayuda a dejar atrás el carbón y el gas, con tecnologías como las bombas
   de calor.
 - **Desgaste y reparaciones**: los edificios se desgastan y las cuadrillas los reparan con los materiales que
   tienes; después huelgas y emergencias, para quien las elija.
 - **Mapas nuevos**: mapas de distintos tamaños, un mapa distinto en cada partida, ríos y puentes, y un minimapa.
+- **Más idiomas**: ruso, chino, japonés, coreano, portugués y polaco.
 - **Tutorial por niveles**: una guía al principio, y luego niveles con pocos edificios cada vez, explicados con
   ejemplos.
 - **Beta**: después del tutorial el juego pasa a la fase beta, con todas las partes principales.
@@ -970,7 +1049,6 @@ Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 
 ## Problemas conocidos
 
-- Las partidas guardadas con la **0.14 o anteriores** se cargan **sin trabajadores cualificados** (obreros, técnicos, ingenieros): las escuelas y el laboratorio se quedan sin personal. Para la educación y la investigación conviene empezar una partida nueva; la corrección llega en la próxima versión.
 - Las versiones para **Windows** y **macOS** aún no se han probado en ordenadores reales: si algo falla,
   [avísanos](#informar-de-un-problema-o-proponer-una-idea).
 - La versión **Android** se instala a mano, fuera de Play Store.
@@ -1013,6 +1091,8 @@ modificarlo: para que otra persona juegue, mándale el enlace de esta página. L
 [LICENSE.md](LICENSE.md) (en italiano, con un resumen en inglés).
 
 ## Créditos
+
+En el juego, la página **Créditos** se abre desde el menú de inicio.
 
 Ideado y realizado por **Marco Scarlino**, con Unity y con la ayuda de herramientas de inteligencia artificial para
 el código, los gráficos y las traducciones.
