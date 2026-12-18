@@ -229,7 +229,11 @@
     {"id": "raffinazione", "ramo": "industria", "municipio_minimo": 3, "richiede": [], "punti": 300, "costo": 900, "attiva_con": "idrocarburi", "effetti": [{"tipo": "sblocca_costruzione", "costruzione": "raffineria"}]},
     {"id": "petrolchimica", "ramo": "industria", "municipio_minimo": 3, "richiede": ["raffinazione"], "punti": 350, "costo": 1000, "attiva_con": "idrocarburi", "effetti": [{"tipo": "produzione_materiale", "costruzione": "raffineria", "delta": {"carburante": -0.6, "plastica": 0.6}}]},
     {"id": "rilievi_sismici", "ramo": "industria", "municipio_minimo": 3, "richiede": ["prospezione"], "punti": 300, "costo": 900, "attiva_con": "idrocarburi", "effetti": [{"tipo": "rivela_profondi"}]},
-    {"id": "fertilizzanti", "ramo": "citta", "municipio_minimo": 2, "richiede": [], "punti": 150, "costo": 450, "attiva_con": "idrocarburi", "effetti": [{"tipo": "fertilizzante"}]}
+    {"id": "fertilizzanti", "ramo": "citta", "municipio_minimo": 2, "richiede": [], "punti": 150, "costo": 450, "attiva_con": "idrocarburi", "effetti": [{"tipo": "fertilizzante"}]},
+    {"id": "cogenerazione", "ramo": "energia", "municipio_minimo": 2, "richiede": ["caldaie_efficienti"], "punti": 250, "costo": 700, "attiva_con": "transizione", "effetti": [{"tipo": "cogenerazione", "costruzione": "centrale_gas", "calore_per_mwh": 1.8, "raggio": 4}, {"tipo": "cogenerazione", "costruzione": "centrale_carbone", "calore_per_mwh": 1.0, "raggio": 4}]},
+    {"id": "biogas", "ramo": "citta", "municipio_minimo": 2, "richiede": [], "punti": 180, "costo": 500, "attiva_con": "transizione", "effetti": [{"tipo": "sblocca_costruzione", "costruzione": "impianto_biogas"}]},
+    {"id": "elettrolisi", "ramo": "energia", "municipio_minimo": 3, "richiede": ["batterie_capienti"], "punti": 350, "costo": 1000, "attiva_con": "transizione", "effetti": [{"tipo": "sblocca_costruzione", "costruzione": "elettrolizzatore"}]},
+    {"id": "pompe_di_calore", "ramo": "citta", "municipio_minimo": 2, "richiede": ["isolamento_case"], "punti": 200, "costo": 600, "attiva_con": "transizione", "effetti": [{"tipo": "pompe_di_calore"}]}
 
   ]
 }

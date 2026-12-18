@@ -257,6 +257,13 @@
     "moltiplicatore_crisi_gas": 4.0,
     "guasto": { "giorno_minimo": 30, "massimo_anno": 2, "distanza_min_giorni": 60, "durata_min_giorni": 2, "durata_max_giorni": 4, "probabilita_giorno_inverno": 0.02, "probabilita_giorno": 0.005, "mesi_inverno": [11, 12, 1, 2] }
   },
+  "transizione": {
+    "_nota": "O3 (idee/o3-dettagli.md, decisioni di Marco dell'11/12/2026): pompe di calore per quartiere, cogenerazione con calore di rete nel raggio, biogas dalle fattorie, elettrolizzatore sull'eccedenza. Vale solo con combustibili e idrocarburi accesi. Acceso dalla taratura O3-3 (12/12/2026); con attivo = false tutto torna come prima di O3, e i test dei sistemi lo spengono.",
+    "attivo": true,
+    "pompe": { "costo": 180, "materiali": { "rame": 2 }, "ore_cantiere": 6, "famiglia": "idraulica",
+               "manutenzione_ora": 0.02, "cop_base": 3.0, "cop_per_grado": 0.1, "cop_min": 2.0, "cop_max": 4.0 },
+    "rincaro_solo_gas_comprato": true
+  },
   "giacimenti": {
     "riserva_min": 4000,
     "riserva_max": 12000,
@@ -520,5 +527,15 @@
     "_nota": "PE-1a (BRIEF «PE: livelli degli edifici», punti 2 e 4): i livelli II/III delle sei costruzioni (solare, eolico, batteria, centrale_carbone, cementificio, fattoria) sono in buildings.json. attivo = false: nessun potenziamento, tutto come prima; i test dei sistemi lo spengono in TestSetup. produzione_in_cantiere: quota di produzione (0,25) durante il cantiere di potenziamento. PE-3n (04/12/2026): acceso dopo la taratura.",
     "attivo": true,
     "produzione_in_cantiere": 0.25
+  },
+  "risorse_primarie": {
+    "_nota": "RP (Claude, 17/12/2026, idee/risorse-primarie.md §5): barra delle quattro risorse primarie (energia, cibo, acqua, abitanti), solo interfaccia. ore_tendenza: finestra della tendenza; ore_riarmo_avviso: ore prima che lo stesso avviso rosso possa tornare. Soglie del giallo e del rosso per risorsa.",
+    "attivo": true,
+    "ore_tendenza": 24,
+    "ore_riarmo_avviso": 24,
+    "energia": {"giallo_margine_pct": 10, "giallo_ore_blackout_24h": 1},
+    "cibo": {"giallo_ore_scorta": 24, "banda_ferma_pct": 2},
+    "acqua": {"rosso_mancante_pct": 5},
+    "abitanti": {"rosso_calo_pct_24h": 1, "banda_ferma_pct": 0.5}
   }
 }
