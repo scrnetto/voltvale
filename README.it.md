@@ -152,6 +152,10 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
   potenziano fino al livello III e producono di più. Vedi [Livelli degli edifici](#livelli-degli-edifici).
 - **Petrolio e gas**: sotto la mappa ci sono giacimenti da sfruttare con i pozzi, e il greggio diventa carburante e
   bitume in raffineria. Vedi [Petrolio e gas](#petrolio-e-gas).
+- **Transizione energetica**: con la ricerca le case si scaldano con le pompe di calore o con il calore delle centrali,
+  e il gas si fa dalle fattorie o dalla corrente in più. Vedi [Transizione energetica](#transizione-energetica).
+- **Risorse in vista**: energia, cibo, acqua e abitanti stanno sempre nella barra in alto, con una freccia e un colore
+  che dicono come vanno. Vedi [Risorse in vista](#risorse-in-vista).
 
 ### Nuova partita
 
@@ -329,7 +333,7 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
   ricerca all'ora** alla ricerca in corso. Vuole 2 ingegneri e 1 tecnico, consuma 1 MW, è aperto dalle 8 alle 17 dal
   lunedì al venerdì, si costruisce in pianura o in collina e costa 2 500, 40 di cemento e 10 di rame (48 ore). Se ne
   possono avere **al massimo due** per città: i punti si sommano.
-- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **19
+- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **23
   ricerche** in tre colonne, **Energia e rete**, **Città** e **Industria e trasporti**. In cima la ricerca in corso, con
   la barra, i punti al giorno e i giorni che mancano, e la coda.
 - **Una ricerca alla volta**: le altre si mettono **in coda** (fino a quattro) e partono da sole, nell'ordine. Avviarla
@@ -346,11 +350,15 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
 | Energia e rete | **Caldaie efficienti** | centrali a carbone e a gas: meno combustibile per la stessa energia |
 | Energia e rete | **Pompaggio** (dopo Batterie capienti) | sblocca il pompaggio |
 | Energia e rete | **Alta tensione** | sblocca le linee di livello III |
+| Energia e rete | **Cogenerazione** (dopo Caldaie efficienti) | le centrali a gas e a carbone scaldano le case vicine |
+| Energia e rete | **Elettrolisi** (dopo Batterie capienti) | sblocca l'elettrolizzatore |
 | Città | **Isolamento delle case** | quartieri: −15 % di calore richiesto |
 | Città | **Medicina preventiva** | −20 % di malattie |
 | Città | **Desalinizzazione** | sblocca il desalinizzatore |
 | Città | **Riciclo** | −20 % di rifiuti prodotti |
 | Città | **Fertilizzanti** | le fattorie usano un po' di gas e raccolgono il 20 % in più |
+| Città | **Pompe di calore** (dopo Isolamento delle case) | i quartieri si scaldano con la corrente invece del gas |
+| Città | **Biogas** | sblocca l'impianto a biogas |
 | Industria e trasporti | **Prospezione** | mostra la riserva di carbone, pietra, petrolio e gas prima di costruire la miniera, la cava o il pozzo |
 | Industria e trasporti | **Estrazione profonda** (dopo Prospezione) | miniere e cave costruite dopo: +30 % di riserva |
 | Industria e trasporti | **Logistica** | camion: +20 % di carico |
@@ -438,7 +446,9 @@ sta per finire.
 
 - **Calore**: quando la temperatura scende sotto i **15 °C** le case chiedono calore, tanto più quanto fa freddo e
   quanti più abitanti ci sono. La partita comincia in autunno, quindi serve già dalle prime notti; d'estate no.
-- Il calore lo danno prima le **centrali termiche a legna**, poi le **caldaie a gas** dei quartieri. Le caldaie non si
+- Il calore lo danno prima le **pompe di calore** e il **calore delle centrali** (vedi
+  [Transizione energetica](#transizione-energetica)), poi le **centrali termiche a legna**, poi le **caldaie a gas** dei
+  quartieri. Le caldaie non si
   costruiscono: ci sono già, usano prima il gas della città (pozzi e serbatoi) e comprano il resto dalla terraferma.
 - **Case al freddo**: il calore che manca toglie fino a 20 punti di **felicità** («Freddo nelle case» nel tooltip
   della felicità) e peggiora la **salute**. I quartieri al freddo mostrano un fiocco di neve, e l'avviso «Case al
@@ -459,7 +469,8 @@ sta per finire.
 - **Crisi del gas**: una volta per inverno, fra metà novembre e fine gennaio (mai nei primi due mesi di partita), per
   due o tre settimane il gas comprato costa **4 volte** tanto e il carburante 1,5 volte. Il gas dei tuoi pozzi e dei
   tuoi serbatoi non rincara. L'avviso «Tensioni sul gas» arriva
-  tre giorni prima. Durante la crisi metà del rincaro del riscaldamento lo pagano le famiglie e metà il comune, e
+  tre giorni prima. Durante la crisi metà del rincaro del riscaldamento lo pagano le famiglie e metà il comune (e rincara solo il calore
+  fatto con gas comprato), e
   comprare la corrente spesso costa meno che accendere la centrale a gas.
 - **Il carbone è lento**: una centrale a carbone cambia potenza al più di un quarto della sua capacità all'ora, quindi
   una nuova ci mette 4 ore ad arrivare al massimo. Quando la rete non sa dove mettere l'energia (batterie piene,
@@ -502,6 +513,34 @@ sta per finire.
   durante la crisi e durante il guasto non si compra per fare scorta, solo quello che serve nell'ora.
 - Il pannello **Scorte** e i grafici hanno anche greggio, gas, carburante, bitume e plastica; nel traffico le
   autocisterne hanno un colore loro.
+
+### Transizione energetica
+
+Quattro ricerche per scaldare la città e fare gas senza dipendere dalla terraferma. Valgono per le costruzioni che hai e
+per quelle nuove.
+
+- **Pompe di calore** (ricerca nella colonna Città, dopo Isolamento delle case, da paese):
+  - un quartiere con la pompa si scalda con la **corrente** invece del gas: niente più gas né inquinamento delle sue
+    caldaie, ma più domanda elettrica nelle sere d'inverno;
+  - si installa dalla **Casella** del quartiere, oppure in tutti con **Installa in tutti** nel pannello **Famiglie**
+    (tasto **H**), che dice anche quanti quartieri ce l'hanno: 180 e 2 di rame per quartiere, un cantiere di 6 ore delle
+    squadre;
+  - rende di più quando fa meno freddo: con il gelo la stessa casa chiede più corrente;
+  - **non c'è una caldaia di riserva**: in blackout le case con la pompa restano al freddo.
+- **Cogenerazione** (colonna Energia, dopo Caldaie efficienti, da paese):
+  - le **centrali a gas e a carbone** scaldano le case **senza pompa entro 4 caselle**, prima della legna e delle caldaie;
+  - il calore c'è quando la centrale gira; una **centrale a gas** resta accesa almeno quanto serve alle case vicine,
+    anche se la corrente non manca, e quella in più va alle batterie o si vende;
+  - una centrale vicino alle case le scalda gratis, ma vicino alle case inquina.
+- **Impianto a biogas** (scheda Industria, da paese, dopo la ricerca **Biogas**): 900, 20 di cemento e 2 di rame, 24
+  ore. Fa **gas** per la scorta della città dalle fattorie entro 3 caselle, anche d'inverno: fino a 8 all'ora con
+  quattro fattorie vicine. Due impianti sulle stesse fattorie non raddoppiano; senza fattorie vicine è fermo. Vuole un
+  lavoratore e un operaio e 0,3 MW.
+- **Elettrolizzatore** (scheda Energia, da cittadina, dopo la ricerca **Elettrolisi**): 2 200, 30 di cemento, 10 di rame
+  e 6 di plastica, 48 ore. Trasforma la **corrente che avanza**, fino a 5 MW, in **gas** per la scorta. Non toglie
+  energia alla città: lavora solo con quella in più. Vuole un lavoratore e un tecnico.
+- La vista **Calore** (pulsante **Viste**, tasto **I**) mostra da dove prende il calore ogni casa; nei grafici ci sono
+  le pompe di calore (scheda Energia) e il calore per fonte (scheda Città).
 
 ### Acqua
 
@@ -671,6 +710,21 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   «Borgo Valfiora». Una via tiene lo stesso nome lungo tutto il suo tratto dritto.
 - Il pulsante **Rinomina** nella Casella cambia il nome; lasciandolo vuoto torna quello automatico.
 
+### Risorse in vista
+
+Nella barra in alto quattro indicatori, nello stesso ordine sul computer e sul telefono: **energia** (la domanda coperta
+nell'ultima ora), **cibo** (la scorta), **acqua** (le case servite) e **abitanti**.
+
+- Accanto al valore una **freccia**: sale, scende o resta ferma rispetto a 24 ore prima.
+- Il **colore** dice come va: **verde** tutto bene; **giallo** sta peggiorando (poco margine di energia, scorta di cibo
+  per meno di un giorno, qualche casa senz'acqua, abitanti fermi o in leggero calo); **rosso** la città ne sta già
+  soffrendo (energia che manca, cibo finito, molte case senz'acqua, abitanti in calo).
+- Il **tooltip** (sul telefono il tocco lungo) spiega il perché; il **clic** porta dove si risolve: la scheda Energia
+  del grafico, le costruzioni del cibo, il pannello Acqua e rifiuti, la scheda Città del grafico.
+- Quando una risorsa diventa **rossa** arrivano un avviso sopra la mappa e una voce nel registro, e resta fra i
+  problemi in corso finché non torna a posto. Lo stesso avviso non si ripete prima di un giorno intero fuori dal rosso.
+- Gli occupati, che prima avevano un posto nella barra, sono nel tooltip degli abitanti e nel pannello Lavoro.
+
 ### Registro degli eventi
 
 - La **campanella** in alto conta gli eventi nuovi; diventa rossa quando uno è grave.
@@ -693,7 +747,7 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 ### Viste della mappa
 
 - Il pulsante **Viste** in alto a sinistra sulla mappa (tasto **I**) colora la mappa secondo un tema: **Traffico**,
-  **Rete elettrica**, **Acqua**, **Rifiuti e discariche** o **Giacimenti**. Il resto della mappa si scurisce, e in basso a sinistra una
+  **Rete elettrica**, **Acqua**, **Rifiuti e discariche**, **Giacimenti** o **Calore**. Il resto della mappa si scurisce, e in basso a sinistra una
   **legenda** spiega i colori e dice che cosa c'è sotto il mouse. **Esc** spegne la vista.
   - **Traffico**: le strade secondo quanto sono cariche.
   - **Rete elettrica**: costruzioni collegate e scollegate, linee per livello.
@@ -702,6 +756,8 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   - **Rifiuti e discariche**: quanto sono piene le discariche, l'area dell'odore e della falda, i pozzi fermi.
   - **Giacimenti**: carbone, petrolio e gas; con la ricerca Prospezione anche quanto resta, con Rilievi sismici i
     giacimenti profondi (tratteggiati); una croce sui giacimenti esauriti.
+  - **Calore**: le case scaldate da una pompa di calore (azzurro), dalla rete di una centrale (arancio), dalla legna o dal
+    gas (grigio), con un segno su quelle al freddo.
 - **Durante la posa la vista giusta si apre da sola**: strade per il traffico, linee e trasformatori per la rete,
   fonti d'acqua e quartieri per l'acqua, discariche e centri di raccolta per i rifiuti, pozzi di petrolio e di gas per i giacimenti. Finita la posa torna quella di
   prima. Si spegne nelle Impostazioni («Viste automatiche durante la posa»).
@@ -992,8 +1048,7 @@ I salvataggi di una versione alpha potrebbero non funzionare con la versione suc
 
 Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 
-- **Transizione energetica**: con la ricerca, tecnologie per lasciarsi alle spalle carbone e gas, come le pompe di
-  calore.
+- **Nucleare moderno**: piccoli reattori modulari, con le loro regole, e il biogas dalle discariche.
 - **Usura e riparazioni**: le costruzioni si consumano e le squadre le riparano con i materiali che hai; poi scioperi
   ed emergenze, per chi le sceglie.
 - **Mappe nuove**: mappe di dimensioni diverse, una mappa diversa a ogni partita, fiumi e ponti, e una minimappa.

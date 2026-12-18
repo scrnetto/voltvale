@@ -12,6 +12,52 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.17.0-alpha.1] - 2026-12-18
+
+La transizione energetica: pompe di calore, calore dalle centrali, biogas ed elettrolizzatore. In più le quattro risorse
+della città sempre in vista nella barra in alto. *The energy transition: heat pumps, heat from power plants, biogas and
+an electrolyser. Plus the town's four key resources always in view in the top bar.*
+
+### Novità
+- **Transizione energetica**, con quattro ricerche nuove (23 in tutto):
+  - **Pompe di calore** (Città, dopo Isolamento delle case, da paese): un quartiere con la pompa si scalda con la
+    **corrente** invece del gas. La pompa si installa dalla **Casella** del quartiere, oppure in tutti i quartieri con
+    **Installa in tutti** nel pannello **Famiglie**: costa 180 e 2 di rame per quartiere ed è un cantiere di 6 ore delle
+    squadre. Rende di più col tiepido e meno col gelo, quindi d'inverno la sera la città chiede più energia. **Non c'è
+    una caldaia di riserva**: senza corrente quelle case restano al freddo;
+  - **Cogenerazione** (Energia, dopo Caldaie efficienti, da paese): le centrali a gas e a carbone scaldano le case
+    **senza pompa entro 4 caselle**, prima della legna e delle caldaie a gas. Una centrale a gas resta accesa almeno
+    quanto serve a scaldare quelle case, anche se la corrente non manca: quella in più va alle batterie o si vende;
+  - **Biogas** (Città, da paese): sblocca l'**impianto a biogas** (scheda Industria, 900, 20 di cemento e 2 di rame),
+    che fa **gas per la scorta** dalle fattorie entro 3 caselle, anche d'inverno: fino a 8 all'ora con quattro fattorie
+    vicine. Due impianti sulle stesse fattorie non raddoppiano;
+  - **Elettrolisi** (Energia, dopo Batterie capienti, da cittadina): sblocca l'**elettrolizzatore** (scheda Energia,
+    2 200, 30 di cemento, 10 di rame e 6 di plastica), che trasforma la **corrente in più** in gas per la scorta, fino a
+    5 MW. Lavora solo con l'energia che avanza;
+  - la vista nuova **Calore** (pulsante **Viste**, tasto **I**) colora le case scaldate da una pompa, dalla rete di una
+    centrale, dalla legna o dal gas, e segna quelle al freddo;
+  - in **crisi del gas** il rincaro della bolletta del riscaldamento vale solo per il calore fatto con **gas comprato**:
+    legna, pompe, calore delle centrali e gas della scorta non rincarano;
+  - nei grafici le serie nuove delle pompe di calore (scheda Energia) e del calore per fonte (scheda Città); nella
+    Casella del quartiere da dove arriva il calore.
+- **Risorse in vista**: nella barra in alto **energia, cibo, acqua e abitanti**, ognuna con il valore, una **freccia**
+  che dice se nelle ultime 24 ore sale, scende o resta ferma, e un **colore**: verde se va tutto bene, giallo se sta
+  peggiorando, rosso se la città ne sta già soffrendo. Il tooltip (sul telefono il tocco lungo) dice il perché; il clic
+  porta dove si risolve: la scheda Energia del grafico, le costruzioni del cibo, il pannello Acqua e rifiuti, la scheda
+  Città del grafico. Quando una risorsa diventa rossa arrivano un avviso e una voce nel registro, e resta fra i problemi
+  in corso finché non torna a posto. Gli occupati sono passati nel tooltip degli abitanti.
+
+### Correzioni
+- Dopo un clic su un pulsante della barra, lo **Spazio** non lo ripreme più: mette solo in pausa o fa ripartire il
+  tempo.
+- La **mappa** si sposta un po' oltre i bordi, così le caselle vicine al bordo non restano sotto i pannelli.
+- Nella **versione web sul telefono** la voce «Schermo intero» delle Impostazioni dice lo stato vero.
+- La **Casella del municipio** restava vuota quando una squadra lavorava su una strada.
+- La versione **Android** ha un numero di versione nuovo: l'APK si installa sopra quello vecchio come sempre.
+
+### Da sapere
+- I salvataggi della 0.16 si caricano: la transizione parte spenta finché non fai le ricerche nuove.
+
 ## [0.16.0-alpha.1] - 2026-12-10
 
 Petrolio e gas da estrarre, una raffineria, edifici che salgono di livello, una schermata di avvio tutta nuova con i

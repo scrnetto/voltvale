@@ -160,6 +160,11 @@ par exemple « Jour 1 · dim 18/10/2020 · 08:00 ».
   s'améliorent jusqu'au niveau III et produisent plus. Voir [Niveaux des bâtiments](#niveaux-des-bâtiments).
 - **Pétrole et gaz** : sous la carte, il y a des gisements à exploiter avec des puits, et la raffinerie transforme le
   pétrole brut en carburant et en bitume. Voir [Pétrole et gaz](#pétrole-et-gaz).
+- **Transition énergétique** : avec la recherche, les maisons se chauffent avec des pompes à chaleur ou avec la chaleur
+  des centrales, et le gaz se fait à partir des fermes ou de l'électricité en trop. Voir
+  [Transition énergétique](#transition-énergétique).
+- **Ressources en vue** : énergie, nourriture, eau et habitants sont toujours dans la barre du haut, avec une flèche et
+  une couleur qui disent comment ça va. Voir [Ressources en vue](#ressources-en-vue).
 
 ### Nouvelle partie
 
@@ -348,7 +353,7 @@ Les bâtiments ont besoin de gens pour les faire tourner.
   1 MW, est ouvert de 8 h à 17 h du lundi au vendredi, se construit en plaine ou en colline et coûte 2 500, 40 de
   ciment et 10 de cuivre (48 heures). On peut en avoir **deux au plus** par ville : leurs points s'additionnent.
 - Panneau **Recherche** (touche **C** ou le bouton à l'éprouvette en haut ; sur téléphone depuis la feuille **Plus**) :
-  les **19 recherches** en trois colonnes, **Énergie et réseau**, **Ville** et **Industrie et transports**. En haut, la
+  les **23 recherches** en trois colonnes, **Énergie et réseau**, **Ville** et **Industrie et transports**. En haut, la
   recherche en cours avec sa barre, les points par jour et les jours restants, et la file.
 - **Une recherche à la fois** : les autres vont **dans la file** (jusqu'à quatre) et démarrent toutes seules, dans
   l'ordre. La lancer ou la mettre en file coûte tout de suite un peu d'argent, de 300 à 1 000 ; le vrai prix, ce sont
@@ -364,11 +369,15 @@ Les bâtiments ont besoin de gens pour les faire tourner.
 | Énergie et réseau | **Chaudières efficaces** | centrales à charbon et à gaz : moins de combustible pour la même énergie |
 | Énergie et réseau | **Stockage par pompage** (après Batteries plus grandes) | débloque la station de pompage |
 | Énergie et réseau | **Haute tension** | débloque les lignes de niveau III |
+| Énergie et réseau | **Cogénération** (après Chaudières efficaces) | les centrales à gaz et à charbon chauffent les maisons voisines |
+| Énergie et réseau | **Électrolyse** (après Batteries plus grandes) | débloque l'électrolyseur |
 | Ville | **Isolation des maisons** | quartiers : −15 % de besoin de chaleur |
 | Ville | **Médecine préventive** | −20 % de maladies |
 | Ville | **Dessalement** | débloque l'usine de dessalement |
 | Ville | **Recyclage** | −20 % de déchets produits |
 | Ville | **Engrais** | les fermes utilisent un peu de gaz et récoltent 20 % de plus |
+| Ville | **Pompes à chaleur** (après Isolation des maisons) | les quartiers se chauffent à l'électricité au lieu du gaz |
+| Ville | **Biogaz** | débloque l'usine de biogaz |
 | Industrie et transports | **Prospection** | montre la réserve de charbon, de pierre, de pétrole et de gaz avant de construire la mine, la carrière ou le puits |
 | Industrie et transports | **Extraction profonde** (après Prospection) | mines et carrières construites ensuite : +30 % de réserve |
 | Industrie et transports | **Logistique** | camions : +20 % de chargement |
@@ -461,9 +470,10 @@ blé, et passent au rouge quand elles s'épuisent.
 - **Chaleur** : quand la température descend sous **15 °C**, les maisons ont besoin de chaleur, d'autant plus qu'il
   fait froid et que les habitants sont nombreux. La partie commence en automne : il en faut dès les premières nuits ;
   en été, non.
-- La chaleur vient d'abord des **chaufferies au bois**, puis des **chaudières à gaz** des quartiers. Les chaudières ne
-  se construisent pas : elles sont déjà là, utilisent d'abord le gaz de la ville (puits et réservoirs) et achètent le
-  reste au continent.
+- La chaleur vient d'abord des **pompes à chaleur** et de la **chaleur des centrales** (voir
+  [Transition énergétique](#transition-énergétique)), puis des **chaufferies au bois**, puis des **chaudières à gaz**
+  des quartiers. Les chaudières ne se construisent pas : elles sont déjà là, utilisent d'abord le gaz de la ville
+  (puits et réservoirs) et achètent le reste au continent.
 - **Maisons froides** : la chaleur qui manque enlève jusqu'à 20 points de **bonheur** (« Maisons froides » dans
   l'info-bulle du bonheur) et dégrade la **santé**. Les quartiers dans le froid affichent un flocon de neige, et
   l'avertissement « Maisons froides » apparaît au-dessus de la carte et dans le journal des événements.
@@ -485,8 +495,8 @@ blé, et passent au rouge quand elles s'épuisent.
 - **Crise du gaz** : une fois par hiver, entre la mi-novembre et la fin janvier (jamais pendant les deux premiers mois
   d'une partie), pendant deux ou trois semaines, le gaz acheté coûte **4 fois** plus cher et le carburant 1,5 fois. Le
   gaz de tes puits et de tes réservoirs ne coûte pas plus cher. L'avertissement « Tensions sur le gaz » arrive trois jours avant. Pendant la crise, les ménages paient la moitié du
-  surcoût du chauffage et la ville l'autre moitié, et acheter du courant coûte souvent moins cher que de faire tourner
-  la centrale à gaz.
+  surcoût du chauffage et la ville l'autre moitié (et la hausse ne touche que la chaleur produite avec du gaz
+  acheté), et acheter du courant coûte souvent moins cher que de faire tourner la centrale à gaz.
 - **Le charbon est lent** : une centrale à charbon change de puissance d'un quart de sa capacité par heure au plus ;
   une nouvelle met donc 4 heures à atteindre sa pleine puissance. Quand le réseau ne sait pas où mettre l'énergie
   (batteries pleines, vente au maximum), elle baisse et brûle moins de charbon, mais ensuite elle ne remonte pas vite
@@ -532,6 +542,36 @@ blé, et passent au rouge quand elles s'épuisent.
   réserves, seulement ce qu'il faut pour l'heure.
 - Le panneau **Stocks** et les graphiques comptent aussi le pétrole brut, le gaz, le carburant, le bitume et le
   plastique ; dans le trafic, les camions-citernes ont leur propre couleur.
+
+### Transition énergétique
+
+Quatre recherches pour chauffer la ville et faire du gaz sans dépendre du continent. Elles valent pour les bâtiments
+que tu as et pour les nouveaux.
+
+- **Pompes à chaleur** (recherche de la colonne Ville, après Isolation des maisons, à partir du bourg) :
+  - un quartier équipé d'une pompe se chauffe à l'**électricité** au lieu du gaz : plus de gaz ni de pollution de ses
+    chaudières, mais plus de demande d'électricité les soirs d'hiver ;
+  - elle s'installe depuis le panneau **Case** du quartier, ou partout avec **Installer partout** dans le panneau
+    **Ménages** (touche **H**), qui dit aussi combien de quartiers en ont une : 180 et 2 de cuivre par quartier, un
+    chantier de 6 heures des équipes ;
+  - elle rend plus quand il fait moins froid : par grand froid, la même maison demande plus d'électricité ;
+  - **il n'y a pas de chaudière de secours** : pendant une panne de courant, les maisons à pompe restent froides.
+- **Cogénération** (colonne Énergie, après Chaudières efficaces, à partir du bourg) :
+  - les **centrales à gaz et à charbon** chauffent les maisons **sans pompe à 4 cases au plus**, avant le bois et les
+    chaudières ;
+  - la chaleur est là quand la centrale tourne ; une **centrale à gaz** reste allumée au moins autant qu'il le faut
+    pour les maisons voisines, même si le courant ne manque pas, et l'électricité en trop va aux batteries ou se vend ;
+  - une centrale près des maisons les chauffe gratuitement, mais près des maisons elle pollue.
+- **Usine de biogaz** (onglet Industrie, à partir du bourg, après la recherche **Biogaz**) : 900, 20 de ciment et 2 de
+  cuivre, 24 heures. Elle fait du **gaz** pour les réserves de la ville à partir des fermes à 3 cases au plus, même en
+  hiver : jusqu'à 8 par heure avec quatre fermes à proximité. Deux usines sur les mêmes fermes ne doublent pas ; sans
+  ferme à proximité, elle est à l'arrêt. Elle veut un travailleur, un ouvrier et 0,3 MW.
+- **Électrolyseur** (onglet Énergie, à partir de la petite ville, après la recherche **Électrolyse**) : 2 200, 30 de
+  ciment, 10 de cuivre et 6 de plastique, 48 heures. Il transforme l'**électricité en trop**, jusqu'à 5 MW, en **gaz**
+  pour les réserves. Il n'enlève pas d'énergie à la ville : il ne travaille qu'avec le surplus. Il veut un travailleur
+  et un technicien.
+- La vue **Chauffage** (bouton **Vues**, touche **I**) montre d'où chaque maison tire sa chaleur ; dans les graphiques,
+  il y a les pompes à chaleur (onglet Énergie) et la chaleur par source (onglet Ville).
 
 ### Eau
 
@@ -718,6 +758,25 @@ entier.
   « Rue Volta ». Une rue garde le même nom sur tout son tronçon droit.
 - Le bouton **Renommer** du panneau Case le change ; laissé vide, il revient au nom automatique.
 
+### Ressources en vue
+
+Dans la barre du haut, quatre indicateurs, dans le même ordre sur ordinateur et sur téléphone : **énergie** (la
+demande couverte dans la dernière heure), **nourriture** (les réserves), **eau** (les maisons desservies) et
+**habitants**.
+
+- À côté de la valeur, une **flèche** : elle monte, descend ou reste stable par rapport à 24 heures plus tôt.
+- La **couleur** dit comment ça va : **vert**, tout va bien ; **jaune**, ça se dégrade (peu de marge d'énergie, moins
+  d'un jour de réserves de nourriture, quelques maisons sans eau, habitants stables ou en légère baisse) ; **rouge**,
+  la ville en souffre déjà (énergie qui manque, nourriture épuisée, beaucoup de maisons sans eau, habitants en baisse).
+- L'**info-bulle** (sur téléphone, l'appui long) explique pourquoi ; le **clic** mène là où l'on règle le problème :
+  l'onglet Énergie du graphique, l'onglet Nourriture de la liste, le panneau Eau et déchets, l'onglet Ville du
+  graphique.
+- Quand une ressource passe au **rouge**, un avertissement apparaît au-dessus de la carte et une ligne dans le
+  journal, et elle reste parmi les problèmes en cours jusqu'à ce que tout rentre dans l'ordre. Le même avertissement ne
+  revient pas avant une journée entière hors du rouge.
+- Les employés, qui avaient avant leur place dans la barre, sont dans l'info-bulle des habitants et dans le panneau
+  Travail.
+
 ### Journal des événements
 
 - La **cloche** en haut compte les nouveaux événements ; elle devient rouge quand l'un d'eux est grave.
@@ -741,7 +800,7 @@ entier.
 ### Vues de la carte
 
 - Le bouton **Vues** en haut à gauche de la carte (touche **I**) colore la carte selon un thème : **Trafic**,
-  **Réseau électrique**, **Eau**, **Déchets et décharges** ou **Gisements**. Le reste de la carte s'assombrit, et en bas à gauche une
+  **Réseau électrique**, **Eau**, **Déchets et décharges**, **Gisements** ou **Chauffage**. Le reste de la carte s'assombrit, et en bas à gauche une
   **légende** explique les couleurs et dit ce qu'il y a sous la souris. **Échap** éteint la vue.
   - **Trafic** : les routes selon leur charge.
   - **Réseau électrique** : bâtiments raccordés et non raccordés, lignes par niveau.
@@ -750,6 +809,8 @@ entier.
   - **Déchets et décharges** : le remplissage des décharges, la zone de l'odeur et de la nappe, les puits arrêtés.
   - **Gisements** : charbon, pétrole et gaz ; avec la recherche Prospection, aussi ce qu'il en reste, avec Relevés
     sismiques les gisements profonds (hachurés) ; une croix sur les gisements épuisés.
+  - **Chauffage** : les maisons chauffées par une pompe à chaleur (bleu clair), par le réseau d'une centrale (orange),
+    par le bois ou le gaz (gris), avec un signe sur celles qui ont froid.
 - **Pendant la pose, la bonne vue s'ouvre toute seule** : routes pour le trafic, lignes et transformateurs pour le
   réseau, sources d'eau et quartiers pour l'eau, décharges et centres de collecte pour les déchets, puits de pétrole et
   de gaz pour les gisements. Une fois la pose
@@ -1058,8 +1119,7 @@ Les sauvegardes d'une version alpha pourraient ne pas fonctionner avec la suivan
 
 Ce qui est déjà prévu, à peu près dans cet ordre. Les projets peuvent changer.
 
-- **Transition énergétique** : une recherche qui aide à laisser derrière soi le charbon et le gaz, avec des
-  technologies comme les pompes à chaleur.
+- **Nucléaire moderne** : de petits réacteurs modulaires, avec leurs propres règles, et le biogaz des décharges.
 - **Usure et réparations** : les bâtiments s'usent et les équipes les réparent avec tes matériaux ; puis grèves et
   urgences, pour qui les choisit.
 - **Nouvelles cartes** : des cartes de tailles différentes, une carte différente à chaque partie, des rivières et des

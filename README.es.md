@@ -156,6 +156,11 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
   se mejoran hasta el nivel III y producen más. Consulta [Niveles de los edificios](#niveles-de-los-edificios).
 - **Petróleo y gas**: bajo el mapa hay yacimientos que explotar con pozos, y el crudo se convierte en combustible y
   betún en la refinería. Consulta [Petróleo y gas](#petróleo-y-gas).
+- **Transición energética**: con la investigación, las casas se calientan con bombas de calor o con el calor de las
+  centrales, y el gas se obtiene de las granjas o de la electricidad sobrante. Consulta
+  [Transición energética](#transición-energética).
+- **Recursos a la vista**: energía, comida, agua y habitantes están siempre en la barra de arriba, con una flecha y un
+  color que dicen cómo van. Consulta [Recursos a la vista](#recursos-a-la-vista).
 
 ### Nueva partida
 
@@ -342,7 +347,7 @@ Los edificios necesitan gente que los haga funcionar.
   de 8 a 17 de lunes a viernes, se construye en llanura o colina y cuesta 2500, 40 de cemento y 10 de cobre (48 horas).
   Se pueden tener **como máximo dos** por ciudad: sus puntos se suman.
 - Panel **Investigación** (tecla **C** o el botón del tubo de ensayo, arriba; en el teléfono desde la hoja **Más**):
-  las **19 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
+  las **23 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
   investigación en curso con su barra, los puntos al día y los días que faltan, y la cola.
 - **Una investigación cada vez**: las demás van **a la cola** (hasta cuatro) y empiezan solas, por orden. Iniciarla o
   ponerla en cola cuesta en el acto un poco de dinero, de 300 a 1000; el precio de verdad son los puntos, de 100 a 400,
@@ -358,11 +363,15 @@ Los edificios necesitan gente que los haga funcionar.
 | Energía y red | **Calderas eficientes** | centrales de carbón y de gas: menos combustible para la misma energía |
 | Energía y red | **Almacenamiento por bombeo** (después de Baterías más grandes) | desbloquea el bombeo |
 | Energía y red | **Alta tensión** | desbloquea las líneas de nivel III |
+| Energía y red | **Cogeneración** (después de Calderas eficientes) | las centrales de gas y de carbón calientan las casas cercanas |
+| Energía y red | **Electrólisis** (después de Baterías más grandes) | desbloquea el electrolizador |
 | Ciudad | **Aislamiento de viviendas** | barrios: −15 % de demanda de calor |
 | Ciudad | **Medicina preventiva** | −20 % de enfermedades |
 | Ciudad | **Desalinización** | desbloquea la desalinizadora |
 | Ciudad | **Reciclaje** | −20 % de residuos producidos |
 | Ciudad | **Fertilizantes** | las granjas usan un poco de gas y cosechan un 20 % más |
+| Ciudad | **Bombas de calor** (después de Aislamiento de viviendas) | los barrios se calientan con electricidad en lugar de gas |
+| Ciudad | **Biogás** | desbloquea la planta de biogás |
 | Industria y transporte | **Prospección** | muestra la reserva de carbón, piedra, petróleo y gas antes de construir la mina, la cantera o el pozo |
 | Industria y transporte | **Extracción profunda** (después de Prospección) | minas y canteras construidas después: +30 % de reserva |
 | Industria y transporte | **Logística** | camiones: +20 % de carga |
@@ -454,9 +463,10 @@ en rojo cuando se están acabando.
 - **Calor**: cuando la temperatura baja de **15 °C**, las casas necesitan calor, tanto más cuanto más frío hace y
   cuantos más habitantes hay. La partida empieza en otoño, así que hace falta desde las primeras noches; en verano,
   no.
-- El calor lo dan primero las **centrales térmicas de leña** y luego las **calderas de gas** de los barrios. Las
-  calderas no se construyen: ya están ahí, usan primero el gas de la ciudad (pozos y depósitos) y compran el resto a
-  tierra firme.
+- El calor lo dan primero las **bombas de calor** y el **calor de las centrales** (consulta
+  [Transición energética](#transición-energética)), luego las **centrales térmicas de leña** y luego las **calderas de
+  gas** de los barrios. Las calderas no se construyen: ya están ahí, usan primero el gas de la ciudad (pozos y
+  depósitos) y compran el resto a tierra firme.
 - **Casas frías**: el calor que falta quita hasta 20 puntos de **felicidad** («Casas frías» en la información de la
   felicidad) y empeora la **salud**. Los barrios con frío muestran un copo de nieve, y el aviso «Casas frías» aparece
   sobre el mapa y en el registro de eventos.
@@ -476,10 +486,10 @@ en rojo cuando se están acabando.
   [Petróleo y gas](#petróleo-y-gas).
 - **Crisis del gas**: una vez cada invierno, entre mediados de noviembre y finales de enero (nunca en los dos primeros
   meses de una partida), durante dos o tres semanas el gas comprado cuesta **4 veces** más y el combustible 1,5 veces.
-  El gas de tus pozos y de tus depósitos no se encarece. El
-  aviso «Tensiones en el gas» llega tres días antes. Durante la crisis las familias pagan la mitad del encarecimiento
-  de la calefacción y el ayuntamiento la otra mitad, y comprar electricidad suele salir más barato que encender la
-  central de gas.
+  El gas de tus pozos y de tus depósitos no se encarece. El aviso «Tensiones en el gas» llega tres días antes. Durante
+  la crisis las familias pagan la mitad del encarecimiento de la calefacción y el ayuntamiento la otra mitad (y solo se
+  encarece el calor hecho con gas comprado), y comprar electricidad suele salir más barato que encender la central de
+  gas.
 - **El carbón es lento**: una central de carbón cambia de potencia como mucho una cuarta parte de su capacidad por
   hora, así que una nueva tarda 4 horas en llegar a plena potencia. Cuando la red no sabe dónde meter la energía
   (baterías llenas, venta al límite), baja y quema menos carbón, pero luego no vuelve a subir deprisa para el pico de
@@ -525,6 +535,35 @@ en rojo cuando se están acabando.
   que hace falta en esa hora.
 - El panel **Reservas** y los gráficos incluyen también crudo, gas, combustible, betún y plástico; en el tráfico los
   camiones cisterna tienen su propio color.
+
+### Transición energética
+
+Cuatro investigaciones para calentar la ciudad y producir gas sin depender de tierra firme. Valen para los edificios
+que tienes y para los nuevos.
+
+- **Bombas de calor** (investigación de la columna Ciudad, después de Aislamiento de viviendas, desde pueblo):
+  - un barrio con bomba se calienta con **electricidad** en lugar de gas: ni gas ni contaminación de sus calderas,
+    pero más demanda eléctrica en las noches de invierno;
+  - se instala desde el panel **Casilla** del barrio, o en todos con **Instalar en todos** en el panel **Familias**
+    (tecla **H**), que dice también cuántos barrios la tienen: 180 y 2 de cobre por barrio, una obra de 6 horas de las
+    cuadrillas;
+  - rinde más cuando hace menos frío: con las heladas la misma casa pide más electricidad;
+  - **no hay caldera de reserva**: en un apagón las casas con bomba se quedan frías.
+- **Cogeneración** (columna Energía, después de Calderas eficientes, desde pueblo):
+  - las **centrales de gas y de carbón** calientan las casas **sin bomba a 4 casillas o menos**, antes que la leña y
+    las calderas;
+  - el calor llega cuando la central funciona; una **central de gas** sigue encendida al menos lo que necesitan las
+    casas cercanas, aunque no falte electricidad, y la sobrante va a las baterías o se vende;
+  - una central cerca de las casas las calienta gratis, pero cerca de las casas contamina.
+- **Planta de biogás** (pestaña Industria, desde pueblo, después de la investigación **Biogás**): 900, 20 de cemento y
+  2 de cobre, 24 horas. Produce **gas** para las reservas de la ciudad a partir de las granjas a 3 casillas o menos,
+  también en invierno: hasta 8 por hora con cuatro granjas cerca. Dos plantas sobre las mismas granjas no producen el
+  doble; sin granjas cerca está parada. Pide un trabajador y un obrero y 0,3 MW.
+- **Electrolizador** (pestaña Energía, desde villa, después de la investigación **Electrólisis**): 2200, 30 de
+  cemento, 10 de cobre y 6 de plástico, 48 horas. Convierte la **electricidad sobrante**, hasta 5 MW, en **gas** para
+  las reservas. No quita energía a la ciudad: solo trabaja con la que sobra. Pide un trabajador y un técnico.
+- La vista **Calefacción** (botón **Vistas**, tecla **I**) muestra de dónde saca el calor cada casa; en los gráficos
+  están las bombas de calor (pestaña Energía) y el calor por fuente (pestaña Ciudad).
 
 ### Agua
 
@@ -704,6 +743,23 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   «Calle Volta». Una calle mantiene el mismo nombre a lo largo de todo su tramo recto.
 - El botón **Renombrar** del panel Casilla lo cambia; si lo dejas vacío, vuelve el nombre automático.
 
+### Recursos a la vista
+
+En la barra de arriba hay cuatro indicadores, en el mismo orden en el ordenador y en el teléfono: **energía** (la
+demanda cubierta en la última hora), **comida** (las reservas), **agua** (las casas abastecidas) y **habitantes**.
+
+- Junto al valor, una **flecha**: sube, baja o se queda igual respecto a 24 horas antes.
+- El **color** dice cómo va: **verde**, todo bien; **amarillo**, va a peor (poco margen de energía, reservas de comida
+  para menos de un día, alguna casa sin agua, habitantes estancados o en ligero descenso); **rojo**, la ciudad ya lo
+  está sufriendo (energía que falta, comida agotada, muchas casas sin agua, habitantes en descenso).
+- La **descripción emergente** (en el teléfono, el toque largo) explica el porqué; el **clic** lleva a donde se
+  resuelve: la pestaña Energía del gráfico, los edificios de la comida, el panel Agua y residuos, la pestaña Ciudad
+  del gráfico.
+- Cuando un recurso se pone **rojo** llegan un aviso sobre el mapa y una entrada en el registro, y sigue entre los
+  problemas en curso hasta que se arregla. El mismo aviso no se repite antes de un día entero fuera del rojo.
+- Los empleados, que antes tenían un sitio en la barra, están en la descripción emergente de los habitantes y en el
+  panel Trabajo.
+
 ### Registro de eventos
 
 - La **campana** de arriba cuenta los eventos nuevos; se pone roja cuando uno es grave.
@@ -726,7 +782,7 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
 ### Vistas del mapa
 
 - El botón **Vistas** arriba a la izquierda del mapa (tecla **I**) colorea el mapa según un tema: **Tráfico**,
-  **Red eléctrica**, **Agua**, **Residuos y vertederos** o **Yacimientos**. El resto del mapa se oscurece, y abajo a la izquierda una
+  **Red eléctrica**, **Agua**, **Residuos y vertederos**, **Yacimientos** o **Calefacción**. El resto del mapa se oscurece, y abajo a la izquierda una
   **leyenda** explica los colores y dice qué hay bajo el ratón. **Esc** apaga la vista.
   - **Tráfico**: las carreteras según su carga.
   - **Red eléctrica**: edificios conectados y desconectados, líneas por nivel.
@@ -735,6 +791,8 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   - **Residuos y vertederos**: lo llenos que están los vertederos, la zona del olor y del acuífero, los pozos parados.
   - **Yacimientos**: carbón, petróleo y gas; con la investigación Prospección también cuánto queda, con Estudios
     sísmicos los yacimientos profundos (con trama); una cruz sobre los yacimientos agotados.
+  - **Calefacción**: las casas calentadas por una bomba de calor (azul claro), por la red de una central (naranja), por
+    la leña o el gas (gris), con una señal en las que pasan frío.
 - **Al colocar, la vista adecuada se abre sola**: carreteras para el tráfico, líneas y transformadores para la red,
   fuentes de agua y barrios para el agua, vertederos y centros de recogida para los residuos, pozos de petróleo y de
   gas para los yacimientos. Al terminar vuelve la
@@ -1036,8 +1094,7 @@ Las partidas guardadas de una versión alpha podrían no funcionar con la siguie
 
 Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 
-- **Transición energética**: investigación que ayuda a dejar atrás el carbón y el gas, con tecnologías como las bombas
-  de calor.
+- **Nuclear moderna**: pequeños reactores modulares, con sus propias reglas, y el biogás de los vertederos.
 - **Desgaste y reparaciones**: los edificios se desgastan y las cuadrillas los reparan con los materiales que
   tienes; después huelgas y emergencias, para quien las elija.
 - **Mapas nuevos**: mapas de distintos tamaños, un mapa distinto en cada partida, ríos y puentes, y un minimapa.

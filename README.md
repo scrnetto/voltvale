@@ -150,6 +150,10 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
   up to level III and produce more. See [Building levels](#building-levels).
 - **Oil and gas**: under the map there are deposits to tap with wells, and the refinery turns crude oil into fuel and
   bitumen. See [Oil and gas](#oil-and-gas).
+- **Energy transition**: with research, homes can be heated by heat pumps or by heat from power plants, and gas can be
+  made from farms or from surplus power. See [Energy transition](#energy-transition).
+- **Resources at a glance**: energy, food, water and residents are always in the top bar, with an arrow and a colour
+  that tell you how they're doing. See [Resources at a glance](#resources-at-a-glance).
 
 ### New game
 
@@ -326,7 +330,7 @@ Buildings need people to run them.
   point per hour** to the current research. It needs 2 engineers and 1 technician, uses 1 MW, is open from 8 to 17
   Monday to Friday, is built on plains or hills and costs 2,500, 40 cement and 10 copper (48 hours). You can have **up
   to two** per town: their points add up.
-- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **19
+- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **23
   researches** in three columns, **Energy and grid**, **Town** and **Industry and transport**. At the top, the current
   research with its bar, the points per day and the days left, and the queue.
 - **One research at a time**: the others go **in the queue** (up to four) and start by themselves, in order. Starting
@@ -343,11 +347,15 @@ Buildings need people to run them.
 | Energy and grid | **Efficient boilers** | coal and gas power plants: less fuel for the same energy |
 | Energy and grid | **Pumped storage** (after Bigger batteries) | unlocks pumped storage |
 | Energy and grid | **High voltage** | unlocks level III power lines |
+| Energy and grid | **Combined heat and power** (after Efficient boilers) | gas and coal power plants heat nearby homes |
+| Energy and grid | **Electrolysis** (after Bigger batteries) | unlocks the electrolyser |
 | Town | **Home insulation** | districts: −15% heat demand |
 | Town | **Preventive medicine** | −20% illness |
 | Town | **Desalination** | unlocks the desalination plant |
 | Town | **Recycling** | −20% waste produced |
 | Town | **Fertilisers** | farms use a little gas and harvest 20% more |
+| Town | **Heat pumps** (after Home insulation) | districts heat with electricity instead of gas |
+| Town | **Biogas** | unlocks the biogas plant |
 | Industry and transport | **Prospecting** | shows the coal, stone, oil and gas reserve before you build the mine, quarry or well |
 | Industry and transport | **Deep mining** (after Prospecting) | mines and quarries built afterwards: +30% reserve |
 | Industry and transport | **Logistics** | trucks: +20% load |
@@ -433,9 +441,10 @@ running low.
 
 - **Heat**: when the temperature drops below **15 °C**, homes need heat, more the colder it is and the more residents
   there are. The game starts in autumn, so you need it from the very first nights; in summer you don't.
-- Heat comes first from **wood-fired heating plants**, then from the **gas boilers** of the districts. You don't
-  build the boilers: they're already there, use the town's own gas first (wells and storage tanks) and buy the rest
-  from the mainland.
+- Heat comes first from **heat pumps** and **heat from power plants** (see
+  [Energy transition](#energy-transition)), then from **wood-fired heating plants**, then from the **gas boilers** of
+  the districts. You don't build the boilers: they're already there, use the town's own gas first (wells and storage
+  tanks) and buy the rest from the mainland.
 - **Cold homes**: the heat that's missing takes up to 20 points of **happiness** («Cold homes» in the happiness
   tooltip) and makes **health** worse. Districts in the cold show a snowflake, and the «Cold homes» warning appears
   above the map and in the event log.
@@ -454,7 +463,8 @@ running low.
   game), for two or three weeks bought gas costs **4 times** as much and fuel 1.5 times. Gas from your own wells and
   storage tanks doesn't get dearer. The «Gas tensions» warning
   arrives three days before. During the crisis households pay half of the extra heating cost and the town pays the
-  other half, and buying power is often cheaper than running the gas power plant.
+  other half (and only heat made with bought gas gets dearer), and buying power is often cheaper than running the gas
+  power plant.
 - **Coal is slow**: a coal power plant changes its output by at most a quarter of its capacity per hour, so a new one
   takes 4 hours to reach full power. When the grid has nowhere to put the energy (batteries full, sales at the
   limit), it turns down and burns less coal, but then it can't climb back fast for the evening peak. The Tile panel
@@ -496,6 +506,34 @@ running low.
   full; during the crisis and during a pipeline failure nothing is bought for stock, only what's needed that hour.
 - The **Stocks** panel and the charts also show crude oil, gas, fuel, bitumen and plastic; in the traffic, tanker
   trucks have a colour of their own.
+
+### Energy transition
+
+Four researches to heat the town and make gas without depending on the mainland. They apply to the buildings you
+have and to new ones.
+
+- **Heat pumps** (research in the Town column, after Home insulation, from small town):
+  - a district with a heat pump heats with **electricity** instead of gas: no more gas or pollution from its boilers,
+    but more power demand on winter evenings;
+  - you install it from the district's **Tile** panel, or in all of them with **Install in all** in the **Households**
+    panel (**H** key), which also says how many districts have one: 180 and 2 copper per district, a 6-hour
+    construction site for the crews;
+  - it works better when it's less cold: in a frost the same home needs more power;
+  - **there's no backup boiler**: in a blackout, homes with a heat pump stay cold.
+- **Combined heat and power** (Energy column, after Efficient boilers, from small town):
+  - **gas and coal power plants** heat the homes **without a heat pump within 4 tiles**, before wood and boilers;
+  - the heat is there when the power plant runs; a **gas power plant** stays on at least as much as the nearby homes
+    need, even if power isn't short, and the extra power goes to the batteries or is sold;
+  - a power plant near homes heats them for free, but near homes it pollutes.
+- **Biogas plant** (Industry tab, from small town, after the **Biogas** research): 900, 20 cement and 2 copper, 24
+  hours. It makes **gas** for the town's stock from the farms within 3 tiles, in winter too: up to 8 per hour with
+  four farms nearby. Two plants on the same farms don't double it; with no farms nearby it stands still. It needs a
+  worker, a skilled worker and 0.3 MW.
+- **Electrolyser** (Energy tab, from town, after the **Electrolysis** research): 2,200, 30 cement, 10 copper and 6
+  plastic, 48 hours. It turns **surplus power**, up to 5 MW, into **gas** for the stock. It doesn't take energy away
+  from the town: it only works with what's left over. It needs a worker and a technician.
+- The **Heating** view (**Views** button, **I** key) shows where each home gets its heat from; the charts show the
+  heat pumps (Energy tab) and heat by source (Town tab).
 
 ### Water
 
@@ -664,6 +702,21 @@ under the price, with small icons; hover over the button to read them in full.
   «Volta Street» or «Valfiora». A street keeps the same name along its whole straight stretch.
 - The **Rename** button in the Tile panel changes it; leave it empty to go back to the automatic name.
 
+### Resources at a glance
+
+Four indicators in the top bar, in the same order on a computer and on a phone: **energy** (the demand met in the last
+hour), **food** (the stock), **water** (the homes supplied) and **residents**.
+
+- Next to the value, an **arrow**: up, down or steady compared with 24 hours earlier.
+- The **colour** tells you how it's going: **green** all is well; **yellow** it's getting worse (little energy margin,
+  less than a day of food in stock, a few homes without water, residents not growing or falling slightly); **red** the
+  town is already suffering (energy short, food used up, many homes without water, residents falling).
+- The **tooltip** (on a phone, a long press) explains why; a **click** takes you where you can fix it: the Energy tab
+  of the chart, the food buildings, the Water and waste panel, the Town tab of the chart.
+- When a resource turns **red**, a notice appears above the map and an entry in the log, and it stays among the
+  current problems until it's back to normal. The same notice doesn't come back before a whole day out of the red.
+- The employed, who used to have a place in the bar, are in the residents tooltip and in the Work panel.
+
 ### Event log
 
 - The **bell** at the top counts new events; it turns red when one is serious.
@@ -687,7 +740,7 @@ under the price, with small icons; hover over the button to read them in full.
 ### Map views
 
 - The **Views** button at the top left of the map (**I** key) colours the map by theme: **Traffic**, **Power grid**,
-  **Water**, **Waste and landfills** or **Deposits**. The rest of the map goes dark, and a **legend** at the bottom left explains the
+  **Water**, **Waste and landfills**, **Deposits** or **Heating**. The rest of the map goes dark, and a **legend** at the bottom left explains the
   colours and tells you what's under the mouse. **Esc** switches the view off.
   - **Traffic**: roads by how busy they are.
   - **Power grid**: connected and unconnected buildings, lines by level.
@@ -696,6 +749,8 @@ under the price, with small icons; hover over the button to read them in full.
   - **Waste and landfills**: how full the landfills are, the area of the smell and of the groundwater, stopped wells.
   - **Deposits**: coal, oil and gas; with the Prospecting research also how much is left, with Seismic surveys the
     deep deposits (hatched); a cross on depleted deposits.
+  - **Heating**: homes heated by a heat pump (light blue), by a power plant's network (orange), by wood or gas
+    (grey), with a mark on those in the cold.
 - **While placing, the right view opens by itself**: roads for traffic, lines and transformers for the grid, water
   sources and districts for water, landfills and collection centres for waste, oil wells and gas wells for deposits. When you're done, the previous view
   comes back. Switch this off in the Settings («Automatic views while placing»).
@@ -978,7 +1033,7 @@ happens.
 
 What's already planned, roughly in this order. Plans may change.
 
-- **Energy transition**: research that helps you leave coal and gas behind, with technologies such as heat pumps.
+- **Modern nuclear**: small modular reactors, with their own rules, and biogas from landfills.
 - **Wear and repairs**: buildings wear out and crews repair them with the materials you have; then strikes and
   emergencies, for those who choose them.
 - **New maps**: maps of different sizes, a different map every game, rivers and bridges, and a minimap.

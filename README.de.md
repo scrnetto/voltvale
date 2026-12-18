@@ -157,6 +157,10 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
   Stufe III ausbauen und produzieren mehr. Siehe [Gebäudestufen](#gebäudestufen).
 - **Öl und Gas**: Unter der Karte liegen Vorkommen, die du mit Ölquellen und Gasbohrungen erschließt, und in der Raffinerie wird aus
   Rohöl Kraftstoff und Bitumen. Siehe [Öl und Gas](#öl-und-gas).
+- **Energiewende**: Mit der Forschung werden die Häuser mit Wärmepumpen oder über das Wärmenetz der Kraftwerke beheizt,
+  und Gas entsteht auf den Bauernhöfen oder aus überschüssigem Strom. Siehe [Energiewende](#energiewende).
+- **Ressourcen im Blick**: Energie, Nahrung, Wasser und Einwohner stehen immer in der Leiste oben, mit einem Pfeil und
+  einer Farbe, die zeigen, wie es läuft. Siehe [Ressourcen im Blick](#ressourcen-im-blick).
 
 ### Neues Spiel
 
@@ -345,7 +349,7 @@ Gebäude brauchen Leute, die sie betreiben.
   kostet 2.500, 40 Zement und 10 Kupfer (48 Stunden). Pro Stadt gibt es **höchstens zwei**: Ihre Punkte zählen
   zusammen.
 - Fenster **Forschung** (Taste **C** oder der Knopf mit dem Reagenzglas oben; auf dem Smartphone über das Blatt
-  **Mehr**): die **19 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
+  **Mehr**): die **23 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
   die laufende Forschung mit Balken, Punkten pro Tag und den restlichen Tagen, dazu die Warteschlange.
 - **Eine Forschung auf einmal**: Die anderen kommen **in die Warteschlange** (bis zu vier) und starten von selbst, der
   Reihe nach. Starten oder Einreihen kostet sofort etwas Geld, 300 bis 1.000; der eigentliche Preis sind die Punkte,
@@ -361,11 +365,15 @@ Gebäude brauchen Leute, die sie betreiben.
 | Energie und Netz | **Effiziente Kessel** | Kohle- und Gaskraftwerke: weniger Brennstoff für dieselbe Energie |
 | Energie und Netz | **Pumpspeicher** (nach Größere Batterien) | schaltet den Pumpspeicher frei |
 | Energie und Netz | **Hochspannung** | schaltet Stromleitungen der Stufe III frei |
+| Energie und Netz | **Kraft-Wärme-Kopplung** (nach Effiziente Kessel) | Gas- und Kohlekraftwerke heizen die Häuser in der Nähe |
+| Energie und Netz | **Elektrolyse** (nach Größere Batterien) | schaltet den Elektrolyseur frei |
 | Stadt | **Wärmedämmung** | Wohnviertel: −15 % Wärmebedarf |
 | Stadt | **Vorsorgemedizin** | −20 % Krankheiten |
 | Stadt | **Entsalzung** | schaltet die Entsalzungsanlage frei |
 | Stadt | **Recycling** | −20 % erzeugter Abfall |
 | Stadt | **Düngemittel** | Bauernhöfe brauchen etwas Gas und ernten 20 % mehr |
+| Stadt | **Wärmepumpen** (nach Wärmedämmung) | Wohnviertel heizen mit Strom statt mit Gas |
+| Stadt | **Biogas** | schaltet die Biogasanlage frei |
 | Industrie und Verkehr | **Prospektion** | zeigt die Reserve an Kohle, Stein, Öl und Gas, bevor du die Mine, den Steinbruch oder die Bohrung baust |
 | Industrie und Verkehr | **Tiefbau** (nach Prospektion) | danach gebaute Minen und Steinbrüche: +30 % Reserve |
 | Industrie und Verkehr | **Logistik** | Lastwagen: +20 % Ladung |
@@ -455,8 +463,10 @@ knapp wird.
 
 - **Wärme**: Fällt die Temperatur unter **15 °C**, brauchen die Häuser Wärme, umso mehr, je kälter es ist und je mehr
   Einwohner es gibt. Das Spiel beginnt im Herbst, also brauchst du sie schon in den ersten Nächten; im Sommer nicht.
-- Die Wärme kommt zuerst aus den **Holzheizwerken**, dann aus den **Gaskesseln** der Wohnviertel. Die Kessel baust du
-  nicht: Sie sind schon da, nutzen zuerst das Gas der Stadt (Bohrungen und Tanklager) und kaufen den Rest vom Festland.
+- Die Wärme kommt zuerst aus den **Wärmepumpen** und dem **Wärmenetz der Kraftwerke** (siehe
+  [Energiewende](#energiewende)), dann aus den **Holzheizwerken**, dann aus den **Gaskesseln** der Wohnviertel. Die
+  Kessel baust du nicht: Sie sind schon da, nutzen zuerst das Gas der Stadt (Bohrungen und Tanklager) und kaufen den
+  Rest vom Festland.
 - **Kalte Häuser**: Fehlende Wärme kostet bis zu 20 Punkte **Zufriedenheit** („Kalte Häuser“ im Tooltip der
   Zufriedenheit) und verschlechtert die **Gesundheit**. Kalte Wohnviertel zeigen eine Schneeflocke, und die Warnung
   „Kalte Häuser“ erscheint über der Karte und im Ereignisprotokoll.
@@ -477,7 +487,8 @@ knapp wird.
   Spiels), kostet gekauftes Gas zwei oder drei Wochen lang das **4-Fache** und Kraftstoff das 1,5-Fache. Das Gas aus
   deinen Bohrungen und Tanklagern wird nicht teurer. Die Warnung
   „Spannungen beim Gas“ kommt drei Tage vorher. Während der Krise zahlen die Haushalte die Hälfte der höheren
-  Heizkosten und die Stadt die andere Hälfte, und Strom zu kaufen ist oft billiger, als das Gaskraftwerk laufen zu
+  Heizkosten und die Stadt die andere Hälfte (und teurer wird nur die Wärme aus gekauftem Gas), und Strom zu kaufen
+  ist oft billiger, als das Gaskraftwerk laufen zu
   lassen.
 - **Kohle ist träge**: Ein Kohlekraftwerk ändert seine Leistung um höchstens ein Viertel seiner Kapazität pro Stunde,
   ein neues braucht also 4 Stunden bis zur vollen Leistung. Weiß das Netz nicht wohin mit dem Strom (Batterien voll,
@@ -523,6 +534,35 @@ knapp wird.
   der Stunde gebraucht wird.
 - Das Fenster **Vorräte** und die Diagramme zeigen auch Rohöl, Gas, Kraftstoff, Bitumen und Kunststoff; im Verkehr
   haben die Tankwagen eine eigene Farbe.
+
+### Energiewende
+
+Vier Forschungen, um die Stadt zu heizen und Gas zu erzeugen, ohne vom Festland abzuhängen. Sie gelten für die
+Gebäude, die du schon hast, und für neue.
+
+- **Wärmepumpen** (Forschung in der Spalte Stadt, nach Wärmedämmung, ab Kleinstadt):
+  - ein Wohnviertel mit Wärmepumpe heizt mit **Strom** statt mit Gas: kein Gas und keine Verschmutzung mehr aus seinen
+    Kesseln, aber mehr Strombedarf an Winterabenden;
+  - eingebaut wird sie im Fenster **Feld** des Wohnviertels, oder in allen mit **Überall einbauen** im Fenster
+    **Haushalte** (Taste **H**), das auch sagt, wie viele Wohnviertel schon eine haben: 180 und 2 Kupfer pro
+    Wohnviertel, eine Baustelle von 6 Stunden für die Trupps;
+  - sie arbeitet besser, wenn es weniger kalt ist: Bei Frost braucht dasselbe Haus mehr Strom;
+  - **es gibt keinen Ersatzkessel**: Bei einem Stromausfall bleiben die Häuser mit Wärmepumpe kalt.
+- **Kraft-Wärme-Kopplung** (Spalte Energie, nach Effiziente Kessel, ab Kleinstadt):
+  - **Gas- und Kohlekraftwerke** heizen die Häuser **ohne Wärmepumpe im Umkreis von 4 Feldern**, vor dem Holz und den
+    Kesseln;
+  - Wärme gibt es, wenn das Kraftwerk läuft; ein **Gaskraftwerk** bleibt mindestens so weit an, wie die Häuser in der
+    Nähe brauchen, auch wenn kein Strom fehlt, und der überschüssige Strom geht in die Batterien oder wird verkauft;
+  - ein Kraftwerk nahe bei den Häusern heizt sie umsonst, verschmutzt aber auch nahe bei den Häusern.
+- **Biogasanlage** (Reiter Industrie, ab Kleinstadt, nach der Forschung **Biogas**): 900, 20 Zement und 2 Kupfer, 24
+  Stunden. Sie erzeugt **Gas** für den Vorrat der Stadt aus den Bauernhöfen im Umkreis von 3 Feldern, auch im Winter:
+  bis zu 8 pro Stunde mit vier Bauernhöfen in der Nähe. Zwei Anlagen an denselben Bauernhöfen verdoppeln nichts; ohne
+  Bauernhöfe in der Nähe steht sie still. Sie braucht eine Arbeitskraft, einen Facharbeiter und 0,3 MW.
+- **Elektrolyseur** (Reiter Energie, ab Stadt, nach der Forschung **Elektrolyse**): 2.200, 30 Zement, 10 Kupfer und 6
+  Kunststoff, 48 Stunden. Er verwandelt **überschüssigen Strom**, bis zu 5 MW, in **Gas** für den Vorrat. Er nimmt der
+  Stadt keine Energie weg: Er arbeitet nur mit dem Überschuss. Er braucht eine Arbeitskraft und einen Techniker.
+- Die Ansicht **Wärme** (Knopf **Ansichten**, Taste **I**) zeigt, woher jedes Haus seine Wärme bekommt; in den
+  Diagrammen gibt es die Wärmepumpen (Reiter Energie) und die Wärme nach Quelle (Reiter Stadt).
 
 ### Wasser
 
@@ -707,6 +747,25 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   Beispiel „Voltastraße“. Eine Straße behält ihren Namen auf ihrem ganzen geraden Abschnitt.
 - Der Knopf **Umbenennen** im Fenster Feld ändert ihn; leer gelassen kehrt der automatische Name zurück.
 
+### Ressourcen im Blick
+
+In der Leiste oben stehen vier Anzeigen, auf dem Computer und auf dem Smartphone in derselben Reihenfolge: **Energie**
+(der gedeckte Bedarf in der letzten Stunde), **Nahrung** (der Vorrat), **Wasser** (die versorgten Häuser) und
+**Einwohner**.
+
+- Neben dem Wert ein **Pfeil**: Er steigt, fällt oder bleibt gleich, verglichen mit 24 Stunden vorher.
+- Die **Farbe** sagt, wie es läuft: **Grün** alles in Ordnung; **Gelb** es wird schlechter (wenig Reserve bei der
+  Energie, Nahrungsvorrat für weniger als einen Tag, einige Häuser ohne Wasser, Einwohner gleichbleibend oder leicht
+  sinkend); **Rot** die Stadt leidet schon darunter (fehlende Energie, Nahrung aufgebraucht, viele Häuser ohne Wasser,
+  sinkende Einwohnerzahl).
+- Der **Tooltip** (auf dem Smartphone langes Tippen) erklärt den Grund; der **Klick** führt dorthin, wo du es behebst:
+  zum Reiter Energie des Diagramms, zu den Gebäuden für Nahrung, zum Fenster Wasser und Abfall, zum Reiter Stadt des
+  Diagramms.
+- Wird eine Ressource **rot**, erscheinen eine Meldung über der Karte und ein Eintrag im Ereignisprotokoll, und sie
+  bleibt unter den aktuellen Problemen, bis sie wieder in Ordnung ist. Dieselbe Meldung kommt erst wieder,
+  wenn sie einen ganzen Tag lang nicht rot war.
+- Die Beschäftigten, die früher einen Platz in der Leiste hatten, stehen im Tooltip der Einwohner und im Fenster Arbeit.
+
 ### Ereignisprotokoll
 
 - Die **Glocke** oben zählt die neuen Ereignisse; sie wird rot, wenn eines ernst ist.
@@ -730,7 +789,7 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
 ### Kartenansichten
 
 - Der Knopf **Ansichten** oben links auf der Karte (Taste **I**) färbt die Karte nach einem Thema: **Verkehr**,
-  **Stromnetz**, **Wasser**, **Abfall und Deponien** oder **Vorkommen**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
+  **Stromnetz**, **Wasser**, **Abfall und Deponien**, **Vorkommen** oder **Wärme**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
   eine **Legende** die Farben und sagt, was unter der Maus liegt. **Esc** schaltet die Ansicht aus.
   - **Verkehr**: die Straßen nach ihrer Auslastung.
   - **Stromnetz**: verbundene und nicht verbundene Gebäude, Leitungen nach Stufe.
@@ -740,6 +799,8 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
     Brunnen.
   - **Vorkommen**: Kohle, Öl und Gas; mit der Forschung Prospektion auch, wie viel noch übrig ist, mit Seismische
     Erkundung die tiefen Vorkommen (gestrichelt); ein Kreuz auf erschöpften Vorkommen.
+  - **Wärme**: die Häuser, die mit einer Wärmepumpe (hellblau), über das Wärmenetz eines Kraftwerks (orange), mit Holz
+    oder Gas (grau) geheizt werden, mit einem Zeichen auf denen, die frieren.
 - **Beim Platzieren öffnet sich die passende Ansicht von selbst**: Straßen für den Verkehr, Leitungen und Umspannwerke
   für das Stromnetz, Wasserquellen und Wohnviertel für das Wasser, Deponien und Entsorgungshöfe für den Abfall, Ölquellen und Gasbohrungen für die Vorkommen. Danach
   kommt die vorherige zurück. In den Einstellungen lässt sich das ausschalten („Automatische Ansichten beim
@@ -1041,7 +1102,7 @@ es, wenn das passiert.
 
 Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich ändern.
 
-- **Energiewende**: Forschung, die hilft, Kohle und Gas hinter dir zu lassen, mit Technologien wie Wärmepumpen.
+- **Moderne Kernkraft**: kleine modulare Reaktoren mit ihren eigenen Regeln und Biogas aus den Deponien.
 - **Verschleiß und Reparaturen**: Gebäude nutzen sich ab, und die Trupps reparieren sie mit deinen Baustoffen; danach
   Streiks und Notfälle, für alle, die sie wählen.
 - **Neue Karten**: Karten in verschiedenen Größen, in jedem Spiel eine andere Karte, Flüsse und Brücken und eine
