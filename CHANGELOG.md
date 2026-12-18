@@ -56,7 +56,10 @@ an electrolyser. Plus the town's four key resources always in view in the top ba
 - La versione **Android** ha un numero di versione nuovo: l'APK si installa sopra quello vecchio come sempre.
 
 ### Da sapere
-- I salvataggi della 0.16 si caricano: la transizione parte spenta finché non fai le ricerche nuove.
+- I salvataggi della **0.17.0** hanno un formato nuovo: quelli delle versioni precedenti si caricano (nessuna pompa di
+  calore installata, le ricerche nuove da fare), ma un salvataggio della 0.17.0 non si apre nelle versioni precedenti.
+- Su Android alcuni suggerimenti citano ancora i tasti del computer, come Spazio o F5; sul telefono, nelle tessere delle
+  costruzioni bloccate, il lucchetto copre una cifra del costo.
 
 ## [0.16.0-alpha.1] - 2026-12-10
 
