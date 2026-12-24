@@ -12,6 +12,55 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.18.0-alpha.1] - 2026-12-24
+
+Le costruzioni si consumano e le squadre le riparano; arrivano guasti, tempeste, scioperi, il reattore modulare, le miniere
+di rame e nuovi modi di scaldare la città. *Buildings now wear out and crews repair them; faults, storms, strikes, the modular
+reactor, copper mines and new ways to heat the town.*
+
+### Novità
+- **Usura e riparazioni**: centrali, batterie, industrie e impianti dell'acqua hanno una **condizione**, che cala col tempo,
+  col lavoro e con vento forte, gelo, caldo, mare vicino e collina. Fino all'80 % rendono come nuove, poi sempre meno, mai
+  sotto la metà. Le **squadre riparano da sole**, con denaro e materiali; **Ripara ora** nella Casella anticipa il lavoro.
+  Nel pannello **Lavoro** scegli la **manutenzione**: bassa, normale o alta. La vista nuova **Condizione** mostra che cosa è
+  consumato.
+- **Guasti**: sotto il 60 % una costruzione può fermarsi per qualche ora, fino a un giorno.
+- **Tempeste**: vento forte per 6–12 ore, annunciato dalla previsione; può interrompere un tratto di linea per qualche ora.
+  Una rete ad anello tiene la città collegata.
+- **Distacco a rotazione**: se manca un po' di corrente si fermano a turno le industrie e le miniere, poi fino a metà delle
+  case, invece del blackout di tutta la città. Ospedali, acqua e cibo non si staccano mai. Si spegne dal pannello Lavoro.
+- **Oltre il massimo**: una centrale a carbone o a gas può dare il 20 % in più, con più combustibile, più inquinamento e
+  un'usura molto più veloce.
+- **Scioperi**: felicità bassa, tasse alte e ritardi nel traffico fanno salire il **malcontento** dei lavoratori. Oltre la
+  soglia un settore annuncia uno sciopero con 3 giorni di preavviso: puoi togliere le cause, **trattare** (stipendi più alti
+  per 15 giorni) o resistere per 4 giorni con il personale ridotto.
+- **Miniera di rame** (scheda Industria, da paese) sui giacimenti di rame, che trovi nella vista **Giacimenti**. Le
+  **batterie** nuove vogliono anche il **litio**, che si importa da fuori a un prezzo che cambia ogni mese.
+- **Reattore modulare** (scheda Energia, da città, dopo la ricerca **Reattori modulari**): 40 MW per modulo, fino a tre
+  moduli, senza inquinare. Cambia potenza lentamente, vuole ingegneri e tecnici e **combustibile** comprato, si ferma a turno
+  per la ricarica e in un blackout si spegne da solo in sicurezza. Con altre due ricerche le ricariche sono più rade e il
+  reattore scalda le case vicine.
+- **Calore**: **accumulo di calore** (scheda Energia, da cittadina, dopo Cogenerazione), che tiene il calore in più e lo ridà
+  alle case nelle ore fredde; anche **raffineria** e **cementificio** scaldano le case vicine; ricerca **Pompe ad alto
+  rendimento**, stesso calore con meno corrente; gas anche dalle **discariche** vicine a un impianto a biogas; le fattorie
+  accanto a un impianto a biogas raccolgono il 10 % in più.
+- **Livelli II e III** anche per miniera di carbone, miniera di rame, cava, segheria, pozzi di petrolio e di gas, raffineria
+  e centrale a gas.
+- **Viste nuove**: Inquinamento, Salute, Lavoro, Condizione, Merci, Vicinato e **Vento**, che si apre da sola quando
+  scegli un parco eolico. La vista Rete mostra anche quanta energia si perde.
+
+### Modifiche
+- **L'aria non è più uguale dappertutto**: vicino alle fonti di inquinamento è peggiore, e salute e felicità dipendono da
+  quella che respirano le case. Tieni i quartieri ad almeno 6 caselle da centrali, industrie pesanti e discariche.
+- Le ricerche sono **27**.
+- In difficoltà **facile** l'usura è dimezzata e non ci sono né guasti né scioperi.
+- Il pannello **Lavoro** è su due colonne.
+
+### Da sapere
+- I salvataggi della **0.18.0** hanno un formato nuovo: quelli delle versioni precedenti si caricano (tutte le costruzioni
+  partono come nuove e cominciano a consumarsi da lì), ma un salvataggio della 0.18.0 non si apre nelle versioni precedenti.
+- Il trailer è ancora quello della 0.17.0.
+
 ## [0.17.0-alpha.1] - 2026-12-18
 
 La transizione energetica: pompe di calore, calore dalle centrali, biogas ed elettrolizzatore. In più le quattro risorse

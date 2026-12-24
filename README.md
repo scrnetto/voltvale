@@ -146,7 +146,7 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
 - **Education and research**: some buildings need skilled workers, technicians or engineers, who only come from
   schools; research labs unlock new buildings and improve the ones you have. See [Education](#education) and
   [Research](#research).
-- **Building levels**: solar farms, wind farms, batteries, coal power plants, cement works and farms can be upgraded
+- **Building levels**: solar farms, wind farms, batteries, power plants, mines, industries, wells and farms can be upgraded
   up to level III and produce more. See [Building levels](#building-levels).
 - **Oil and gas**: under the map there are deposits to tap with wells, and the refinery turns crude oil into fuel and
   bitumen. See [Oil and gas](#oil-and-gas).
@@ -161,7 +161,7 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
 
 - the **town's name**: the game suggests one, the dice button suggests another, or you type your own. The town
   hall takes the town's name;
-- the **difficulty**: **easy** (starting money ×1.5, upkeep ×0.8), **normal** or **hard** (starting money ×0.7,
+- the **difficulty**: **easy** (starting money ×1.5, upkeep ×0.8, half the wear, no breakdowns or strikes), **normal** or **hard** (starting money ×0.7,
   upkeep ×1.2).
 
 The «Disasters» and «Map size» options are already there, but for now disasters are off and there's only one map.
@@ -184,9 +184,9 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 | Level | Buildings |
 |---|---|
 | **I village** | power lines, dirt roads, districts, solar farms, wind farms, coal power plants and mines, batteries, farms, parks, wells, waste collection centres, landfills, vocational schools |
-| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs, oil wells and gas wells, storage tanks; level II water sources; level II of buildings |
-| **III town** | cement works, transformers, hospitals, universities; level III water sources; level III of buildings. With research: avenues, pumped storage, desalination plants, level III power lines and the refinery (see [Research](#research)) |
-| **IV city** | nothing new for now, except that the town hall's well reaches further: it's there for the buildings of upcoming updates |
+| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs, oil wells and gas wells, copper mines, storage tanks; level II water sources; level II of buildings |
+| **III town** | cement works, transformers, hospitals, universities; level III water sources; level III of buildings. With research: avenues, pumped storage, desalination plants, level III power lines, heat storage and the refinery (see [Research](#research)) |
+| **IV city** | the town hall's well reaches further; level III refinery. With research: the modular reactor (see [Modular reactor](#modular-reactor)) |
 
 - In the list, buildings that are still locked are greyed out with a **padlock**; hover over them to see the level
   they need, or «Requires the research …». The **Market** can be built only once per town: after the first one it turns grey.
@@ -219,12 +219,15 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 
 ### Building levels
 
-- **Solar farms**, **wind farms**, **batteries**, **coal power plants**, **cement works** and **farms** go up to
-  **level II** (from small town) and **level III** (from town). You upgrade them from the **Tile** panel, with
-  **Upgrade** (the arrow icon); the tooltip tells you the cost, materials, time, effect and what's missing.
+- **Solar farms**, **wind farms**, **batteries**, **coal and gas power plants**, **coal and copper mines**,
+  **quarries**, **sawmills**, **cement works**, **oil and gas wells** and **farms** go up to **level II** (from small
+  town) and **level III** (from town); the **refinery** from town and from city. You upgrade them from the **Tile**
+  panel, with **Upgrade** (the arrow icon); the tooltip tells you the cost, materials, time, effect and what's missing.
 - **Level II** produces **25%** more and needs **one more technician**; **level III** produces **50%** more than level
   I and also needs **an engineer**. Research bonuses add up with the level's. An upgraded cement works uses more
-  power.
+  power. Upgraded mines and wells use up their reserve sooner.
+- A building whose condition is below 40% has to be **repaired** before you can upgrade it (see
+  [Wear and repairs](#wear-and-repairs)).
 - An upgrade costs money and materials (for example a solar farm: level II 480, 12 cement and 4 plastic, 6 hours;
   level III 800, 30 cement and 5 copper, 12 hours) and opens a **construction site**: until the crew has finished, the
   building produces **a quarter** of its usual output.
@@ -232,6 +235,51 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
   **Taller turbines**, battery level II **Bigger batteries**, coal power plant level II **Efficient boilers**.
 - Upgraded buildings have their own look for each level, and the Tile panel shows the current level and the hours left
   on an upgrade in progress.
+
+### Wear and repairs
+
+- Power plants, batteries, pumped storage, electrolysers, mines, industries, wells and water facilities have a
+  **condition**, from 100% down, shown in the Tile panel. It drops with **time** and with **work**, and faster in strong
+  wind (wind farms), in frost, in hot weather, near the sea or a lake and on hills.
+- Down to **80%** a building works as if it were new; below that it gives less and less, but never less than half.
+- **Crews carry out repairs by themselves**: every morning they start with the most worn buildings, using money and
+  materials. If either is short, the repair is postponed. While the crew is at work the building produces **a quarter**
+  of its usual output.
+- **Repair now** (icon in the Tile panel) brings the repair forward; the tooltip tells you the money and hours.
+- **Maintenance** (**Work** panel, **P** key), for the whole town: on **normal** crews repair below 70%; on **low** you
+  spend less every hour, but buildings wear out sooner and are only repaired below 50%; on **high** you spend a little
+  more, they wear out much more slowly and are repaired below 85%.
+- **Breakdowns**: below 60% a building can **break down**. It stops for 6 to 24 hours, producing and using nothing, then
+  restarts by itself; a repair gets it running again, as good as new.
+- **Storms**: strong wind for 6–12 hours, more often in winter, which you can see coming in the forecast. A storm can
+  **cut a stretch of power line** for a few hours: a grid laid out as a ring keeps the town connected.
+- The **Condition** view (**I** key) colours buildings from as new to worn and marks the ones that have broken down.
+
+### Rolling cuts
+
+- When **power runs a little short**, instead of a blackout across the whole town, **industries and mines** are cut off
+  in turn first, then **up to half of the homes**. Hospitals, water, food and schools are never cut off. If that isn't
+  enough, there's a blackout.
+- The hours spent in the dark in turn weigh on **happiness**, in proportion to the homes affected. You switch rolling
+  cuts on and off from the **Work** panel.
+- **Beyond the maximum**: from the Tile panel, a **coal or gas power plant** can give **20% more**, with more fuel, more
+  pollution and three times the wear from work. It's fine for an emergency, not for every day. A breakdown takes it back
+  to normal power.
+
+### Strikes
+
+- **Low happiness** (below 45), **high taxes** and **traffic delays** raise the workers' **discontent**; without these
+  causes it falls. Once it goes above 30 you can read it in the **Work** panel, with its causes.
+- At **60**, whichever of the **transport**, **energy** and **industry** sectors employs the most people announces a
+  **strike**: 3 days' notice, then 4 days. During the strike only some of the staff work. Hospitals, schools, water, food
+  and reactors don't go on strike.
+- You can:
+  - **remove the causes** during the notice period: if discontent falls below 45 the strike is called off;
+  - **negotiate**, with the **Negotiate** button in the Work panel: the strike is cancelled and the sector's wages go up
+    by 10% for 15 days;
+  - **stand firm**: the strike goes ahead, and happiness loses 8 points.
+- The first one comes no sooner than two months into the game, and at least two months pass between one and the next. On
+  easy difficulty there are none.
 
 ### Links to the mainland
 
@@ -291,11 +339,12 @@ Buildings need people to run them.
 
 | Building | Qualified jobs |
 |---|---|
-| coal power plant, sawmill, quarry, wood-fired heating plant | 1 skilled worker |
+| coal power plant, sawmill, quarry, wood-fired heating plant, copper mine | 1 skilled worker |
 | cement works | 2 skilled workers |
 | hospital, Workshop | 2 technicians |
 | pumped storage, desalination plant | 1 technician (their only job) |
 | research lab, university | 1 technician and 2 engineers |
+| modular reactor, per module | 2 skilled workers, 2 technicians and 2 engineers |
 
 - The town starts with a **small pool**: about one skilled worker in five, one technician in ten and a few engineers.
   Newcomers are unskilled: qualified workers come **only from schools**, and if the town grows without schools their
@@ -330,13 +379,13 @@ Buildings need people to run them.
   point per hour** to the current research. It needs 2 engineers and 1 technician, uses 1 MW, is open from 8 to 17
   Monday to Friday, is built on plains or hills and costs 2,500, 40 cement and 10 copper (48 hours). You can have **up
   to two** per town: their points add up.
-- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **23
+- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **27
   researches** in three columns, **Energy and grid**, **Town** and **Industry and transport**. At the top, the current
   research with its bar, the points per day and the days left, and the queue.
 - **One research at a time**: the others go **in the queue** (up to four) and start by themselves, in order. Starting
-  or queueing one costs a little money straight away, from 300 to 1,000; the real price is the points, from 100 to 400,
+  or queueing one costs a little money straight away, from 300 to 1,200; the real price is the points, from 100 to 400,
   that is from one to a few weeks with one lab. You need at least one lab.
-- Some researches need the town hall at level II or III, or another research first: they stay visible with a
+- Some researches need the town hall at level II, III or IV, or another research first: they stay visible with a
   **padlock** and the reason.
 
 | Column | Research | What it does |
@@ -347,14 +396,18 @@ Buildings need people to run them.
 | Energy and grid | **Efficient boilers** | coal and gas power plants: less fuel for the same energy |
 | Energy and grid | **Pumped storage** (after Bigger batteries) | unlocks pumped storage |
 | Energy and grid | **High voltage** | unlocks level III power lines |
-| Energy and grid | **Combined heat and power** (after Efficient boilers) | gas and coal power plants heat nearby homes |
+| Energy and grid | **Combined heat and power** (after Efficient boilers) | gas and coal power plants, refineries and cement works heat nearby homes; unlocks heat storage |
 | Energy and grid | **Electrolysis** (after Bigger batteries) | unlocks the electrolyser |
+| Energy and grid | **Modular reactors** (after High voltage) | unlocks the modular reactor |
+| Energy and grid | **Advanced fuel** | reactors need refuelling less often |
+| Energy and grid | **Nuclear heat** (after Combined heat and power) | reactors also heat nearby homes |
 | Town | **Home insulation** | districts: −15% heat demand |
 | Town | **Preventive medicine** | −20% illness |
 | Town | **Desalination** | unlocks the desalination plant |
 | Town | **Recycling** | −20% waste produced |
 | Town | **Fertilisers** | farms use a little gas and harvest 20% more |
 | Town | **Heat pumps** (after Home insulation) | districts heat with electricity instead of gas |
+| Town | **High-efficiency heat pumps** (after Heat pumps) | heat pumps give the same heat with less power |
 | Town | **Biogas** | unlocks the biogas plant |
 | Industry and transport | **Prospecting** | shows the coal, stone, oil and gas reserve before you build the mine, quarry or well |
 | Industry and transport | **Deep mining** (after Prospecting) | mines and quarries built afterwards: +30% reserve |
@@ -377,7 +430,7 @@ Every building with staff has its own working hours, shown in the **Tile** panel
 
 | Hours | Buildings | People per job |
 |---|---|---|
-| **Always open, 3 shifts (6, 14, 22)** | coal and gas power plants, wood-fired heating plants, coal mines, hospitals, cold stores, truck depots, pumped storage, desalination plants | about 4: one job covered day and night takes three shifts plus rest days |
+| **Always open, 3 shifts (6, 14, 22)** | coal and gas power plants, modular reactors, wood-fired heating plants, coal and copper mines, hospitals, cold stores, truck depots, pumped storage, desalination plants | about 4: one job covered day and night takes three shifts plus rest days |
 | **Open 8–17, Monday to Friday** | sawmills, quarries, cement works, depots, schools, research labs | 1 |
 | **Open 8–17, every day** | farms, fishing boats, greenhouses, parks, Workshops, waste collection centres, the services of the districts | about 1.4, for the days off |
 
@@ -509,7 +562,7 @@ running low.
 
 ### Energy transition
 
-Four researches to heat the town and make gas without depending on the mainland. They apply to the buildings you
+Five researches to heat the town and make gas without depending on the mainland. They apply to the buildings you
 have and to new ones.
 
 - **Heat pumps** (research in the Town column, after Home insulation, from small town):
@@ -519,21 +572,41 @@ have and to new ones.
     panel (**H** key), which also says how many districts have one: 180 and 2 copper per district, a 6-hour
     construction site for the crews;
   - it works better when it's less cold: in a frost the same home needs more power;
-  - **there's no backup boiler**: in a blackout, homes with a heat pump stay cold.
+  - **there's no backup boiler**: in a blackout, homes with a heat pump stay cold;
+  - with the **High-efficiency heat pumps** research (from town) they give the same heat with less power.
 - **Combined heat and power** (Energy column, after Efficient boilers, from small town):
   - **gas and coal power plants** heat the homes **without a heat pump within 4 tiles**, before wood and boilers;
   - the heat is there when the power plant runs; a **gas power plant** stays on at least as much as the nearby homes
     need, even if power isn't short, and the extra power goes to the batteries or is sold;
+  - the **refinery** and the **cement works** also heat the homes within 4 tiles, while they're running;
   - a power plant near homes heats them for free, but near homes it pollutes.
+- **Heat storage** (Energy tab, from town, after the Combined heat and power research): 800, 30 cement and 4 copper, 24
+  hours. It keeps the heat left over from power plants and industries within 4 tiles, up to 120, and gives it back to
+  nearby homes without a heat pump in the cold hours. One per group of homes is usually enough.
 - **Biogas plant** (Industry tab, from small town, after the **Biogas** research): 900, 20 cement and 2 copper, 24
   hours. It makes **gas** for the town's stock from the farms within 3 tiles, in winter too: up to 8 per hour with
-  four farms nearby. Two plants on the same farms don't double it; with no farms nearby it stands still. It needs a
-  worker, a skilled worker and 0.3 MW.
+  four farms nearby; a **landfill** nearby counts as two farms. Two plants on the same farms don't double it; with no
+  farms or landfills nearby it stands still. It needs a worker, a skilled worker and 0.3 MW. While it's running, farms
+  within 3 tiles harvest **10% more** (this doesn't stack with Fertilisers).
 - **Electrolyser** (Energy tab, from town, after the **Electrolysis** research): 2,200, 30 cement, 10 copper and 6
   plastic, 48 hours. It turns **surplus power**, up to 5 MW, into **gas** for the stock. It doesn't take energy away
   from the town: it only works with what's left over. It needs a worker and a technician.
 - The **Heating** view (**Views** button, **I** key) shows where each home gets its heat from; the charts show the
   heat pumps (Energy tab) and heat by source (Town tab).
+
+### Modular reactor
+
+- The **modular reactor** (Energy tab, from city, after the **Modular reactors** research) gives **40 MW** day and night
+  without polluting. It costs 12,000, 200 cement and 30 copper, and takes 120 hours to build. Levels II and III bring the
+  second and third **module**: 80 and 120 MW.
+- It **changes output slowly** and doesn't go below half: the extra power has to be sold or stored.
+- Each module needs 2 skilled workers, 2 technicians and 2 **engineers**. With **water** nearby it runs at its best;
+  without, it gives 15% less.
+- **Nuclear fuel** can only be bought. About every two months, one module at a time stops for 2 days for **refuelling**;
+  with **Advanced fuel**, every three months.
+- In a **blackout**, or without engineers, technicians or fuel, **it shuts down safely by itself** and then takes half a
+  day to restart. There are no nuclear accidents.
+- With the **Nuclear heat** research it heats the homes within 4 tiles. Demolishing it costs its **decommissioning**.
 
 ### Water
 
@@ -680,7 +753,7 @@ under the price, with small icons; hover over the button to read them in full.
 - A power plant's energy is partly lost along the lines on the way to the nearest **node**: the **town hall** or a
   **transformer** (built from the list). The farther the plant, the more it loses; the Tile panel shows how much.
 - **Upgrade line** tool (**L** key): lines go from level **I** to **II** and **III** and lose less, but cost
-  **copper**, which is bought from outside and arrives through the highway. Level **III** needs the **High voltage**
+  **copper**, which you buy from outside or dig up with a copper mine. Level **III** needs the **High voltage**
   research.
 - The **Energy** chart at the bottom has a bar for losses.
 
@@ -695,6 +768,15 @@ under the price, with small icons; hover over the button to read them in full.
   - can host **fishing boats**;
   - allows **pumped storage**, a big battery that can only be built next to a lake (after the **Pumped storage**
     research).
+
+### Copper and lithium
+
+- **Copper mine** (Industry tab, from small town; 1,000 and 20 cement, 24 hours): it can only be placed on a **copper
+  deposit**, under the plains 6–12 tiles from the town hall. The **Deposits** view shows where. It digs 0.5 per hour, uses
+  1 MW and needs 2 workers and a skilled worker. When the deposit runs out the crew takes it down and the tile is free
+  again.
+- **Lithium** is for **batteries** (4 to build one, 6 for level II, 10 for level III). It can only be imported, even
+  without a Market, and its price **changes every month**. It can't be resold.
 
 ### Names
 
@@ -740,19 +822,27 @@ hour), **food** (the stock), **water** (the homes supplied) and **residents**.
 ### Map views
 
 - The **Views** button at the top left of the map (**I** key) colours the map by theme: **Traffic**, **Power grid**,
-  **Water**, **Waste and landfills**, **Deposits** or **Heating**. The rest of the map goes dark, and a **legend** at the bottom left explains the
+  **Water**, **Waste and landfills**, **Deposits**, **Heating**, **Pollution**, **Health**,
+  **Jobs**, **Condition**, **Goods**, **Neighbourhood** or **Wind**. The rest of the map goes dark, and a **legend** at the bottom left explains the
   colours and tells you what's under the mouse. **Esc** switches the view off.
   - **Traffic**: roads by how busy they are.
-  - **Power grid**: connected and unconnected buildings, lines by level.
+  - **Power grid**: connected and unconnected buildings, lines by level, energy lost along the lines.
   - **Water**: the range of the sources, homes supplied, partly supplied, without water or out of range; with the view
     on, upgraded sources carry a II or III tag.
   - **Waste and landfills**: how full the landfills are, the area of the smell and of the groundwater, stopped wells.
-  - **Deposits**: coal, oil and gas; with the Prospecting research also how much is left, with Seismic surveys the
+  - **Deposits**: coal, oil, gas and copper; with the Prospecting research also how much is left, with Seismic surveys the
     deep deposits (hatched); a cross on depleted deposits.
   - **Heating**: homes heated by a heat pump (light blue), by a power plant's network (orange), by wood or gas
     (grey), with a mark on those in the cold.
+  - **Pollution**: the air tile by tile, and the sources.
+  - **Health**: how the residents of the districts are doing, and the hospitals.
+  - **Jobs**: jobs filled and unfilled, buildings stopped or closed.
+  - **Condition**: how worn the buildings are, and which have broken down.
+  - **Goods**: full yards and buildings stopped for lack of materials.
+  - **Neighbourhood**: nuisances near homes, and the lakes.
+  - **Wind**: how much wind the turbines already placed take away, the hills and the prevailing direction.
 - **While placing, the right view opens by itself**: roads for traffic, lines and transformers for the grid, water
-  sources and districts for water, landfills and collection centres for waste, oil wells and gas wells for deposits. When you're done, the previous view
+  sources and districts for water, landfills and collection centres for waste, oil wells, gas wells and copper mines for deposits, wind farms for wind. When you're done, the previous view
   comes back. Switch this off in the Settings («Automatic views while placing»).
 - When you pick a water source, the square of its range follows the mouse and the legend says how many homes it
   would reach and how many of them are without water today.
@@ -816,18 +906,20 @@ and how much energy it produces or uses.
 | **M** | **Upgrade road** tool: dirt road → paved road → avenue |
 | **L** | **Upgrade line** tool: lines from level I → II → III |
 | **G** | Traffic view |
-| **I** or the **Views** button (on the map, top left) | Map views: traffic, power grid, water, waste |
+| **I** or the **Views** button (on the map, top left) | Map views: traffic, power grid, water, condition, wind and the others |
 | **J** or the **Transport** button (at the top) | Transport panel: people, freight, busiest roads |
 | **E** or the bell (at the top) | Event log: current problems and what happened |
 | **H** or the **Households** button (at the top) | Households panel: wages, spending, energy tariff |
 | **K** or the scales button (at the top) | Market panel: buy and sell materials and food |
 | **U** or the tap button (at the top) | Water and waste panel: water, pumps, collection and landfills |
-| **P** or the hard-hat button (at the top) | Work panel: the order in which workers go to buildings |
-| **C** or the test-tube button (at the top) | Research panel: the current research, the queue and the 15 researches |
+| **P** or the hard-hat button (at the top) | Work panel: worker priorities, maintenance, rolling cuts, discontent |
+| **C** or the test-tube button (at the top) | Research panel: the current research, the queue and the 27 researches |
 | **Rename** button (in the Tile panel) | Renames a street, district, hospital or park |
 | **Demolish** button (icon in the Tile panel) | Demolishes the selected building or construction site (half the cost refunded) |
 | **Upgrade** button (icon in the town hall's Tile panel) | Raises the town hall to the next level, once the goals of the level are complete |
 | **Upgrade** button (icon in a water source's Tile panel) | Takes wells, lake intakes and desalination plants to level II or III: wider range and more water |
+| **Repair now** button (icon in the Tile panel) | Sends the crew to repair the building |
+| **Push beyond the maximum** button (icon in the Tile panel of a coal or gas power plant) | +20% power, with more wear |
 | **Suspend** and **High priority** buttons (in the Tile panel) | Stop a building, or give it workers before the others in its category |
 | **Pumps** button (in the Water and waste panel) | Pumps that follow demand or run on spare energy |
 | **Sell** and **Buy** buttons (in the border line's Tile panel) | Switch automatic selling and buying of power on and off |
@@ -952,6 +1044,8 @@ The layout is picked automatically; you can switch between phone and computer in
     qualified workers you start with won't be enough for a growing town.
 24. At small town, build a **research lab** and open the **Research** panel (C): queue a few researches so the labs
     are never idle. Labs need engineers, and from town level the university trains them.
+25. Keep **districts** at least 6 tiles away from power plants, heavy industries and landfills: the air is worse near them.
+26. Set aside some money and a few materials for **repairs**, and check the **Condition** view now and then.
 
 ## Saves
 
@@ -1026,6 +1120,12 @@ finished. A 0.14.0 save doesn't open in earlier versions.
 what you've already built (avenues, pumped storage, desalination plants, level III lines) count as done, so you lose
 nothing. A 0.15.0 save doesn't open in earlier versions.
 
+**From 0.16.0** and **from 0.17.0** the format changes again (oil and gas, then heat pumps): saves from earlier versions
+still load.
+
+**From 0.18.0** the format changes again: wear, reactors and strikes. Saves from earlier versions load with every building
+as new. A 0.18.0 save doesn't open in earlier versions.
+
 Saves from one alpha version might not work with the next one: the [changelog](CHANGELOG.md) says so when it
 happens.
 
@@ -1033,9 +1133,8 @@ happens.
 
 What's already planned, roughly in this order. Plans may change.
 
-- **Modern nuclear**: small modular reactors, with their own rules, and biogas from landfills.
-- **Wear and repairs**: buildings wear out and crews repair them with the materials you have; then strikes and
-  emergencies, for those who choose them.
+- **Emergencies**: fires and firefighters, protests and, for those who choose them, natural disasters.
+- **Districts and services**: more variety between the town's districts.
 - **New maps**: maps of different sizes, a different map every game, rivers and bridges, and a minimap.
 - **More languages**: Russian, Chinese, Japanese, Korean, Portuguese and Polish.
 - **Tutorial in levels**: a guide at the start, then levels with a few buildings at a time, explained with examples.

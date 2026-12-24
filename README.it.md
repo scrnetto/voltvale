@@ -148,7 +148,7 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
 - **Istruzione e ricerca**: alcune costruzioni vogliono operai, tecnici o ingegneri, che vengono solo dalle scuole; i
   laboratori fanno ricerca, che sblocca costruzioni nuove e migliora quelle che hai. Vedi [Istruzione](#istruzione) e
   [Ricerca](#ricerca).
-- **Livelli degli edifici**: impianti solari, parchi eolici, batterie, centrali a carbone, cementifici e fattorie si
+- **Livelli degli edifici**: impianti solari, parchi eolici, batterie, centrali, miniere, industrie, pozzi e fattorie si
   potenziano fino al livello III e producono di più. Vedi [Livelli degli edifici](#livelli-degli-edifici).
 - **Petrolio e gas**: sotto la mappa ci sono giacimenti da sfruttare con i pozzi, e il greggio diventa carburante e
   bitume in raffineria. Vedi [Petrolio e gas](#petrolio-e-gas).
@@ -163,7 +163,7 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
 
 - il **nome della città**: il gioco ne propone uno, il pulsante con il dado ne propone un altro, oppure lo scrivi tu.
   Il municipio porta il nome della città;
-- la **difficoltà**: **facile** (denaro iniziale ×1,5, manutenzione ×0,8), **normale** o **difficile** (denaro
+- la **difficoltà**: **facile** (denaro iniziale ×1,5, manutenzione ×0,8, usura dimezzata, niente guasti né scioperi), **normale** o **difficile** (denaro
   iniziale ×0,7, manutenzione ×1,2).
 
 Le voci «Disastri» e «Dimensione della mappa» ci sono già, ma per ora i disastri sono spenti e la mappa è una sola.
@@ -185,9 +185,9 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
 | Livello | Costruzioni |
 |---|---|
 | **I villaggio** | linee, sterrate, quartieri, impianti solari, parchi eolici, centrali e miniere di carbone, batterie, fattorie, parchi, pozzi, centri di raccolta, discariche, scuole professionali |
-| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori, pozzi di petrolio e di gas, serbatoi; fonti d'acqua di livello II; livello II degli edifici |
-| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III; livello III degli edifici. Con la ricerca: viali, pompaggio, desalinizzatori, linee di livello III e la raffineria (vedi [Ricerca](#ricerca)) |
-| **IV città** | per ora niente di nuovo, salvo il pozzo del municipio che arriva più lontano: servirà alle costruzioni dei prossimi aggiornamenti |
+| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori, pozzi di petrolio e di gas, miniere di rame, serbatoi; fonti d'acqua di livello II; livello II degli edifici |
+| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III; livello III degli edifici. Con la ricerca: viali, pompaggio, desalinizzatori, linee di livello III, l'accumulo di calore e la raffineria (vedi [Ricerca](#ricerca)) |
+| **IV città** | il pozzo del municipio arriva più lontano; raffineria di livello III. Con la ricerca: il reattore modulare (vedi [Reattore modulare](#reattore-modulare)) |
 
 - Nella lista le costruzioni ancora bloccate sono spente, con il **lucchetto**; passando il mouse si legge il livello
   che serve, oppure «Serve la ricerca …». Il **Mercato** si costruisce una volta sola per città: dopo il primo diventa grigio.
@@ -221,12 +221,15 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
 
 ### Livelli degli edifici
 
-- **Impianti solari**, **parchi eolici**, **batterie**, **centrali a carbone**, **cementifici** e **fattorie** salgono al
-  **livello II** (da paese) e al **livello III** (da cittadina). Si potenziano dalla **Casella**, con **Potenzia**
+- **Impianti solari**, **parchi eolici**, **batterie**, **centrali a carbone e a gas**, **miniere di carbone e di rame**,
+  **cave**, **segherie**, **cementifici**, **pozzi di petrolio e di gas** e **fattorie** salgono al **livello II** (da
+  paese) e al **livello III** (da cittadina); la **raffineria** da cittadina e da città. Si potenziano dalla **Casella**, con **Potenzia**
   (l'icona con la freccia in alto); il tooltip dice costo, materiali, durata, effetto e che cosa manca.
 - Il **livello II** produce il **25 %** in più e vuole **un tecnico** in più; il **livello III** produce il **50 %** in
   più rispetto al I e vuole anche **un ingegnere**. Gli effetti della ricerca si sommano a quelli del livello. Il
-  cementificio potenziato consuma più corrente.
+  cementificio potenziato consuma più corrente. Miniere e pozzi potenziati finiscono prima la loro riserva.
+- Una costruzione con la condizione sotto il 40 % va **riparata** prima di potenziarla (vedi
+  [Usura e riparazioni](#usura-e-riparazioni)).
 - Il potenziamento costa denaro e materiali (per esempio un impianto solare: livello II 480, 12 di cemento e 4 di
   plastica, 6 ore; livello III 800, 30 di cemento e 5 di rame, 12 ore) e apre un **cantiere**: finché la squadra non ha
   finito, l'edificio produce **un quarto** del solito.
@@ -234,6 +237,50 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
   **Turbine più alte**, la batteria II **Batterie capienti**, la centrale a carbone II **Caldaie efficienti**.
 - Gli edifici potenziati hanno un disegno proprio per ogni livello, e la Casella mostra il livello attuale e le ore del
   potenziamento in corso.
+
+### Usura e riparazioni
+
+- Centrali, batterie, pompaggio, elettrolizzatori, miniere, industrie, pozzi e impianti dell'acqua hanno una
+  **condizione**, da 100 % in giù, scritta nella Casella. Cala col **tempo** e col **lavoro**, più in fretta con vento forte
+  (i parchi eolici), gelo, caldo, vicino al mare o a un lago e in collina.
+- Fino all'**80 %** una costruzione rende come nuova; sotto rende sempre meno, mai meno della metà.
+- Le **squadre riparano da sole**: ogni mattina cominciano dalle costruzioni più consumate, con denaro e materiali. Se
+  mancano, la riparazione è rimandata. Mentre la squadra lavora la costruzione produce **un quarto** del solito.
+- **Ripara ora** (icona nella Casella) anticipa la riparazione; il tooltip dice denaro e ore.
+- **Manutenzione** (pannello **Lavoro**, tasto **P**), per tutta la città: con **normale** le squadre riparano sotto il
+  70 %; con **bassa** si spende meno ogni ora ma le costruzioni si consumano prima e si riparano solo sotto il 50 %; con
+  **alta** si spende un po' di più, si consumano molto meno e si riparano sotto l'85 %.
+- **Guasti**: sotto il 60 % una costruzione può **guastarsi**. Resta ferma da 6 a 24 ore, senza produrre né consumare, poi
+  riparte da sola; una riparazione la rimette in moto a nuovo.
+- **Tempeste**: vento forte per 6–12 ore, più spesso d'inverno, che vedi arrivare nella previsione. Una tempesta può
+  **interrompere un tratto di linea** per qualche ora: una rete ad anello tiene la città collegata.
+- La vista **Condizione** (tasto **I**) colora le costruzioni da come nuove a consumate e segna quelle guaste.
+
+### Distacco a rotazione
+
+- Quando **manca un po' di corrente**, invece del blackout di tutta la città si fermano a turno prima **industrie e
+  miniere**, poi **fino a metà delle case**. Ospedali, acqua, cibo e scuole non si staccano mai. Se non basta, c'è il
+  blackout.
+- Le ore al buio a turno pesano sulla **felicità**, in proporzione alle case colpite. Si accende e si spegne dal pannello
+  **Lavoro**.
+- **Oltre il massimo**: dalla Casella una **centrale a carbone o a gas** può dare il **20 % in più**, con più combustibile e
+  più inquinamento e un'usura da lavoro tripla. Va bene per un'emergenza, non per tutti i giorni. Un guasto la riporta alla
+  potenza normale.
+
+### Scioperi
+
+- **Felicità bassa** (sotto 45), **tasse alte** e **ritardi nel traffico** fanno salire il **malcontento** dei lavoratori;
+  senza queste cause scende. Quando supera 30 lo leggi nel pannello **Lavoro**, con le cause.
+- A **60** il settore con più occupati fra **trasporti**, **energia** e **industria** annuncia uno **sciopero**: 3 giorni di
+  preavviso, poi 4 giorni. Durante lo sciopero lavora solo una parte del personale. Ospedali, scuole, acqua, cibo e reattori
+  non scioperano.
+- Puoi:
+  - **togliere le cause** durante il preavviso: se il malcontento scende sotto 45 lo sciopero è revocato;
+  - **trattare**, con il pulsante **Tratta** nel pannello Lavoro: lo sciopero si annulla e gli stipendi del settore salgono
+    del 10 % per 15 giorni;
+  - **resistere**: lo sciopero si fa, e la felicità perde 8 punti.
+- Il primo arriva non prima di due mesi di partita, e fra uno e l'altro passano almeno due mesi. In difficoltà facile non
+  ce ne sono.
 
 ### Collegamenti con la terraferma
 
@@ -293,11 +340,12 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
 
 | Costruzione | Posti qualificati |
 |---|---|
-| centrale a carbone, segheria, cava, centrale termica a legna | 1 operaio |
+| centrale a carbone, segheria, cava, centrale termica a legna, miniera di rame | 1 operaio |
 | cementificio | 2 operai |
 | ospedale, Officina | 2 tecnici |
 | pompaggio, desalinizzatore | 1 tecnico (è l'unico posto) |
 | laboratorio, università | 1 tecnico e 2 ingegneri |
+| reattore modulare, per ogni modulo | 2 operai, 2 tecnici e 2 ingegneri |
 
 - La città parte con una **piccola dotazione**: circa un operaio ogni cinque lavoratori, un tecnico ogni dieci e
   qualche ingegnere. Chi arriva in città non è qualificato: i qualificati vengono **solo dalle scuole**, e se la città
@@ -333,13 +381,13 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
   ricerca all'ora** alla ricerca in corso. Vuole 2 ingegneri e 1 tecnico, consuma 1 MW, è aperto dalle 8 alle 17 dal
   lunedì al venerdì, si costruisce in pianura o in collina e costa 2 500, 40 di cemento e 10 di rame (48 ore). Se ne
   possono avere **al massimo due** per città: i punti si sommano.
-- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **23
+- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **27
   ricerche** in tre colonne, **Energia e rete**, **Città** e **Industria e trasporti**. In cima la ricerca in corso, con
   la barra, i punti al giorno e i giorni che mancano, e la coda.
 - **Una ricerca alla volta**: le altre si mettono **in coda** (fino a quattro) e partono da sole, nell'ordine. Avviarla
-  o metterla in coda costa subito un po' di denaro, da 300 a 1 000; il prezzo vero sono i punti, da 100 a 400, cioè da
+  o metterla in coda costa subito un po' di denaro, da 300 a 1 200; il prezzo vero sono i punti, da 100 a 400, cioè da
   una a qualche settimana con un laboratorio. Serve almeno un laboratorio.
-- Alcune ricerche vogliono il municipio di livello II o III, o un'altra ricerca prima: restano visibili con il
+- Alcune ricerche vogliono il municipio di livello II, III o IV, o un'altra ricerca prima: restano visibili con il
   **lucchetto** e il motivo.
 
 | Colonna | Ricerca | Che cosa fa |
@@ -350,14 +398,18 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
 | Energia e rete | **Caldaie efficienti** | centrali a carbone e a gas: meno combustibile per la stessa energia |
 | Energia e rete | **Pompaggio** (dopo Batterie capienti) | sblocca il pompaggio |
 | Energia e rete | **Alta tensione** | sblocca le linee di livello III |
-| Energia e rete | **Cogenerazione** (dopo Caldaie efficienti) | le centrali a gas e a carbone scaldano le case vicine |
+| Energia e rete | **Cogenerazione** (dopo Caldaie efficienti) | le centrali a gas e a carbone, le raffinerie e i cementifici scaldano le case vicine; sblocca l'accumulo di calore |
 | Energia e rete | **Elettrolisi** (dopo Batterie capienti) | sblocca l'elettrolizzatore |
+| Energia e rete | **Reattori modulari** (dopo Alta tensione) | sblocca il reattore modulare |
+| Energia e rete | **Combustibile avanzato** | le ricariche dei reattori sono più rade |
+| Energia e rete | **Calore nucleare** (dopo Cogenerazione) | i reattori scaldano anche le case vicine |
 | Città | **Isolamento delle case** | quartieri: −15 % di calore richiesto |
 | Città | **Medicina preventiva** | −20 % di malattie |
 | Città | **Desalinizzazione** | sblocca il desalinizzatore |
 | Città | **Riciclo** | −20 % di rifiuti prodotti |
 | Città | **Fertilizzanti** | le fattorie usano un po' di gas e raccolgono il 20 % in più |
 | Città | **Pompe di calore** (dopo Isolamento delle case) | i quartieri si scaldano con la corrente invece del gas |
+| Città | **Pompe ad alto rendimento** (dopo Pompe di calore) | le pompe danno lo stesso calore con meno corrente |
 | Città | **Biogas** | sblocca l'impianto a biogas |
 | Industria e trasporti | **Prospezione** | mostra la riserva di carbone, pietra, petrolio e gas prima di costruire la miniera, la cava o il pozzo |
 | Industria e trasporti | **Estrazione profonda** (dopo Prospezione) | miniere e cave costruite dopo: +30 % di riserva |
@@ -380,7 +432,7 @@ Ogni costruzione con personale ha il suo orario, che la Casella mostra:
 
 | Orario | Costruzioni | Persone per posto |
 |---|---|---|
-| **Sempre aperta, 3 turni (6, 14, 22)** | centrali a carbone e a gas, centrali termiche a legna, miniere di carbone, ospedali, magazzini frigoriferi, autoparchi, pompaggio, desalinizzatori | circa 4: un posto coperto giorno e notte vuole tre turni più i riposi |
+| **Sempre aperta, 3 turni (6, 14, 22)** | centrali a carbone e a gas, reattori modulari, centrali termiche a legna, miniere di carbone e di rame, ospedali, magazzini frigoriferi, autoparchi, pompaggio, desalinizzatori | circa 4: un posto coperto giorno e notte vuole tre turni più i riposi |
 | **Aperta 8–17, dal lunedì al venerdì** | segherie, cave, cementifici, depositi, scuole, laboratori | 1 |
 | **Aperta 8–17, tutti i giorni** | fattorie, pescherecci, serre, parchi, officine, centri di raccolta, i servizi dei quartieri | circa 1,4, per i giorni di riposo |
 
@@ -516,7 +568,7 @@ sta per finire.
 
 ### Transizione energetica
 
-Quattro ricerche per scaldare la città e fare gas senza dipendere dalla terraferma. Valgono per le costruzioni che hai e
+Cinque ricerche per scaldare la città e fare gas senza dipendere dalla terraferma. Valgono per le costruzioni che hai e
 per quelle nuove.
 
 - **Pompe di calore** (ricerca nella colonna Città, dopo Isolamento delle case, da paese):
@@ -526,21 +578,41 @@ per quelle nuove.
     (tasto **H**), che dice anche quanti quartieri ce l'hanno: 180 e 2 di rame per quartiere, un cantiere di 6 ore delle
     squadre;
   - rende di più quando fa meno freddo: con il gelo la stessa casa chiede più corrente;
-  - **non c'è una caldaia di riserva**: in blackout le case con la pompa restano al freddo.
+  - **non c'è una caldaia di riserva**: in blackout le case con la pompa restano al freddo;
+  - con la ricerca **Pompe ad alto rendimento** (da cittadina) danno lo stesso calore con meno corrente.
 - **Cogenerazione** (colonna Energia, dopo Caldaie efficienti, da paese):
   - le **centrali a gas e a carbone** scaldano le case **senza pompa entro 4 caselle**, prima della legna e delle caldaie;
   - il calore c'è quando la centrale gira; una **centrale a gas** resta accesa almeno quanto serve alle case vicine,
     anche se la corrente non manca, e quella in più va alle batterie o si vende;
+  - anche **raffineria** e **cementificio** scaldano le case entro 4 caselle, mentre lavorano;
   - una centrale vicino alle case le scalda gratis, ma vicino alle case inquina.
+- **Accumulo di calore** (scheda Energia, da cittadina, dopo la ricerca Cogenerazione): 800, 30 di cemento e 4 di rame, 24
+  ore. Tiene il calore che avanza a centrali e industrie entro 4 caselle, fino a 120, e lo ridà alle case vicine senza pompa
+  nelle ore fredde. Di solito ne basta uno per gruppo di case.
 - **Impianto a biogas** (scheda Industria, da paese, dopo la ricerca **Biogas**): 900, 20 di cemento e 2 di rame, 24
   ore. Fa **gas** per la scorta della città dalle fattorie entro 3 caselle, anche d'inverno: fino a 8 all'ora con
-  quattro fattorie vicine. Due impianti sulle stesse fattorie non raddoppiano; senza fattorie vicine è fermo. Vuole un
-  lavoratore e un operaio e 0,3 MW.
+  quattro fattorie vicine; una **discarica** vicina conta come due fattorie. Due impianti sulle stesse fattorie non raddoppiano; senza fattorie né discariche vicine è fermo. Vuole un
+  lavoratore e un operaio e 0,3 MW. Mentre lavora, le fattorie entro 3 caselle raccolgono il **10 % in più** (non si somma ai
+  Fertilizzanti).
 - **Elettrolizzatore** (scheda Energia, da cittadina, dopo la ricerca **Elettrolisi**): 2 200, 30 di cemento, 10 di rame
   e 6 di plastica, 48 ore. Trasforma la **corrente che avanza**, fino a 5 MW, in **gas** per la scorta. Non toglie
   energia alla città: lavora solo con quella in più. Vuole un lavoratore e un tecnico.
 - La vista **Calore** (pulsante **Viste**, tasto **I**) mostra da dove prende il calore ogni casa; nei grafici ci sono
   le pompe di calore (scheda Energia) e il calore per fonte (scheda Città).
+
+### Reattore modulare
+
+- Il **reattore modulare** (scheda Energia, da città, dopo la ricerca **Reattori modulari**) dà **40 MW** giorno e notte
+  senza inquinare. Costa 12 000, 200 di cemento e 30 di rame, e si costruisce in 120 ore. Con i livelli II e III arrivano il
+  secondo e il terzo **modulo**: 80 e 120 MW.
+- **Cambia potenza lentamente** e non scende sotto la metà: la corrente in più va venduta o accumulata.
+- Ogni modulo vuole 2 operai, 2 tecnici e 2 **ingegneri**. Con l'**acqua** vicina rende al massimo, senza rende il 15 % in
+  meno.
+- Il **combustibile nucleare** si compra soltanto. Circa ogni due mesi un modulo alla volta si ferma 2 giorni per la
+  **ricarica**; con **Combustibile avanzato** ogni tre mesi.
+- In un **blackout**, o senza ingegneri, tecnici o combustibile, **si spegne da solo in sicurezza** e poi impiega mezza
+  giornata a ripartire. Non ci sono incidenti nucleari.
+- Con la ricerca **Calore nucleare** scalda le case entro 4 caselle. Demolirlo costa lo **smantellamento**.
 
 ### Acqua
 
@@ -688,7 +760,7 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
 - L'energia di una centrale si perde lungo le linee fino al **nodo** più vicino: il **municipio** o un
   **trasformatore** (si costruisce dalla lista). Più la centrale è lontana, più perde; la Casella mostra quanto.
 - Strumento **Migliora linea** (tasto **L**): le linee passano dal livello **I** al **II** e al **III** e perdono
-  meno, ma costano **rame**, che si compra da fuori e arriva dalla strada statale. Il livello **III** vuole la ricerca
+  meno, ma costano **rame**, da comprare fuori o estrarre con una miniera di rame. Il livello **III** vuole la ricerca
   **Alta tensione**.
 - Il grafico **Energia** in basso ha una barra per le perdite.
 
@@ -703,6 +775,14 @@ sinistra li mostra sotto il prezzo, con piccole icone; passando il mouse sul pul
   - ospita i **pescherecci**;
   - permette il **pompaggio**, una batteria grande che si costruisce solo accanto a un lago (dopo la ricerca
     **Pompaggio**).
+
+### Rame e litio
+
+- **Miniera di rame** (scheda Industria, da paese; 1 000 e 20 di cemento, 24 ore): si posa solo su un **giacimento di
+  rame**, sotto la pianura a 6–12 caselle dal municipio. Lo mostra la vista **Giacimenti**. Estrae 0,5 all'ora, consuma 1 MW e
+  vuole 2 lavoratori e un operaio. A giacimento finito la squadra la smonta e la casella torna libera.
+- Il **litio** serve alle **batterie** (4 per costruirne una, 6 per il livello II, 10 per il III). Si importa soltanto, anche
+  senza Mercato, e il suo prezzo **cambia ogni mese**. Non si rivende.
 
 ### Nomi
 
@@ -747,19 +827,27 @@ nell'ultima ora), **cibo** (la scorta), **acqua** (le case servite) e **abitanti
 ### Viste della mappa
 
 - Il pulsante **Viste** in alto a sinistra sulla mappa (tasto **I**) colora la mappa secondo un tema: **Traffico**,
-  **Rete elettrica**, **Acqua**, **Rifiuti e discariche**, **Giacimenti** o **Calore**. Il resto della mappa si scurisce, e in basso a sinistra una
+  **Rete elettrica**, **Acqua**, **Rifiuti e discariche**, **Giacimenti**, **Calore**, **Inquinamento**, **Salute**,
+  **Lavoro**, **Condizione**, **Merci**, **Vicinato** o **Vento**. Il resto della mappa si scurisce, e in basso a sinistra una
   **legenda** spiega i colori e dice che cosa c'è sotto il mouse. **Esc** spegne la vista.
   - **Traffico**: le strade secondo quanto sono cariche.
-  - **Rete elettrica**: costruzioni collegate e scollegate, linee per livello.
+  - **Rete elettrica**: costruzioni collegate e scollegate, linee per livello, energia persa lungo le linee.
   - **Acqua**: il raggio delle fonti, le case servite, servite in parte, senz'acqua o fuori dal raggio; con la vista
     accesa le fonti potenziate portano la targhetta II o III.
   - **Rifiuti e discariche**: quanto sono piene le discariche, l'area dell'odore e della falda, i pozzi fermi.
-  - **Giacimenti**: carbone, petrolio e gas; con la ricerca Prospezione anche quanto resta, con Rilievi sismici i
+  - **Giacimenti**: carbone, petrolio, gas e rame; con la ricerca Prospezione anche quanto resta, con Rilievi sismici i
     giacimenti profondi (tratteggiati); una croce sui giacimenti esauriti.
   - **Calore**: le case scaldate da una pompa di calore (azzurro), dalla rete di una centrale (arancio), dalla legna o dal
     gas (grigio), con un segno su quelle al freddo.
+  - **Inquinamento**: l'aria casella per casella e le fonti.
+  - **Salute**: come stanno gli abitanti dei quartieri, e gli ospedali.
+  - **Lavoro**: posti coperti, scoperti, costruzioni ferme o chiuse.
+  - **Condizione**: quanto sono consumate le costruzioni, e quelle guaste.
+  - **Merci**: piazzali pieni e costruzioni ferme per mancanza di materiale.
+  - **Vicinato**: i disagi vicino alle case e i laghi.
+  - **Vento**: quanto vento tolgono le pale già posate, le colline e la direzione prevalente.
 - **Durante la posa la vista giusta si apre da sola**: strade per il traffico, linee e trasformatori per la rete,
-  fonti d'acqua e quartieri per l'acqua, discariche e centri di raccolta per i rifiuti, pozzi di petrolio e di gas per i giacimenti. Finita la posa torna quella di
+  fonti d'acqua e quartieri per l'acqua, discariche e centri di raccolta per i rifiuti, pozzi e miniere di rame per i giacimenti, parchi eolici per il vento. Finita la posa torna quella di
   prima. Si spegne nelle Impostazioni («Viste automatiche durante la posa»).
 - Quando scegli una fonte d'acqua, il quadrato del suo raggio segue il mouse e la legenda dice quante case entrerebbero
   e quante oggi sono senz'acqua.
@@ -824,18 +912,20 @@ mappa vedi il suo stato e quanta energia produce o consuma.
 | **M** | Strumento **Migliora strada**: sterrata → strada asfaltata → viale |
 | **L** | Strumento **Migliora linea**: linee di livello I → II → III |
 | **G** | Vista del traffico |
-| **I** o pulsante **Viste** (sulla mappa, in alto a sinistra) | Viste della mappa: traffico, rete elettrica, acqua, rifiuti |
+| **I** o pulsante **Viste** (sulla mappa, in alto a sinistra) | Viste della mappa: traffico, rete elettrica, acqua, condizione, vento e le altre |
 | **J** o pulsante **Trasporti** (in alto) | Pannello dei trasporti: persone, merci, strade più cariche |
 | **E** o la campanella (in alto) | Registro degli eventi: problemi in corso e storico |
 | **H** o pulsante **Famiglie** (in alto) | Pannello delle famiglie: stipendi, spese, tariffa dell'energia |
 | **K** o il pulsante con la bilancia (in alto) | Pannello del Mercato: compra e vendi materiali e cibo |
 | **U** o il pulsante con il rubinetto (in alto) | Pannello Acquedotto e rifiuti: acqua, pompe, raccolta e discariche |
-| **P** o il pulsante con il casco (in alto) | Pannello Lavoro: in che ordine i lavoratori vanno alle costruzioni |
-| **C** o il pulsante con la provetta (in alto) | Pannello Ricerca: la ricerca in corso, la coda e le 15 ricerche |
+| **P** o il pulsante con il casco (in alto) | Pannello Lavoro: priorità dei lavoratori, manutenzione, distacco a rotazione, malcontento |
+| **C** o il pulsante con la provetta (in alto) | Pannello Ricerca: la ricerca in corso, la coda e le 27 ricerche |
 | Pulsante **Rinomina** (nella Casella) | Cambia il nome di una via, di un quartiere, di un ospedale o di un parco |
 | Pulsante **Demolisci** (icona nella Casella) | Demolisce la costruzione o il cantiere selezionato (rimborso di metà del costo) |
 | Pulsante **Potenzia** (icona nella Casella del municipio) | Porta il municipio al livello successivo, quando gli obiettivi del livello sono compiuti |
 | Pulsante **Potenzia** (icona nella Casella di una fonte d'acqua) | Porta pozzi, prese dal lago e desalinizzatori al livello II o III: raggio più grande e più acqua |
+| Pulsante **Ripara ora** (icona nella Casella) | Manda la squadra a riparare la costruzione |
+| Pulsante **Spingi oltre il massimo** (icona nella Casella di una centrale a carbone o a gas) | +20 % di potenza, con più usura |
 | Pulsanti **Sospendi** e **Priorità alta** (nella Casella) | Fermano una costruzione, o le danno i lavoratori prima delle altre della sua categoria |
 | Pulsante delle **pompe** (nel pannello Acquedotto e rifiuti) | Pompe che seguono il consumo o che lavorano con l'energia in più |
 | Pulsanti **Vendi** e **Compra** (nella Casella della linea di confine) | Accendono e spengono la vendita e l'acquisto automatici della corrente |
@@ -965,6 +1055,8 @@ La disposizione si sceglie da sola; nelle Impostazioni si può passare da quella
     settimane, e i qualificati della partenza non bastano a una città che cresce.
 24. Da paese costruisci un **laboratorio** e apri il pannello **Ricerca** (C): metti in coda qualche ricerca, così i
     laboratori non restano mai fermi. Gli ingegneri servono ai laboratori, e da cittadina li forma l'università.
+25. Tieni i **quartieri** ad almeno 6 caselle da centrali, industrie pesanti e discariche: lì vicino l'aria è peggiore.
+26. Tieni da parte denaro e un po' di materiali per le **riparazioni**, e guarda ogni tanto la vista **Condizione**.
 
 ## Salvataggi
 
@@ -1041,6 +1133,12 @@ caricano con tutte le strade già finite. Un salvataggio della 0.14.0 non si apr
 le ricerche di quello che hai già costruito (viali, pompaggio, desalinizzatori, linee di livello III) risultano già
 fatte, così non perdi niente. Un salvataggio della 0.15.0 non si apre nelle versioni precedenti.
 
+**Dalla 0.16.0** e **dalla 0.17.0** il formato cambia di nuovo (petrolio e gas, poi pompe di calore): i salvataggi precedenti
+si caricano.
+
+**Dalla 0.18.0** il formato cambia di nuovo: usura, reattori e scioperi. I salvataggi delle versioni precedenti si
+caricano con tutte le costruzioni come nuove. Un salvataggio della 0.18.0 non si apre nelle versioni precedenti.
+
 I salvataggi di una versione alpha potrebbero non funzionare con la versione successiva: lo scrive il
 [changelog](CHANGELOG.md) quando succede.
 
@@ -1048,9 +1146,8 @@ I salvataggi di una versione alpha potrebbero non funzionare con la versione suc
 
 Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 
-- **Nucleare moderno**: piccoli reattori modulari, con le loro regole, e il biogas dalle discariche.
-- **Usura e riparazioni**: le costruzioni si consumano e le squadre le riparano con i materiali che hai; poi scioperi
-  ed emergenze, per chi le sceglie.
+- **Emergenze**: incendi e pompieri, proteste e, per chi li sceglie, disastri naturali.
+- **Quartieri e servizi**: più varietà fra i quartieri della città.
 - **Mappe nuove**: mappe di dimensioni diverse, una mappa diversa a ogni partita, fiumi e ponti, e una minimappa.
 - **Più lingue**: russo, cinese, giapponese, coreano, portoghese e polacco.
 - **Tutorial a livelli**: una guida all'inizio, poi livelli con poche costruzioni alla volta, spiegate con esempi.

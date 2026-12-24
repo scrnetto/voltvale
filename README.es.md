@@ -152,7 +152,7 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
 - **Educación e investigación**: algunos edificios piden obreros, técnicos o ingenieros, que solo salen de las
   escuelas; los laboratorios desbloquean edificios nuevos y mejoran los que tienes. Consulta
   [Educación](#educación) e [Investigación](#investigación).
-- **Niveles de los edificios**: plantas solares, parques eólicos, baterías, centrales de carbón, cementeras y granjas
+- **Niveles de los edificios**: plantas solares, parques eólicos, baterías, centrales, minas, industrias, pozos y granjas
   se mejoran hasta el nivel III y producen más. Consulta [Niveles de los edificios](#niveles-de-los-edificios).
 - **Petróleo y gas**: bajo el mapa hay yacimientos que explotar con pozos, y el crudo se convierte en combustible y
   betún en la refinería. Consulta [Petróleo y gas](#petróleo-y-gas).
@@ -168,8 +168,8 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
 
 - el **nombre de la ciudad**: el juego propone uno, el botón del dado propone otro, o escribes el tuyo. El
   ayuntamiento lleva el nombre de la ciudad;
-- la **dificultad**: **fácil** (dinero inicial ×1,5, mantenimiento ×0,8), **normal** o **difícil** (dinero inicial
-  ×0,7, mantenimiento ×1,2).
+- la **dificultad**: **fácil** (dinero inicial ×1,5, mantenimiento ×0,8, la mitad de desgaste, sin averías ni
+  huelgas), **normal** o **difícil** (dinero inicial ×0,7, mantenimiento ×1,2).
 
 Las opciones «Desastres» y «Tamaño del mapa» ya están, pero por ahora los desastres están desactivados y hay un solo
 mapa.
@@ -192,9 +192,9 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
 | Nivel | Edificios |
 |---|---|
 | **I aldea** | líneas, caminos de tierra, barrios, plantas solares, parques eólicos, centrales y minas de carbón, baterías, granjas, parques, pozos, centros de recogida, vertederos, escuelas profesionales |
-| **II pueblo** | carreteras asfaltadas, almacenes, parques de camiones, aserraderos, canteras, invernaderos, almacenes frigoríficos, pesqueros, centrales de gas, centrales térmicas de leña, Mercado, Taller, torres de agua, tomas del lago, institutos técnicos, laboratorios, pozos de petróleo y de gas, depósitos; fuentes de agua de nivel II; nivel II de los edificios |
-| **III villa** | cementeras, transformadores, hospitales, universidades; fuentes de agua de nivel III; nivel III de los edificios. Con la investigación: avenidas, bombeo, desalinizadoras, líneas de nivel III y la refinería (consulta [Investigación](#investigación)) |
-| **IV ciudad** | nada nuevo por ahora, salvo el pozo del ayuntamiento, que llega más lejos: servirá para los edificios de las próximas actualizaciones |
+| **II pueblo** | carreteras asfaltadas, almacenes, parques de camiones, aserraderos, canteras, invernaderos, almacenes frigoríficos, pesqueros, centrales de gas, centrales térmicas de leña, Mercado, Taller, torres de agua, tomas del lago, institutos técnicos, laboratorios, pozos de petróleo y de gas, minas de cobre, depósitos; fuentes de agua de nivel II; nivel II de los edificios |
+| **III villa** | cementeras, transformadores, hospitales, universidades; fuentes de agua de nivel III; nivel III de los edificios. Con la investigación: avenidas, bombeo, desalinizadoras, líneas de nivel III, el acumulador de calor y la refinería (consulta [Investigación](#investigación)) |
+| **IV ciudad** | el pozo del ayuntamiento llega más lejos; refinería de nivel III. Con la investigación: el reactor modular (consulta [Reactor modular](#reactor-modular)) |
 
 - En la lista, los edificios aún bloqueados están apagados, con un **candado**; al pasar el ratón por encima se lee
   el nivel que hace falta, o «Requiere la investigación …». El **Mercado** se construye una sola vez por ciudad: después del primero se vuelve gris.
@@ -228,13 +228,16 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
 
 ### Niveles de los edificios
 
-- Las **plantas solares**, los **parques eólicos**, las **baterías**, las **centrales de carbón**, las **cementeras** y
-  las **granjas** suben al **nivel II** (desde pueblo) y al **nivel III** (desde villa). Se mejoran desde el panel
-  **Casilla**, con **Mejorar** (el icono de la flecha hacia arriba); la descripción emergente dice el coste, los
-  materiales, la duración, el efecto y lo que falta.
+- Las **plantas solares**, los **parques eólicos**, las **baterías**, las **centrales de carbón y de gas**, las
+  **minas de carbón y de cobre**, las **canteras**, los **aserraderos**, las **cementeras**, los **pozos de petróleo y de
+  gas** y las **granjas** suben al **nivel II** (desde pueblo) y al **nivel III** (desde villa); la **refinería**, desde
+  villa y desde ciudad. Se mejoran desde el panel **Casilla**, con **Mejorar** (el icono de la flecha hacia
+  arriba); la descripción emergente dice el coste, los materiales, la duración, el efecto y lo que falta.
 - El **nivel II** produce un **25 %** más y pide **un técnico** más; el **nivel III** produce un **50 %** más que el I
   y pide además **un ingeniero**. Los efectos de la investigación se suman a los del nivel. La cementera mejorada
-  consume más electricidad.
+  consume más electricidad. Las minas y los pozos mejorados agotan antes su reserva.
+- Un edificio con el estado por debajo del 40 % hay que **repararlo** antes de mejorarlo (consulta
+  [Desgaste y reparaciones](#desgaste-y-reparaciones)).
 - La mejora cuesta dinero y materiales (por ejemplo, una planta solar: nivel II 480, 12 de cemento y 4 de plástico, 6
   horas; nivel III 800, 30 de cemento y 5 de cobre, 12 horas) y abre una **obra**: hasta que la cuadrilla termina, el
   edificio produce **una cuarta parte** de lo normal.
@@ -243,6 +246,53 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
   **Calderas eficientes**.
 - Los edificios mejorados tienen un dibujo propio para cada nivel, y el panel Casilla muestra el nivel actual y las
   horas de la mejora en curso.
+
+### Desgaste y reparaciones
+
+- Las centrales, las baterías, el bombeo, los electrolizadores, las minas, las industrias, los pozos y las instalaciones
+  de agua tienen un **estado**, de 100 % hacia abajo, que aparece en el panel Casilla. Baja con el **tiempo** y con el
+  **trabajo**, y más deprisa con viento fuerte (los parques eólicos), heladas, calor, cerca del mar o de un lago y en las
+  colinas.
+- Hasta el **80 %** un edificio rinde como nuevo; por debajo rinde cada vez menos, pero nunca menos de la mitad.
+- Las **cuadrillas reparan solas**: cada mañana empiezan por los edificios más desgastados, con dinero y materiales. Si
+  faltan, la reparación se aplaza. Mientras la cuadrilla trabaja, el edificio produce **una cuarta parte** de lo normal.
+- **Reparar ahora** (icono en el panel Casilla) adelanta la reparación; la descripción emergente dice el dinero y las
+  horas.
+- **Mantenimiento** (panel **Trabajo**, tecla **P**), para toda la ciudad: con **normal** las cuadrillas reparan por debajo
+  del 70 %; con **bajo** se gasta menos cada hora, pero los edificios se desgastan antes y solo se reparan por debajo del
+  50 %; con **alto** se gasta un poco más, se desgastan mucho menos y se reparan por debajo del 85 %.
+- **Averías**: por debajo del 60 % un edificio puede **averiarse**. Se queda parado de 6 a 24 horas, sin producir ni
+  consumir, y luego vuelve a arrancar solo; una reparación lo pone en marcha como nuevo.
+- **Tormentas**: viento fuerte durante 6–12 horas, más a menudo en invierno, que ves llegar en la previsión. Una tormenta
+  puede **cortar un tramo de línea** durante unas horas: una red en anillo mantiene la ciudad conectada.
+- La vista **Estado** (tecla **I**) colorea los edificios, de como nuevos a desgastados, y señala los averiados.
+
+### Cortes rotativos
+
+- Cuando **falta un poco de electricidad**, en lugar de un apagón en toda la ciudad se paran por turnos primero las
+  **industrias y minas** y luego **hasta la mitad de las casas**. A los hospitales, el agua, la comida y las escuelas nunca
+  se les corta. Si no basta, hay apagón.
+- Las horas a oscuras por turnos pesan en la **felicidad**, en proporción a las casas afectadas. Se activan y se desactivan
+  desde el panel **Trabajo**.
+- **Por encima del máximo**: desde el panel Casilla, una **central de carbón o de gas** puede dar un **20 % más**, con más
+  combustible, más contaminación y el triple de desgaste por trabajo. Sirve para una emergencia, no para todos los días.
+  Una avería la devuelve a la potencia normal.
+
+### Huelgas
+
+- La **felicidad baja** (por debajo de 45), los **impuestos altos** y los **retrasos de tráfico** hacen subir el
+  **malestar** de los trabajadores; sin estas causas, baja. Cuando supera 30 lo lees en el panel **Trabajo**, con las
+  causas.
+- Al llegar a **60**, el sector con más empleados entre **transporte**, **energía** e **industria** anuncia una **huelga**: 3
+  días de preaviso y luego 4 días. Durante la huelga solo trabaja una parte del personal. Los hospitales, las escuelas, el
+  agua, la comida y los reactores no hacen huelga.
+- Puedes:
+  - **eliminar las causas** durante el preaviso: si el malestar baja de 45, la huelga se desconvoca;
+  - **negociar**, con el botón **Negociar** del panel Trabajo: la huelga se cancela y los salarios del sector suben un
+    10 % durante 15 días;
+  - **resistir**: la huelga se hace, y la felicidad pierde 8 puntos.
+- La primera no llega antes de dos meses de partida, y entre una y otra pasan al menos dos meses. En dificultad fácil no
+  hay huelgas.
 
 ### Conexiones con tierra firme
 
@@ -306,11 +356,12 @@ Los edificios necesitan gente que los haga funcionar.
 
 | Edificio | Puestos cualificados |
 |---|---|
-| central de carbón, aserradero, cantera, central térmica de leña | 1 obrero |
+| central de carbón, aserradero, cantera, central térmica de leña, mina de cobre | 1 obrero |
 | cementera | 2 obreros |
 | hospital, Taller | 2 técnicos |
 | bombeo, desalinizadora | 1 técnico (su único puesto) |
 | laboratorio, universidad | 1 técnico y 2 ingenieros |
+| reactor modular, por módulo | 2 obreros, 2 técnicos y 2 ingenieros |
 
 - La ciudad empieza con una **pequeña dotación**: más o menos un obrero de cada cinco trabajadores, un técnico de cada
   diez y algunos ingenieros. Quien llega a la ciudad no está cualificado: los cualificados salen **solo de las
@@ -347,12 +398,12 @@ Los edificios necesitan gente que los haga funcionar.
   de 8 a 17 de lunes a viernes, se construye en llanura o colina y cuesta 2500, 40 de cemento y 10 de cobre (48 horas).
   Se pueden tener **como máximo dos** por ciudad: sus puntos se suman.
 - Panel **Investigación** (tecla **C** o el botón del tubo de ensayo, arriba; en el teléfono desde la hoja **Más**):
-  las **23 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
+  las **27 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
   investigación en curso con su barra, los puntos al día y los días que faltan, y la cola.
 - **Una investigación cada vez**: las demás van **a la cola** (hasta cuatro) y empiezan solas, por orden. Iniciarla o
-  ponerla en cola cuesta en el acto un poco de dinero, de 300 a 1000; el precio de verdad son los puntos, de 100 a 400,
+  ponerla en cola cuesta en el acto un poco de dinero, de 300 a 1200; el precio de verdad son los puntos, de 100 a 400,
   es decir, de una a unas cuantas semanas con un laboratorio. Hace falta al menos un laboratorio.
-- Algunas investigaciones piden el ayuntamiento de nivel II o III, u otra investigación antes: se ven con el
+- Algunas investigaciones piden el ayuntamiento de nivel II, III o IV, u otra investigación antes: se ven con el
   **candado** y el motivo.
 
 | Columna | Investigación | Qué hace |
@@ -363,14 +414,18 @@ Los edificios necesitan gente que los haga funcionar.
 | Energía y red | **Calderas eficientes** | centrales de carbón y de gas: menos combustible para la misma energía |
 | Energía y red | **Almacenamiento por bombeo** (después de Baterías más grandes) | desbloquea el bombeo |
 | Energía y red | **Alta tensión** | desbloquea las líneas de nivel III |
-| Energía y red | **Cogeneración** (después de Calderas eficientes) | las centrales de gas y de carbón calientan las casas cercanas |
+| Energía y red | **Cogeneración** (después de Calderas eficientes) | las centrales de gas y de carbón, las refinerías y las cementeras calientan las casas cercanas; desbloquea el acumulador de calor |
 | Energía y red | **Electrólisis** (después de Baterías más grandes) | desbloquea el electrolizador |
+| Energía y red | **Reactores modulares** (después de Alta tensión) | desbloquea el reactor modular |
+| Energía y red | **Combustible avanzado** | los reactores se recargan con menos frecuencia |
+| Energía y red | **Calor nuclear** (después de Cogeneración) | los reactores calientan también las casas cercanas |
 | Ciudad | **Aislamiento de viviendas** | barrios: −15 % de demanda de calor |
 | Ciudad | **Medicina preventiva** | −20 % de enfermedades |
 | Ciudad | **Desalinización** | desbloquea la desalinizadora |
 | Ciudad | **Reciclaje** | −20 % de residuos producidos |
 | Ciudad | **Fertilizantes** | las granjas usan un poco de gas y cosechan un 20 % más |
 | Ciudad | **Bombas de calor** (después de Aislamiento de viviendas) | los barrios se calientan con electricidad en lugar de gas |
+| Ciudad | **Bombas de alto rendimiento** (después de Bombas de calor) | las bombas dan el mismo calor con menos electricidad |
 | Ciudad | **Biogás** | desbloquea la planta de biogás |
 | Industria y transporte | **Prospección** | muestra la reserva de carbón, piedra, petróleo y gas antes de construir la mina, la cantera o el pozo |
 | Industria y transporte | **Extracción profunda** (después de Prospección) | minas y canteras construidas después: +30 % de reserva |
@@ -394,7 +449,7 @@ Cada edificio con personal tiene su propio horario, que muestra el panel **Casil
 
 | Horario | Edificios | Personas por puesto |
 |---|---|---|
-| **Siempre abierto, 3 turnos (6, 14, 22)** | centrales de carbón y de gas, centrales térmicas de leña, minas de carbón, hospitales, almacenes frigoríficos, parques de camiones, bombeo, desalinizadoras | unas 4: un puesto cubierto día y noche necesita tres turnos más los días de descanso |
+| **Siempre abierto, 3 turnos (6, 14, 22)** | centrales de carbón y de gas, reactores modulares, centrales térmicas de leña, minas de carbón y de cobre, hospitales, almacenes frigoríficos, parques de camiones, bombeo, desalinizadoras | unas 4: un puesto cubierto día y noche necesita tres turnos más los días de descanso |
 | **Abierto 8–17, de lunes a viernes** | aserraderos, canteras, cementeras, almacenes, escuelas, laboratorios | 1 |
 | **Abierto 8–17, todos los días** | granjas, pesqueros, invernaderos, parques, talleres, centros de recogida, los servicios de los barrios | unas 1,4, por los días libres |
 
@@ -538,7 +593,7 @@ en rojo cuando se están acabando.
 
 ### Transición energética
 
-Cuatro investigaciones para calentar la ciudad y producir gas sin depender de tierra firme. Valen para los edificios
+Cinco investigaciones para calentar la ciudad y producir gas sin depender de tierra firme. Valen para los edificios
 que tienes y para los nuevos.
 
 - **Bombas de calor** (investigación de la columna Ciudad, después de Aislamiento de viviendas, desde pueblo):
@@ -548,22 +603,43 @@ que tienes y para los nuevos.
     (tecla **H**), que dice también cuántos barrios la tienen: 180 y 2 de cobre por barrio, una obra de 6 horas de las
     cuadrillas;
   - rinde más cuando hace menos frío: con las heladas la misma casa pide más electricidad;
-  - **no hay caldera de reserva**: en un apagón las casas con bomba se quedan frías.
+  - **no hay caldera de reserva**: en un apagón las casas con bomba se quedan frías;
+  - con la investigación **Bombas de alto rendimiento** (desde villa) dan el mismo calor con menos electricidad.
 - **Cogeneración** (columna Energía, después de Calderas eficientes, desde pueblo):
   - las **centrales de gas y de carbón** calientan las casas **sin bomba a 4 casillas o menos**, antes que la leña y
     las calderas;
   - el calor llega cuando la central funciona; una **central de gas** sigue encendida al menos lo que necesitan las
     casas cercanas, aunque no falte electricidad, y la sobrante va a las baterías o se vende;
+  - también la **refinería** y la **cementera** calientan las casas a 4 casillas o menos, mientras trabajan;
   - una central cerca de las casas las calienta gratis, pero cerca de las casas contamina.
+- **Acumulador de calor** (pestaña Energía, desde villa, después de la investigación Cogeneración): 800, 30 de cemento y 4
+  de cobre, 24 horas. Guarda el calor que les sobra a las centrales e industrias a 4 casillas o menos, hasta 120, y lo
+  devuelve a las casas cercanas sin bomba en las horas frías. Normalmente basta uno por grupo de casas.
 - **Planta de biogás** (pestaña Industria, desde pueblo, después de la investigación **Biogás**): 900, 20 de cemento y
   2 de cobre, 24 horas. Produce **gas** para las reservas de la ciudad a partir de las granjas a 3 casillas o menos,
-  también en invierno: hasta 8 por hora con cuatro granjas cerca. Dos plantas sobre las mismas granjas no producen el
-  doble; sin granjas cerca está parada. Pide un trabajador y un obrero y 0,3 MW.
+  también en invierno: hasta 8 por hora con cuatro granjas cerca; un **vertedero** cercano cuenta como dos granjas. Dos
+  plantas sobre las mismas granjas no producen el doble; sin granjas ni vertederos cerca está parada. Pide un trabajador y
+  un obrero y 0,3 MW. Mientras trabaja, las granjas a 3 casillas o menos cosechan un **10 % más** (no se suma a
+  Fertilizantes).
 - **Electrolizador** (pestaña Energía, desde villa, después de la investigación **Electrólisis**): 2200, 30 de
   cemento, 10 de cobre y 6 de plástico, 48 horas. Convierte la **electricidad sobrante**, hasta 5 MW, en **gas** para
   las reservas. No quita energía a la ciudad: solo trabaja con la que sobra. Pide un trabajador y un técnico.
 - La vista **Calefacción** (botón **Vistas**, tecla **I**) muestra de dónde saca el calor cada casa; en los gráficos
   están las bombas de calor (pestaña Energía) y el calor por fuente (pestaña Ciudad).
+
+### Reactor modular
+
+- El **reactor modular** (pestaña Energía, desde ciudad, después de la investigación **Reactores modulares**) da **40 MW**
+  día y noche sin contaminar. Cuesta 12 000, 200 de cemento y 30 de cobre, y se construye en 120 horas. Con los niveles II
+  y III llegan el segundo y el tercer **módulo**: 80 y 120 MW.
+- **Cambia de potencia despacio** y no baja de la mitad: la electricidad sobrante hay que venderla o almacenarla.
+- Cada módulo pide 2 obreros, 2 técnicos y 2 **ingenieros**. Con **agua** cerca rinde al máximo; sin ella, un 15 % menos.
+- El **combustible nuclear** solo se compra. Cada dos meses, más o menos, los módulos se paran 2 días, de uno en uno, para
+  la **recarga**; con **Combustible avanzado**, cada tres meses.
+- En un **apagón**, o sin ingenieros, técnicos o combustible, **se apaga solo de forma segura** y luego tarda medio día en
+  volver a arrancar. No hay accidentes nucleares.
+- Con la investigación **Calor nuclear** calienta las casas a 4 casillas o menos. Demolerlo cuesta su
+  **desmantelamiento**.
 
 ### Agua
 
@@ -721,7 +797,7 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   **transformador** (se construye desde la lista). Cuanto más lejos está la central, más pierde; el panel Casilla
   muestra cuánto.
 - Herramienta **Mejorar línea** (tecla **L**): las líneas pasan del nivel **I** al **II** y al **III** y pierden
-  menos, pero cuestan **cobre**, que se compra fuera y llega por la carretera nacional. El nivel **III** pide la
+  menos, pero cuestan **cobre**, que se compra fuera o se extrae en una mina de cobre. El nivel **III** pide la
   investigación **Alta tensión**.
 - El gráfico **Energía** de abajo tiene una barra para las pérdidas.
 
@@ -736,6 +812,15 @@ izquierda los muestra debajo del precio, con iconos pequeños; al pasar el rató
   - admite **pesqueros**;
   - permite el **bombeo**, una batería grande que solo se construye junto a un lago (después de la investigación
     **Almacenamiento por bombeo**).
+
+### Cobre y litio
+
+- **Mina de cobre** (pestaña Industria, desde pueblo; 1000 y 20 de cemento, 24 horas): solo se coloca sobre un **yacimiento
+  de cobre**, bajo la llanura, a 6–12 casillas del ayuntamiento. Lo muestra la vista **Yacimientos**. Extrae 0,5 por hora,
+  consume 1 MW y pide 2 trabajadores y un obrero. Cuando el yacimiento se agota, la cuadrilla la desmonta y la casilla
+  vuelve a quedar libre.
+- El **litio** hace falta para las **baterías** (4 para construir una, 6 para el nivel II, 10 para el III). Solo se importa,
+  también sin Mercado, y su precio **cambia cada mes**. No se revende.
 
 ### Nombres
 
@@ -782,20 +867,29 @@ demanda cubierta en la última hora), **comida** (las reservas), **agua** (las c
 ### Vistas del mapa
 
 - El botón **Vistas** arriba a la izquierda del mapa (tecla **I**) colorea el mapa según un tema: **Tráfico**,
-  **Red eléctrica**, **Agua**, **Residuos y vertederos**, **Yacimientos** o **Calefacción**. El resto del mapa se oscurece, y abajo a la izquierda una
+  **Red eléctrica**, **Agua**, **Residuos y vertederos**, **Yacimientos**, **Calefacción**,
+  **Contaminación**, **Salud**, **Empleo**, **Estado**, **Mercancías**, **Vecindario** o **Viento**. El resto del mapa se
+  oscurece, y abajo a la izquierda una
   **leyenda** explica los colores y dice qué hay bajo el ratón. **Esc** apaga la vista.
   - **Tráfico**: las carreteras según su carga.
-  - **Red eléctrica**: edificios conectados y desconectados, líneas por nivel.
+  - **Red eléctrica**: edificios conectados y desconectados, líneas por nivel, energía perdida en las líneas.
   - **Agua**: el radio de las fuentes, las casas abastecidas, abastecidas en parte, sin agua o fuera del radio; con la
     vista encendida, las fuentes mejoradas llevan la placa II o III.
   - **Residuos y vertederos**: lo llenos que están los vertederos, la zona del olor y del acuífero, los pozos parados.
-  - **Yacimientos**: carbón, petróleo y gas; con la investigación Prospección también cuánto queda, con Estudios
+  - **Yacimientos**: carbón, petróleo, gas y cobre; con la investigación Prospección también cuánto queda, con Estudios
     sísmicos los yacimientos profundos (con trama); una cruz sobre los yacimientos agotados.
   - **Calefacción**: las casas calentadas por una bomba de calor (azul claro), por la red de una central (naranja), por
     la leña o el gas (gris), con una señal en las que pasan frío.
+  - **Contaminación**: el aire casilla a casilla y las fuentes.
+  - **Salud**: cómo están los habitantes de los barrios, y los hospitales.
+  - **Empleo**: puestos cubiertos y sin cubrir, edificios parados o cerrados.
+  - **Estado**: lo desgastados que están los edificios, y los averiados.
+  - **Mercancías**: patios llenos y edificios parados por falta de material.
+  - **Vecindario**: las molestias cerca de las casas y los lagos.
+  - **Viento**: cuánto viento quitan los aerogeneradores ya colocados, las colinas y la dirección dominante.
 - **Al colocar, la vista adecuada se abre sola**: carreteras para el tráfico, líneas y transformadores para la red,
-  fuentes de agua y barrios para el agua, vertederos y centros de recogida para los residuos, pozos de petróleo y de
-  gas para los yacimientos. Al terminar vuelve la
+  fuentes de agua y barrios para el agua, vertederos y centros de recogida para los residuos, pozos y minas de
+  cobre para los yacimientos, parques eólicos para el viento. Al terminar vuelve la
   de antes. Se desactiva en los Ajustes («Vistas automáticas al colocar»).
 - Cuando eliges una fuente de agua, el cuadrado de su radio sigue al ratón y la leyenda dice cuántas casas entrarían
   y cuántas están hoy sin agua.
@@ -860,18 +954,20 @@ su estado y cuánta energía produce o consume.
 | **M** | Herramienta **Mejorar carretera**: camino de tierra → carretera asfaltada → avenida |
 | **L** | Herramienta **Mejorar línea**: líneas del nivel I → II → III |
 | **G** | Vista del tráfico |
-| **I** o el botón **Vistas** (en el mapa, arriba a la izquierda) | Vistas del mapa: tráfico, red eléctrica, agua, residuos |
+| **I** o el botón **Vistas** (en el mapa, arriba a la izquierda) | Vistas del mapa: tráfico, red eléctrica, agua, estado, viento y las demás |
 | **J** o el botón **Transportes** (arriba) | Panel de transportes: personas, mercancías, carreteras más cargadas |
 | **E** o la campana (arriba) | Registro de eventos: problemas actuales e historial |
 | **H** o el botón **Familias** (arriba) | Panel de las familias: salarios, gastos, tarifa de la energía |
 | **K** o el botón de la balanza (arriba) | Panel del Mercado: comprar y vender materiales y comida |
 | **U** o el botón del grifo (arriba) | Panel Agua y residuos: agua, bombas, recogida y vertederos |
-| **P** o el botón del casco (arriba) | Panel Trabajo: en qué orden van los trabajadores a los edificios |
-| **C** o el botón del tubo de ensayo (arriba) | Panel Investigación: la investigación en curso, la cola y las 15 investigaciones |
+| **P** o el botón del casco (arriba) | Panel Trabajo: prioridades de los trabajadores, mantenimiento, cortes rotativos, malestar |
+| **C** o el botón del tubo de ensayo (arriba) | Panel Investigación: la investigación en curso, la cola y las 27 investigaciones |
 | Botón **Renombrar** (en el panel Casilla) | Cambia el nombre de una calle, un barrio, un hospital o un parque |
 | Botón **Demoler** (icono en el panel Casilla) | Demuele el edificio o la obra seleccionados (se devuelve la mitad del coste) |
 | Botón **Mejorar** (icono en el panel Casilla del ayuntamiento) | Sube el ayuntamiento al nivel siguiente, cuando los objetivos del nivel están cumplidos |
 | Botón **Mejorar** (icono en el panel Casilla de una fuente de agua) | Sube pozos, tomas del lago y desalinizadoras al nivel II o III: radio mayor y más agua |
+| Botón **Reparar ahora** (icono en el panel Casilla) | Manda la cuadrilla a reparar el edificio |
+| Botón **Forzar por encima del máximo** (icono en el panel Casilla de una central de carbón o de gas) | +20 % de potencia, con más desgaste |
 | Botones **Suspender** y **Prioridad alta** (en el panel Casilla) | Paran un edificio, o le dan los trabajadores antes que a los demás de su categoría |
 | Botón de las **bombas** (en el panel Agua y residuos) | Bombas que siguen el consumo o que trabajan con la energía sobrante |
 | Botones **Venta** y **Compra** (en el panel Casilla de la línea fronteriza) | Activan y desactivan la venta y la compra automáticas de electricidad |
@@ -1005,6 +1101,9 @@ La disposición se elige sola; en los Ajustes puedes cambiar entre la del teléf
 24. Siendo pueblo, construye un **laboratorio** y abre el panel **Investigación** (C): pon algunas investigaciones en
     cola para que los laboratorios nunca estén parados. Los laboratorios necesitan ingenieros, y desde villa los forma
     la universidad.
+25. Deja los **barrios** al menos a 6 casillas de centrales, industrias pesadas y vertederos: cerca de ellos el aire es
+    peor.
+26. Reserva dinero y algunos materiales para las **reparaciones**, y mira de vez en cuando la vista **Estado**.
 
 ## Partidas guardadas
 
@@ -1087,6 +1186,13 @@ anteriores se cargan: las investigaciones de lo que ya has construido (avenidas,
 nivel III) cuentan como hechas, así que no pierdes nada. Una partida guardada con la 0.15.0 no se abre en versiones
 anteriores.
 
+**Desde la 0.16.0** y **desde la 0.17.0** el formato cambia de nuevo (petróleo y gas, y luego bombas de calor): las
+partidas guardadas anteriores se cargan.
+
+**Desde la 0.18.0** el formato cambia de nuevo: desgaste, reactores y huelgas. Las partidas guardadas de versiones
+anteriores se cargan con todos los edificios como nuevos. Una partida guardada con la 0.18.0 no se abre en versiones
+anteriores.
+
 Las partidas guardadas de una versión alpha podrían no funcionar con la siguiente: el
 [changelog](CHANGELOG.md) lo dice cuando ocurre.
 
@@ -1094,9 +1200,8 @@ Las partidas guardadas de una versión alpha podrían no funcionar con la siguie
 
 Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 
-- **Nuclear moderna**: pequeños reactores modulares, con sus propias reglas, y el biogás de los vertederos.
-- **Desgaste y reparaciones**: los edificios se desgastan y las cuadrillas los reparan con los materiales que
-  tienes; después huelgas y emergencias, para quien las elija.
+- **Emergencias**: incendios y bomberos, protestas y, para quien los elija, desastres naturales.
+- **Barrios y servicios**: más variedad entre los barrios de la ciudad.
 - **Mapas nuevos**: mapas de distintos tamaños, un mapa distinto en cada partida, ríos y puentes, y un minimapa.
 - **Más idiomas**: ruso, chino, japonés, coreano, portugués y polaco.
 - **Tutorial por niveles**: una guía al principio, y luego niveles con pocos edificios cada vez, explicados con

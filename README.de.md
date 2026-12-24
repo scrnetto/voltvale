@@ -153,7 +153,7 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
 - **Bildung und Forschung**: Manche Gebäude brauchen Facharbeiter, Techniker oder Ingenieure, und die kommen nur aus
   den Schulen; Forschungslabore schalten neue Gebäude frei und verbessern die vorhandenen. Siehe [Bildung](#bildung)
   und [Forschung](#forschung).
-- **Gebäudestufen**: Solarparks, Windparks, Batterien, Kohlekraftwerke, Zementwerke und Bauernhöfe lassen sich bis
+- **Gebäudestufen**: Solarparks, Windparks, Batterien, Kraftwerke, Minen, Industrie, Bohrungen und Bauernhöfe lassen sich bis
   Stufe III ausbauen und produzieren mehr. Siehe [Gebäudestufen](#gebäudestufen).
 - **Öl und Gas**: Unter der Karte liegen Vorkommen, die du mit Ölquellen und Gasbohrungen erschließt, und in der Raffinerie wird aus
   Rohöl Kraftstoff und Bitumen. Siehe [Öl und Gas](#öl-und-gas).
@@ -168,7 +168,8 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
 
 - den **Namen der Stadt**: Das Spiel schlägt einen vor, der Knopf mit dem Würfel einen anderen, oder du schreibst
   deinen eigenen. Das Rathaus trägt den Namen der Stadt;
-- den **Schwierigkeitsgrad**: **leicht** (Startgeld ×1,5, Unterhalt ×0,8), **normal** oder **schwer** (Startgeld ×0,7,
+- den **Schwierigkeitsgrad**: **leicht** (Startgeld ×1,5, Unterhalt ×0,8, halber Verschleiß, keine Störungen und keine
+  Streiks), **normal** oder **schwer** (Startgeld ×0,7,
   Unterhalt ×1,2).
 
 Die Punkte „Katastrophen“ und „Kartengröße“ gibt es schon, aber vorerst sind Katastrophen aus und es gibt nur eine
@@ -192,9 +193,9 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
 | Stufe | Gebäude |
 |---|---|
 | **I Dorf** | Stromleitungen, Feldwege, Wohnviertel, Solarparks, Windparks, Kohlekraftwerke und Kohleminen, Batterien, Bauernhöfe, Parks, Brunnen, Entsorgungshöfe, Deponien, Berufsschulen |
-| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore, Ölquellen und Gasbohrungen, Tanklager; Wasserquellen der Stufe II; Gebäudestufe II |
-| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III; Gebäudestufe III. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen, Stromleitungen der Stufe III und die Raffinerie (siehe [Forschung](#forschung)) |
-| **IV Großstadt** | vorerst nichts Neues, außer dass der Brunnen des Rathauses weiter reicht: Die Stufe ist für die Gebäude der nächsten Updates da |
+| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore, Ölquellen und Gasbohrungen, Kupferminen, Tanklager; Wasserquellen der Stufe II; Gebäudestufe II |
+| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III; Gebäudestufe III. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen, Stromleitungen der Stufe III, der Wärmespeicher und die Raffinerie (siehe [Forschung](#forschung)) |
+| **IV Großstadt** | der Brunnen des Rathauses reicht weiter; Raffinerie der Stufe III. Mit Forschung: der modulare Reaktor (siehe [Modularer Reaktor](#modularer-reaktor)) |
 
 - In der Liste sind noch gesperrte Gebäude ausgegraut, mit einem **Schloss**; fährst du mit der Maus darüber, siehst
   du die nötige Stufe oder „Erfordert die Forschung …“. Den **Markt** gibt es nur einmal pro Stadt: Nach dem ersten wird er grau.
@@ -229,12 +230,16 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
 
 ### Gebäudestufen
 
-- **Solarparks**, **Windparks**, **Batterien**, **Kohlekraftwerke**, **Zementwerke** und **Bauernhöfe** steigen auf
-  **Stufe II** (ab Kleinstadt) und auf **Stufe III** (ab Stadt). Ausgebaut wird im Fenster **Feld** mit **Ausbauen**
+- **Solarparks**, **Windparks**, **Batterien**, **Kohle- und Gaskraftwerke**, **Kohle- und Kupferminen**,
+  **Steinbrüche**, **Sägewerke**, **Zementwerke**, **Ölquellen und Gasbohrungen** und **Bauernhöfe** steigen auf
+  **Stufe II** (ab Kleinstadt) und auf **Stufe III** (ab Stadt), die **Raffinerie** ab Stadt und ab Großstadt. Ausgebaut wird im Fenster **Feld** mit **Ausbauen**
   (das Symbol mit dem Pfeil, oben); der Tooltip nennt Kosten, Baustoffe, Dauer, Wirkung und was noch fehlt.
 - **Stufe II** produziert **25 %** mehr und braucht **einen Techniker** mehr; **Stufe III** produziert **50 %** mehr als
   Stufe I und braucht außerdem **einen Ingenieur**. Die Wirkungen der Forschung kommen zu denen der Stufe hinzu. Ein
-  ausgebautes Zementwerk verbraucht mehr Strom.
+  ausgebautes Zementwerk verbraucht mehr Strom. Ausgebaute Minen, Ölquellen und Gasbohrungen brauchen ihre Reserve
+  schneller auf.
+- Ein Gebäude mit einem Zustand unter 40 % muss erst **repariert** werden, bevor du es ausbauen kannst (siehe
+  [Verschleiß und Reparaturen](#verschleiß-und-reparaturen)).
 - Der Ausbau kostet Geld und Baustoffe (zum Beispiel ein Solarpark: Stufe II 480, 12 Zement und 4 Kunststoff, 6
   Stunden; Stufe III 800, 30 Zement und 5 Kupfer, 12 Stunden) und eröffnet eine **Baustelle**: Bis der Trupp fertig
   ist, produziert das Gebäude **ein Viertel** des Üblichen.
@@ -242,6 +247,51 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
   **Höhere Turbinen**, Batterie II **Größere Batterien**, Kohlekraftwerk II **Effiziente Kessel**.
 - Ausgebaute Gebäude haben für jede Stufe ein eigenes Aussehen, und das Fenster Feld zeigt die aktuelle Stufe und die
   Stunden des laufenden Ausbaus.
+
+### Verschleiß und Reparaturen
+
+- Kraftwerke, Batterien, Pumpspeicher, Elektrolyseure, Minen, Industrie, Bohrungen und Wasseranlagen haben einen
+  **Zustand**, von 100 % abwärts, der im Fenster Feld steht. Er sinkt mit der **Zeit** und mit der **Arbeit**, schneller
+  bei starkem Wind (die Windparks), Frost und Hitze, nahe am Meer oder an einem See und auf Hügeln.
+- Bis **80 %** leistet ein Gebäude so viel wie ein neues; darunter immer weniger, aber nie weniger als die Hälfte.
+- Die **Trupps reparieren von selbst**: Jeden Morgen beginnen sie mit den am stärksten abgenutzten Gebäuden, mit Geld und
+  Baustoffen. Fehlt etwas davon, wird die Reparatur verschoben. Während der Trupp arbeitet, produziert das Gebäude **ein
+  Viertel** des Üblichen.
+- **Jetzt reparieren** (Symbol im Fenster Feld) zieht die Reparatur vor; der Tooltip nennt Geld und Stunden.
+- **Wartung** (Fenster **Arbeit**, Taste **P**), für die ganze Stadt: Bei **normal** reparieren die Trupps unter 70 %; bei
+  **niedrig** zahlst du jede Stunde weniger, aber die Gebäude nutzen sich schneller ab und werden erst unter 50 %
+  repariert; bei **hoch** zahlst du etwas mehr, sie nutzen sich viel langsamer ab und werden unter 85 % repariert.
+- **Störungen**: Unter 60 % kann ein Gebäude **ausfallen**. Es steht 6 bis 24 Stunden still, ohne zu produzieren oder zu
+  verbrauchen, und läuft dann von selbst wieder an; eine Reparatur bringt es wie neu wieder in Gang.
+- **Stürme**: starker Wind für 6–12 Stunden, öfter im Winter, den du in der Vorhersage kommen siehst. Ein Sturm kann **ein
+  Stück Stromleitung** für ein paar Stunden **unterbrechen**: Ein ringförmiges Netz hält die Stadt verbunden.
+- Die Ansicht **Zustand** (Taste **I**) färbt die Gebäude von „wie neu“ bis „abgenutzt“ und markiert die defekten.
+
+### Rollierende Abschaltung
+
+- Wenn **etwas Strom fehlt**, stehen statt eines Stromausfalls in der ganzen Stadt reihum zuerst **Industrie und Minen**
+  still, dann **bis zur Hälfte der Häuser**. Krankenhäuser, Wasser, Nahrung und Schulen werden nie abgeschaltet. Reicht
+  das nicht, kommt es zum Stromausfall.
+- Die Stunden, in denen Häuser reihum im Dunkeln sitzen, drücken auf die **Zufriedenheit**, je nachdem, wie viele Häuser
+  es trifft. Ein- und ausgeschaltet wird das im Fenster **Arbeit**.
+- **Über dem Maximum**: Im Fenster Feld kannst du ein **Kohle- oder Gaskraftwerk** auf **20 % mehr** Leistung bringen, mit
+  mehr Brennstoff, mehr Verschmutzung und dreifachem Verschleiß durch Arbeit. Das ist gut für einen Notfall, nicht für
+  jeden Tag. Eine Störung bringt es auf die normale Leistung zurück.
+
+### Streiks
+
+- **Geringe Zufriedenheit** (unter 45), **hohe Steuern** und **Verspätungen im Verkehr** lassen den **Unmut** der
+  Beschäftigten steigen; ohne diese Ursachen sinkt er. Liegt er über 30, steht er im Fenster **Arbeit**, mit den Ursachen.
+- Bei **60** kündigt der Bereich mit den meisten Beschäftigten unter **Verkehr**, **Energie** und **Industrie** einen
+  **Streik** an: 3 Tage Vorwarnung, dann 4 Tage Streik. Währenddessen arbeitet nur ein Teil der Belegschaft.
+  Krankenhäuser, Schulen, Wasser, Nahrung und Reaktoren streiken nicht.
+- Du kannst:
+  - **die Ursachen beseitigen**, solange die Vorwarnung läuft: Sinkt der Unmut unter 45, wird der Streik abgesagt;
+  - **verhandeln**, mit dem Knopf **Verhandeln** im Fenster Arbeit: Der Streik entfällt, und die Löhne im Bereich steigen
+    15 Tage lang um 10 %;
+  - **hart bleiben**: Der Streik findet statt, und die Zufriedenheit verliert 8 Punkte.
+- Der erste kommt frühestens nach zwei Spielmonaten, und zwischen zwei Streiks liegen mindestens zwei Monate. Im
+  Schwierigkeitsgrad leicht gibt es keine.
 
 ### Verbindungen zum Festland
 
@@ -306,11 +356,12 @@ Gebäude brauchen Leute, die sie betreiben.
 
 | Gebäude | Qualifizierte Stellen |
 |---|---|
-| Kohlekraftwerk, Sägewerk, Steinbruch, Holzheizwerk | 1 Facharbeiter |
+| Kohlekraftwerk, Sägewerk, Steinbruch, Holzheizwerk, Kupfermine | 1 Facharbeiter |
 | Zementwerk | 2 Facharbeiter |
 | Krankenhaus, Bauhof | 2 Techniker |
 | Pumpspeicher, Entsalzungsanlage | 1 Techniker (die einzige Stelle) |
 | Forschungslabor, Universität | 1 Techniker und 2 Ingenieure |
+| Modularer Reaktor, pro Modul | 2 Facharbeiter, 2 Techniker und 2 Ingenieure |
 
 - Die Stadt beginnt mit einem **kleinen Grundstock**: etwa ein Facharbeiter auf fünf Arbeitskräfte, ein Techniker auf
   zehn und ein paar Ingenieure. Wer zuzieht, ist ungelernt: Qualifizierte kommen **nur aus den Schulen**, und wächst
@@ -349,12 +400,12 @@ Gebäude brauchen Leute, die sie betreiben.
   kostet 2.500, 40 Zement und 10 Kupfer (48 Stunden). Pro Stadt gibt es **höchstens zwei**: Ihre Punkte zählen
   zusammen.
 - Fenster **Forschung** (Taste **C** oder der Knopf mit dem Reagenzglas oben; auf dem Smartphone über das Blatt
-  **Mehr**): die **23 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
+  **Mehr**): die **27 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
   die laufende Forschung mit Balken, Punkten pro Tag und den restlichen Tagen, dazu die Warteschlange.
 - **Eine Forschung auf einmal**: Die anderen kommen **in die Warteschlange** (bis zu vier) und starten von selbst, der
-  Reihe nach. Starten oder Einreihen kostet sofort etwas Geld, 300 bis 1.000; der eigentliche Preis sind die Punkte,
+  Reihe nach. Starten oder Einreihen kostet sofort etwas Geld, 300 bis 1.200; der eigentliche Preis sind die Punkte,
   100 bis 400, also eine bis einige Wochen mit einem Labor. Du brauchst mindestens ein Labor.
-- Manche Forschungen verlangen das Rathaus auf Stufe II oder III oder vorher eine andere Forschung: Sie bleiben mit
+- Manche Forschungen verlangen das Rathaus auf Stufe II, III oder IV oder vorher eine andere Forschung: Sie bleiben mit
   **Schloss** und Grund sichtbar.
 
 | Spalte | Forschung | Wirkung |
@@ -365,14 +416,18 @@ Gebäude brauchen Leute, die sie betreiben.
 | Energie und Netz | **Effiziente Kessel** | Kohle- und Gaskraftwerke: weniger Brennstoff für dieselbe Energie |
 | Energie und Netz | **Pumpspeicher** (nach Größere Batterien) | schaltet den Pumpspeicher frei |
 | Energie und Netz | **Hochspannung** | schaltet Stromleitungen der Stufe III frei |
-| Energie und Netz | **Kraft-Wärme-Kopplung** (nach Effiziente Kessel) | Gas- und Kohlekraftwerke heizen die Häuser in der Nähe |
+| Energie und Netz | **Kraft-Wärme-Kopplung** (nach Effiziente Kessel) | Gas- und Kohlekraftwerke, Raffinerien und Zementwerke heizen die Häuser in der Nähe; schaltet den Wärmespeicher frei |
 | Energie und Netz | **Elektrolyse** (nach Größere Batterien) | schaltet den Elektrolyseur frei |
+| Energie und Netz | **Modulare Reaktoren** (nach Hochspannung) | schaltet den modularen Reaktor frei |
+| Energie und Netz | **Fortschrittlicher Brennstoff** | die Reaktoren müssen seltener nachgeladen werden |
+| Energie und Netz | **Nukleare Wärme** (nach Kraft-Wärme-Kopplung) | die Reaktoren heizen auch die Häuser in der Nähe |
 | Stadt | **Wärmedämmung** | Wohnviertel: −15 % Wärmebedarf |
 | Stadt | **Vorsorgemedizin** | −20 % Krankheiten |
 | Stadt | **Entsalzung** | schaltet die Entsalzungsanlage frei |
 | Stadt | **Recycling** | −20 % erzeugter Abfall |
 | Stadt | **Düngemittel** | Bauernhöfe brauchen etwas Gas und ernten 20 % mehr |
 | Stadt | **Wärmepumpen** (nach Wärmedämmung) | Wohnviertel heizen mit Strom statt mit Gas |
+| Stadt | **Hocheffiziente Wärmepumpen** (nach Wärmepumpen) | die Wärmepumpen liefern dieselbe Wärme mit weniger Strom |
 | Stadt | **Biogas** | schaltet die Biogasanlage frei |
 | Industrie und Verkehr | **Prospektion** | zeigt die Reserve an Kohle, Stein, Öl und Gas, bevor du die Mine, den Steinbruch oder die Bohrung baust |
 | Industrie und Verkehr | **Tiefbau** (nach Prospektion) | danach gebaute Minen und Steinbrüche: +30 % Reserve |
@@ -396,7 +451,7 @@ Jedes Gebäude mit Personal hat eigene Arbeitszeiten, die das Fenster **Feld** a
 
 | Arbeitszeit | Gebäude | Menschen pro Stelle |
 |---|---|---|
-| **Immer geöffnet, 3 Schichten (6, 14, 22)** | Kohle- und Gaskraftwerke, Holzheizwerke, Kohleminen, Krankenhäuser, Kühlhäuser, Fuhrparks, Pumpspeicher, Entsalzungsanlagen | etwa 4: Eine Stelle, die Tag und Nacht besetzt ist, braucht drei Schichten plus Ruhetage |
+| **Immer geöffnet, 3 Schichten (6, 14, 22)** | Kohle- und Gaskraftwerke, modulare Reaktoren, Holzheizwerke, Kohle- und Kupferminen, Krankenhäuser, Kühlhäuser, Fuhrparks, Pumpspeicher, Entsalzungsanlagen | etwa 4: Eine Stelle, die Tag und Nacht besetzt ist, braucht drei Schichten plus Ruhetage |
 | **Geöffnet 8–17, Montag bis Freitag** | Sägewerke, Steinbrüche, Zementwerke, Lager, Schulen, Forschungslabore | 1 |
 | **Geöffnet 8–17, jeden Tag** | Bauernhöfe, Fischkutter, Gewächshäuser, Parks, Bauhöfe, Entsorgungshöfe, die Dienste der Wohnviertel | etwa 1,4, für die freien Tage |
 
@@ -537,7 +592,7 @@ knapp wird.
 
 ### Energiewende
 
-Vier Forschungen, um die Stadt zu heizen und Gas zu erzeugen, ohne vom Festland abzuhängen. Sie gelten für die
+Fünf Forschungen, um die Stadt zu heizen und Gas zu erzeugen, ohne vom Festland abzuhängen. Sie gelten für die
 Gebäude, die du schon hast, und für neue.
 
 - **Wärmepumpen** (Forschung in der Spalte Stadt, nach Wärmedämmung, ab Kleinstadt):
@@ -547,22 +602,45 @@ Gebäude, die du schon hast, und für neue.
     **Haushalte** (Taste **H**), das auch sagt, wie viele Wohnviertel schon eine haben: 180 und 2 Kupfer pro
     Wohnviertel, eine Baustelle von 6 Stunden für die Trupps;
   - sie arbeitet besser, wenn es weniger kalt ist: Bei Frost braucht dasselbe Haus mehr Strom;
-  - **es gibt keinen Ersatzkessel**: Bei einem Stromausfall bleiben die Häuser mit Wärmepumpe kalt.
+  - **es gibt keinen Ersatzkessel**: Bei einem Stromausfall bleiben die Häuser mit Wärmepumpe kalt;
+  - mit der Forschung **Hocheffiziente Wärmepumpen** (ab Stadt) liefern sie dieselbe Wärme mit weniger Strom.
 - **Kraft-Wärme-Kopplung** (Spalte Energie, nach Effiziente Kessel, ab Kleinstadt):
   - **Gas- und Kohlekraftwerke** heizen die Häuser **ohne Wärmepumpe im Umkreis von 4 Feldern**, vor dem Holz und den
     Kesseln;
   - Wärme gibt es, wenn das Kraftwerk läuft; ein **Gaskraftwerk** bleibt mindestens so weit an, wie die Häuser in der
     Nähe brauchen, auch wenn kein Strom fehlt, und der überschüssige Strom geht in die Batterien oder wird verkauft;
+  - auch **Raffinerie** und **Zementwerk** heizen die Häuser im Umkreis von 4 Feldern, während sie arbeiten;
   - ein Kraftwerk nahe bei den Häusern heizt sie umsonst, verschmutzt aber auch nahe bei den Häusern.
+- **Wärmespeicher** (Reiter Energie, ab Stadt, nach der Forschung Kraft-Wärme-Kopplung): 800, 30 Zement und 4 Kupfer, 24
+  Stunden. Er speichert bis zu 120 Einheiten Wärme, die Kraftwerke und Industrie im Umkreis von 4 Feldern übrig haben, und
+  gibt sie in den kalten Stunden an die Häuser ohne Wärmepumpe in der Nähe ab. Meist reicht einer pro Häusergruppe.
 - **Biogasanlage** (Reiter Industrie, ab Kleinstadt, nach der Forschung **Biogas**): 900, 20 Zement und 2 Kupfer, 24
   Stunden. Sie erzeugt **Gas** für den Vorrat der Stadt aus den Bauernhöfen im Umkreis von 3 Feldern, auch im Winter:
-  bis zu 8 pro Stunde mit vier Bauernhöfen in der Nähe. Zwei Anlagen an denselben Bauernhöfen verdoppeln nichts; ohne
-  Bauernhöfe in der Nähe steht sie still. Sie braucht eine Arbeitskraft, einen Facharbeiter und 0,3 MW.
+  bis zu 8 pro Stunde mit vier Bauernhöfen in der Nähe; eine **Deponie** in der Nähe zählt wie zwei Bauernhöfe. Zwei
+  Anlagen an denselben Bauernhöfen verdoppeln nichts; ohne Bauernhöfe oder Deponien in der Nähe steht sie still. Sie
+  braucht eine Arbeitskraft, einen Facharbeiter und 0,3 MW. Während sie arbeitet, ernten die Bauernhöfe im Umkreis von 3
+  Feldern **10 % mehr** (kommt nicht zu den Düngemitteln hinzu).
 - **Elektrolyseur** (Reiter Energie, ab Stadt, nach der Forschung **Elektrolyse**): 2.200, 30 Zement, 10 Kupfer und 6
   Kunststoff, 48 Stunden. Er verwandelt **überschüssigen Strom**, bis zu 5 MW, in **Gas** für den Vorrat. Er nimmt der
   Stadt keine Energie weg: Er arbeitet nur mit dem Überschuss. Er braucht eine Arbeitskraft und einen Techniker.
 - Die Ansicht **Wärme** (Knopf **Ansichten**, Taste **I**) zeigt, woher jedes Haus seine Wärme bekommt; in den
   Diagrammen gibt es die Wärmepumpen (Reiter Energie) und die Wärme nach Quelle (Reiter Stadt).
+
+### Modularer Reaktor
+
+- Der **modulare Reaktor** (Reiter Energie, ab Großstadt, nach der Forschung **Modulare Reaktoren**) liefert Tag und Nacht
+  **40 MW**, ohne die Luft zu verschmutzen. Er kostet 12.000, 200 Zement und 30 Kupfer und wird in 120 Stunden gebaut. Mit
+  den Stufen II und III kommen das zweite und das dritte **Modul** dazu: 80 und 120 MW.
+- Er **ändert seine Leistung nur langsam** und geht nicht unter die Hälfte: Überschüssigen Strom musst du verkaufen oder
+  speichern.
+- Jedes Modul braucht 2 Facharbeiter, 2 Techniker und 2 **Ingenieure**. Mit **Wasser** in der Nähe bringt er die volle
+  Leistung, ohne 15 % weniger.
+- Den **Kernbrennstoff** kannst du nur kaufen. Etwa alle zwei Monate steht ein Modul nach dem anderen 2 Tage zum
+  **Nachladen** still; mit **Fortschrittlicher Brennstoff** alle drei Monate.
+- Bei einem **Stromausfall** oder ohne Ingenieure, Techniker oder Brennstoff **schaltet er sich von selbst sicher ab** und
+  braucht dann einen halben Tag, um wieder hochzufahren. Atomunfälle gibt es nicht.
+- Mit der Forschung **Nukleare Wärme** heizt er die Häuser im Umkreis von 4 Feldern. Reißt du ihn ab, zahlst du den
+  **Rückbau**.
 
 ### Wasser
 
@@ -725,7 +803,7 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   **Rathaus** oder einem **Umspannwerk** (in der Liste baubar). Je weiter das Kraftwerk entfernt ist, desto mehr
   verliert es; das Fenster Feld zeigt, wie viel.
 - Werkzeug **Leitung ausbauen** (Taste **L**): Leitungen gehen von Stufe **I** auf **II** und **III** und verlieren
-  weniger, kosten aber **Kupfer**, das von außen gekauft wird und über die Bundesstraße ankommt. Stufe **III** braucht
+  weniger, kosten aber **Kupfer**, das man von außen kauft oder in einer Kupfermine abbaut. Stufe **III** braucht
   die Forschung **Hochspannung**.
 - Das Diagramm **Energie** unten hat einen Balken für die Verluste.
 
@@ -740,6 +818,15 @@ unter dem Preis mit kleinen Symbolen; fährst du mit der Maus über den Knopf, l
   - bietet Platz für **Fischkutter**;
   - ermöglicht den **Pumpspeicher**, eine große Batterie, die nur neben einem See gebaut werden kann (nach der
     Forschung **Pumpspeicher**).
+
+### Kupfer und Lithium
+
+- **Kupfermine** (Reiter Industrie, ab Kleinstadt; 1.000 und 20 Zement, 24 Stunden): nur auf einem **Kupfervorkommen**,
+  unter der Ebene, 6–12 Felder vom Rathaus entfernt. Die Ansicht **Vorkommen** zeigt es. Sie fördert 0,5 pro Stunde,
+  verbraucht 1 MW und braucht 2 Arbeitskräfte und einen Facharbeiter. Ist das Vorkommen erschöpft, baut der Trupp sie ab,
+  und das Feld wird wieder frei.
+- **Lithium** brauchst du für **Batterien** (4 für den Bau, 6 für Stufe II, 10 für Stufe III). Es wird nur importiert, auch
+  ohne Markt, und sein Preis **ändert sich jeden Monat**. Weiterverkaufen lässt es sich nicht.
 
 ### Namen
 
@@ -789,20 +876,28 @@ In der Leiste oben stehen vier Anzeigen, auf dem Computer und auf dem Smartphone
 ### Kartenansichten
 
 - Der Knopf **Ansichten** oben links auf der Karte (Taste **I**) färbt die Karte nach einem Thema: **Verkehr**,
-  **Stromnetz**, **Wasser**, **Abfall und Deponien**, **Vorkommen** oder **Wärme**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
+  **Stromnetz**, **Wasser**, **Abfall und Deponien**, **Vorkommen**, **Wärme**, **Verschmutzung**, **Gesundheit**,
+  **Arbeit**, **Zustand**, **Waren**, **Nachbarschaft** oder **Wind**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
   eine **Legende** die Farben und sagt, was unter der Maus liegt. **Esc** schaltet die Ansicht aus.
   - **Verkehr**: die Straßen nach ihrer Auslastung.
-  - **Stromnetz**: verbundene und nicht verbundene Gebäude, Leitungen nach Stufe.
+  - **Stromnetz**: verbundene und nicht verbundene Gebäude, Leitungen nach Stufe, Strom, der auf den Leitungen verloren geht.
   - **Wasser**: die Reichweite der Quellen, versorgte, teilweise versorgte, Häuser ohne Wasser oder außer Reichweite;
     bei eingeschalteter Ansicht tragen ausgebaute Quellen das Schild II oder III.
   - **Abfall und Deponien**: wie voll die Deponien sind, der Bereich von Gestank und Grundwasser, stillstehende
     Brunnen.
-  - **Vorkommen**: Kohle, Öl und Gas; mit der Forschung Prospektion auch, wie viel noch übrig ist, mit Seismische
+  - **Vorkommen**: Kohle, Öl, Gas und Kupfer; mit der Forschung Prospektion auch, wie viel noch übrig ist, mit Seismische
     Erkundung die tiefen Vorkommen (gestrichelt); ein Kreuz auf erschöpften Vorkommen.
   - **Wärme**: die Häuser, die mit einer Wärmepumpe (hellblau), über das Wärmenetz eines Kraftwerks (orange), mit Holz
     oder Gas (grau) geheizt werden, mit einem Zeichen auf denen, die frieren.
+  - **Verschmutzung**: die Luft Feld für Feld und die Verursacher.
+  - **Gesundheit**: wie es den Einwohnern der Wohnviertel geht, und die Krankenhäuser.
+  - **Arbeit**: besetzte und unbesetzte Stellen, stillstehende oder geschlossene Gebäude.
+  - **Zustand**: wie abgenutzt die Gebäude sind, und welche defekt sind.
+  - **Waren**: volle Höfe und Gebäude, die stillstehen, weil Material fehlt.
+  - **Nachbarschaft**: die Belästigungen in der Nähe der Häuser und die Seen.
+  - **Wind**: wie viel Wind die schon gebauten Windparks wegnehmen, die Hügel und die vorherrschende Windrichtung.
 - **Beim Platzieren öffnet sich die passende Ansicht von selbst**: Straßen für den Verkehr, Leitungen und Umspannwerke
-  für das Stromnetz, Wasserquellen und Wohnviertel für das Wasser, Deponien und Entsorgungshöfe für den Abfall, Ölquellen und Gasbohrungen für die Vorkommen. Danach
+  für das Stromnetz, Wasserquellen und Wohnviertel für das Wasser, Deponien und Entsorgungshöfe für den Abfall, Ölquellen, Gasbohrungen und Kupferminen für die Vorkommen, Windparks für den Wind. Danach
   kommt die vorherige zurück. In den Einstellungen lässt sich das ausschalten („Automatische Ansichten beim
   Platzieren“).
 - Wählst du eine Wasserquelle, folgt das Quadrat ihrer Reichweite der Maus, und die Legende sagt, wie viele Häuser
@@ -871,18 +966,20 @@ auf der Karte stehen, siehst du seinen Zustand und wie viel Strom es erzeugt ode
 | **M** | Werkzeug **Straße ausbauen**: Feldweg → asphaltierte Straße → Allee |
 | **L** | Werkzeug **Leitung ausbauen**: Leitungen von Stufe I → II → III |
 | **G** | Verkehrsansicht |
-| **I** oder der Knopf **Ansichten** (auf der Karte, oben links) | Kartenansichten: Verkehr, Stromnetz, Wasser, Abfall |
+| **I** oder der Knopf **Ansichten** (auf der Karte, oben links) | Kartenansichten: Verkehr, Stromnetz, Wasser, Zustand, Wind und die anderen |
 | **J** oder der Knopf **Verkehr** (oben) | Fenster Verkehr: Personen, Waren, am stärksten belastete Straßen |
 | **E** oder die Glocke (oben) | Ereignisprotokoll: aktuelle Probleme und Verlauf |
 | **H** oder der Knopf **Haushalte** (oben) | Fenster Haushalte: Löhne, Ausgaben, Energietarif |
 | **K** oder der Knopf mit der Waage (oben) | Fenster Markt: Baustoffe und Nahrung kaufen und verkaufen |
 | **U** oder der Knopf mit dem Wasserhahn (oben) | Fenster Wasser und Abfall: Wasser, Pumpen, Abholung und Deponien |
-| **P** oder der Knopf mit dem Schutzhelm (oben) | Fenster Arbeit: in welcher Reihenfolge die Arbeitskräfte zu den Gebäuden gehen |
-| **C** oder der Knopf mit dem Reagenzglas (oben) | Fenster Forschung: die laufende Forschung, die Warteschlange und die 15 Forschungen |
+| **P** oder der Knopf mit dem Schutzhelm (oben) | Fenster Arbeit: Arbeitsprioritäten, Wartung, rollierende Abschaltung, Unmut |
+| **C** oder der Knopf mit dem Reagenzglas (oben) | Fenster Forschung: die laufende Forschung, die Warteschlange und die 27 Forschungen |
 | Knopf **Umbenennen** (im Fenster Feld) | Benennt eine Straße, ein Wohnviertel, ein Krankenhaus oder einen Park um |
 | Knopf **Abreißen** (Symbol im Fenster Feld) | Reißt das gewählte Gebäude oder die gewählte Baustelle ab (die Hälfte der Kosten wird erstattet) |
 | Knopf **Ausbauen** (Symbol im Fenster Feld des Rathauses) | Hebt das Rathaus auf die nächste Stufe, wenn die Ziele der Stufe erfüllt sind |
 | Knopf **Ausbauen** (Symbol im Fenster Feld einer Wasserquelle) | Hebt Brunnen, Seepumpen und Entsalzungsanlagen auf Stufe II oder III: größere Reichweite und mehr Wasser |
+| Knopf **Jetzt reparieren** (Symbol im Fenster Feld) | Schickt den Trupp los, um das Gebäude zu reparieren |
+| Knopf **Über das Maximum fahren** (Symbol im Fenster Feld eines Kohle- oder Gaskraftwerks) | +20 % Leistung, mit mehr Verschleiß |
 | Knöpfe **Stilllegen** und **Hohe Priorität** (im Fenster Feld) | Halten ein Gebäude an oder geben ihm die Arbeitskräfte vor den anderen seiner Kategorie |
 | Knopf der **Pumpen** (im Fenster Wasser und Abfall) | Pumpen, die dem Verbrauch folgen oder mit überschüssigem Strom arbeiten |
 | Knöpfe **Verkauf** und **Kauf** (im Fenster Feld der Grenzleitung) | Schalten den automatischen Verkauf und Kauf von Strom ein und aus |
@@ -1017,6 +1114,9 @@ Die Anordnung wird automatisch gewählt; in den Einstellungen kannst du zwischen
 24. Baue als Kleinstadt ein **Forschungslabor** und öffne das Fenster **Forschung** (C): Reihe ein paar Forschungen
     ein, damit die Labore nie stillstehen. Die Labore brauchen Ingenieure, und ab Stufe Stadt bildet die Universität
     sie aus.
+25. Halte **Wohnviertel** mindestens 6 Felder von Kraftwerken, Schwerindustrie und Deponien entfernt: In deren Nähe ist
+    die Luft schlechter.
+26. Leg Geld und ein paar Baustoffe für die **Reparaturen** zurück, und sieh ab und zu in die Ansicht **Zustand**.
 
 ## Spielstände
 
@@ -1095,6 +1195,12 @@ Straßen schon fertig. Ein Spielstand der 0.14.0 öffnet sich nicht in früheren
 Forschungen für das, was du schon gebaut hast (Alleen, Pumpspeicher, Entsalzungsanlagen, Leitungen der Stufe III),
 gelten als erledigt, du verlierst also nichts. Ein Spielstand der 0.15.0 öffnet sich nicht in früheren Versionen.
 
+**Ab 0.16.0** und **ab 0.17.0** ändert sich das Format erneut (Öl und Gas, dann Wärmepumpen): Frühere Spielstände lassen
+sich laden.
+
+**Ab 0.18.0** ändert sich das Format erneut: Verschleiß, Reaktoren und Streiks. Spielstände früherer Versionen laden mit
+allen Gebäuden wie neu. Ein Spielstand der 0.18.0 öffnet sich nicht in früheren Versionen.
+
 Spielstände einer Alpha-Version funktionieren in der nächsten vielleicht nicht: Das [Changelog](CHANGELOG.md) sagt
 es, wenn das passiert.
 
@@ -1102,9 +1208,8 @@ es, wenn das passiert.
 
 Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich ändern.
 
-- **Moderne Kernkraft**: kleine modulare Reaktoren mit ihren eigenen Regeln und Biogas aus den Deponien.
-- **Verschleiß und Reparaturen**: Gebäude nutzen sich ab, und die Trupps reparieren sie mit deinen Baustoffen; danach
-  Streiks und Notfälle, für alle, die sie wählen.
+- **Notfälle**: Brände und Feuerwehr, Proteste und, für alle, die sie wählen, Naturkatastrophen.
+- **Wohnviertel und Dienste**: mehr Abwechslung zwischen den Wohnvierteln der Stadt.
 - **Neue Karten**: Karten in verschiedenen Größen, in jedem Spiel eine andere Karte, Flüsse und Brücken und eine
   Minikarte.
 - **Mehr Sprachen**: Russisch, Chinesisch, Japanisch, Koreanisch, Portugiesisch und Polnisch.
