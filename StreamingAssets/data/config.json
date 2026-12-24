@@ -91,7 +91,7 @@
   "salute": {
     "salute_iniziale": 85,
     "malattie_base": 15,
-    "salute_inquinamento": 0.6,
+    "salute_inquinamento": 1.2,
     "salute_fame": 20,
     "salute_freddo": 12,
     "salute_acqua": 15,
@@ -260,9 +260,34 @@
   "transizione": {
     "_nota": "O3 (idee/o3-dettagli.md, decisioni di Marco dell'11/12/2026): pompe di calore per quartiere, cogenerazione con calore di rete nel raggio, biogas dalle fattorie, elettrolizzatore sull'eccedenza. Vale solo con combustibili e idrocarburi accesi. Acceso dalla taratura O3-3 (12/12/2026); con attivo = false tutto torna come prima di O3, e i test dei sistemi lo spengono.",
     "attivo": true,
+    "digestato": { "resa": 1.1 },
     "pompe": { "costo": 180, "materiali": { "rame": 2 }, "ore_cantiere": 6, "famiglia": "idraulica",
                "manutenzione_ora": 0.02, "cop_base": 3.0, "cop_per_grado": 0.1, "cop_min": 2.0, "cop_max": 4.0 },
     "rincaro_solo_gas_comprato": true
+  },
+  "nucleare": {
+    "_nota": "N (idee/nucleare-dettagli.md §4, §6 — decisioni di Marco del 19/12/2026): interruttore dei reattori modulari. Solo i numeri esplicitamente decisi; costo, personale e tempi del cantiere verranno con i dati dell'edificio, come i costi dei moduli II/III e le ricerche (giro successivo); il calore riusa l'effetto ricerca esistente (F1). Nessuna dipendenza dagli altri interruttori. Acceso il 22/12/2026 con la taratura N-3b (criteri AE–AH verdi).",
+    "attivo": true,
+    "potenza_modulo": 40,
+    "minimo": 0.5,
+    "rampa": 0.10,
+    "raffreddamento_distanza": 2,
+    "raffreddamento_penalita": 0.15,
+    "riavvio_ore": 12,
+    "ricarica_durata_giorni": 2,
+    "ricarica_intervallo_giorni": 60,
+    "ricarica_consumo": 10,
+    "manutenzione_ora": 4,
+    "prezzo_combustibile": 100,
+    "ricarica_intervallo_avanzato_giorni": 90,
+    "smantellamento_frazione": 0.25,
+    "biogas_discarica_fattorie": 2
+  },
+  "minerali": {
+    "_nota": "MT-b5 (idee/mt-b-dettagli.md): giacimenti di rame nel sottosuolo, miniera di rame e litio importato per le batterie. Vale solo con gli idrocarburi accesi. Spento fino alla taratura: con attivo = false tutto resta come prima.",
+    "attivo": true,
+    "rame": { "lato": 2, "distanza_min": 6, "distanza_max": 12, "secondo_campo": 0.5, "riserva": { "min": 3000, "max": 8000 } },
+    "litio": { "prezzo": 60, "variazione": 0.3 }
   },
   "giacimenti": {
     "riserva_min": 4000,
@@ -283,6 +308,60 @@
     "esperienza_per_ora": 0.005,
     "tetto_esperienza": 0.5,
     "ore_per_casella_senza_strada": 0.25
+  },
+  "degrado": {
+    "_nota": "MT-b (idee/mt-b-dettagli.md): ogni costruzione con «usura» in buildings.json ha una condizione da 1 (nuova) a 0. usura.tempo_mese = perdita in 30 giorni anche da ferma, usura.lavoro_mese = perdita in più in 30 giorni a pieno carico, usura.ciclo = perdita per ciclo completo di una batteria. La produzione si moltiplica per efficienza_minima + (1 - efficienza_minima) x condizione. attivo = false: nessuna usura, tutto come prima di MT-b.",
+    "attivo": true,
+    "efficienza_minima": 0.5,
+    "condizione_piena": 0.8,
+    "_nota_riparazioni": "MT-b2: le squadre riparano da sole sotto la soglia del livello di manutenzione. Costo = quota_costo x danno x (costo e materiali della costruzione; il denaro conta per quota_denaro). Ore = quota_ore x danno x ore_costruzione, almeno ore_minime. produzione_in_riparazione vale solo mentre la squadra lavora. Sotto soglia_potenziamento prima si ripara, poi si potenzia.",
+    "riparazione": {
+      "quota_costo": 0.8,
+      "quota_denaro": 1.0,
+      "quota_ore": 0.4,
+      "ore_minime": 2,
+      "produzione_in_riparazione": 0.25,
+      "soglia_potenziamento": 0.4
+    },
+    "manutenzione": {
+      "bassa": {"costo": 0.85, "usura": 1.4, "soglia": 0.5},
+      "normale": {"costo": 1.0, "usura": 1.0, "soglia": 0.7},
+      "alta": {"costo": 1.05, "usura": 0.6, "soglia": 0.85}
+    },
+    "_nota_luogo": "MT-b3a: fattori sulla parte di tempo e di lavoro dell'usura. Il vento forte vale solo per le pale; gelo e caldo per tutte; mare e collina guardano la casella (mare: una casella di costa o lago accanto, o sotto).",
+    "luogo": {
+      "vento_forte": 10,
+      "fattore_vento": 1.5,
+      "gelo": 0,
+      "caldo": 30,
+      "fattore_temperatura": 1.25,
+      "fattore_mare": 1.2,
+      "fattore_collina": 1.1
+    },
+    "_nota_guasti": "MT-b3a: ogni ora, sotto la soglia, probabilità = probabilita_giorno x (soglia - condizione) / soglia / 24; la costruzione resta ferma fra ore_min e ore_max.",
+    "guasti": {
+      "soglia": 0.6,
+      "probabilita_giorno": 0.15,
+      "ore_min": 6,
+      "ore_max": 24
+    },
+    "_nota_distacco": "MT-b4: quando manca corrente si staccano prima industrie e miniere, poi i quartieri a turno fino a quota_case_massima della domanda delle case; oltre è blackout.",
+    "distacco": { "quota_case_massima": 0.5 },
+    "overdrive": { "fonti": ["carbone", "gas"], "produzione": 1.2, "usura_lavoro": 3.0 },
+    "_nota_tempeste": "MT-b3b: una tempesta al più ogni distanza_giorni, decisa da seme e giorno; dentro la giornata, per ore_min..ore_max ore, il vento sale di aumento_vento. All'inizio può interrompere un tratto di linea, uno solo, per linea_ore_min..linea_ore_max ore.",
+    "tempeste": {
+      "giorno_minimo": 20,
+      "distanza_giorni": 8,
+      "probabilita_giorno": 0.02,
+      "probabilita_giorno_inverno": 0.05,
+      "mesi_inverno": [10, 11, 12, 1, 2],
+      "ore_min": 6,
+      "ore_max": 12,
+      "aumento_vento": 10,
+      "probabilita_linea": 0.6,
+      "linea_ore_min": 3,
+      "linea_ore_max": 8
+    }
   },
   "collegamenti": {
     "attivi": true,
@@ -537,5 +616,20 @@
     "cibo": {"giallo_ore_scorta": 24, "banda_ferma_pct": 2},
     "acqua": {"rosso_mancante_pct": 5},
     "abitanti": {"rosso_calo_pct_24h": 1, "banda_ferma_pct": 0.5}
+  },
+  "scioperi": {
+    "_nota": "MT-b6 (idee/mt-b-dettagli.md): malcontento da 0 a 100 aggiornato a mezzanotte secondo le cause (felicità bassa, tasse alte, ore perse nel traffico); alla soglia di annuncio il settore con più occupati annuncia uno sciopero. Nessuna estrazione casuale. attivo = false: tutto come prima. Spento fino alla taratura.",
+    "attivo": true,
+    "malcontento": {"felicita_sotto": 45, "per_felicita": 3, "per_tasse_alte": 2, "ore_traffico": 4, "per_traffico": 1, "calo": 4, "mostra_da": 30},
+    "soglia_annuncio": 60,
+    "soglia_revoca": 45,
+    "giorno_minimo": 60,
+    "distanza_giorni": 60,
+    "occupati_minimi": 5,
+    "ore_preavviso": 72,
+    "ore_sciopero": 96,
+    "servizi_minimi": {"trasporti": 0.5, "energia": 0.75, "industria": 0.25},
+    "accordo": {"aumento": 0.1, "giorni": 15},
+    "resistenza": {"felicita": -8, "malcontento": 20}
   }
 }

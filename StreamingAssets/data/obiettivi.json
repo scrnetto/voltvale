@@ -121,7 +121,9 @@
   "difficolta": {
     "facile": {
       "denaro": 1.5,
-      "manutenzione": 0.8
+      "manutenzione": 0.8,
+      "usura": 0.5,
+      "guasti": false
     },
     "normale": {
       "denaro": 1.0,
