@@ -12,6 +12,26 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.18.1-alpha.1] - 2026-12-26
+
+Solo correzioni: le città grandi tornano fluide. *Fixes only: large towns run smoothly again.*
+
+### Correzioni
+- **Città grandi fluide**: più la città cresceva, più il gioco andava a scatti, anche in pausa. Ora la fluidità resta la
+  stessa con centinaia di costruzioni. *Large towns no longer slow the game down, even while paused.*
+- **Previsione degli obiettivi**: il suo calcolo non blocca più il gioco al cambio di giorno. *The goal forecast no longer
+  makes the game stutter when a new day starts.*
+- **Tastiera nei menu**: Invio poteva aprire una voce diversa da quella evidenziata, o due insieme. *In menus, Enter could
+  open a different item from the highlighted one, or two at once.*
+- **Pozzi e miniere di rame esauriti**: quando si smontavano da soli restavano disegnati sulla mappa. *Depleted wells and
+  copper mines stayed on the map after being dismantled.*
+- **macOS**: l'app ora comprende anche la versione per i Mac con processore Intel; prima c'era solo quella per i chip Apple.
+  Non è ancora stata provata su un Mac vero. *The app now also includes an Intel build; earlier versions were Apple silicon
+  only. Not yet tested on a real Mac.*
+
+### Da sapere
+- I salvataggi della 0.18.0 e delle versioni precedenti si caricano come prima.
+
 ## [0.18.0-alpha.1] - 2026-12-24
 
 Le costruzioni si consumano e le squadre le riparano; arrivano guasti, tempeste, scioperi, il reattore modulare, le miniere
