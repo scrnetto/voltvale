@@ -27,7 +27,7 @@ de juego**, sin apagones continuos, sin deudas y sin ahogarla en contaminación.
 vez? **Once niveles** te enseñan el juego poco a poco; después hay **mapas más grandes** y **siete escenarios** con reglas
 propias.
 
-Un juego original de **Marco Scarlino**. Gratuito. Sitio oficial: **[voltvale.it](https://voltvale.it/es/)**.
+Un juego original de **Marco Scarlino**. Gratuito. Sitio oficial: **[voltvale.it](https://voltvale.it/es/)**. Manual completo: **[cómo se juega](https://voltvale.it/es/wiki/)**.
 
 ![Una partida en curso: la ciudad con sus carreteras alrededor del ayuntamiento, barrios, plantas solares, parques eólicos, baterías e industrias; a la derecha el panel Casilla, abajo los gráficos](immagini/schermata-partita-es.png)
 

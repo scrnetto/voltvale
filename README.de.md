@@ -27,7 +27,7 @@ Einwohner** wachsen, ohne ständige Stromausfälle, ohne Schulden und ohne es in
 dabei? **Elf Level** bringen dir das Spiel Stück für Stück bei; danach gibt es **größere Karten** und **sieben Szenarien**
 mit eigenen Regeln.
 
-Ein Originalspiel von **Marco Scarlino**. Kostenlos. Offizielle Website: **[voltvale.it](https://voltvale.it/de/)**.
+Ein Originalspiel von **Marco Scarlino**. Kostenlos. Offizielle Website: **[voltvale.it](https://voltvale.it/de/)**. Vollständiges Handbuch: **[so wird gespielt](https://voltvale.it/de/wiki/)**.
 
 ![Ein laufendes Spiel: die Stadt mit ihren Straßen rund um das Rathaus, Wohnviertel, Solarparks, Windparks, Batterien und Industrie; rechts das Fenster „Feld“, unten die Diagramme](immagini/schermata-partita-de.png)
 

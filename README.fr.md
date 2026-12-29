@@ -28,7 +28,7 @@ ton village jusqu'à **400 habitants en deux ans de jeu**, sans pannes à répé
 sous la pollution. C'est ta première fois ? **Onze niveaux** t'apprennent le jeu un morceau à la fois ; ensuite, il y a des
 **cartes plus grandes** et **sept scénarios** avec leurs propres règles.
 
-Un jeu original de **Marco Scarlino**. Gratuit. Site officiel : **[voltvale.it](https://voltvale.it/fr/)**.
+Un jeu original de **Marco Scarlino**. Gratuit. Site officiel : **[voltvale.it](https://voltvale.it/fr/)**. Manuel complet : **[comment jouer](https://voltvale.it/fr/wiki/)**.
 
 ![Une partie en cours : la ville avec ses routes autour de la mairie, des quartiers, des centrales solaires, des parcs éoliens, des batteries et des industries ; à droite le panneau Case, en bas les graphiques](immagini/schermata-partita-fr.png)
 

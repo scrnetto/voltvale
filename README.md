@@ -26,7 +26,7 @@ their homes and clear the waste from the streets, move freight and materials by 
 and without choking it with pollution. New to the game? **Eleven levels** teach it one piece at a time; then there are
 **larger maps** and **seven scenarios** with rules of their own.
 
-An original game by **Marco Scarlino**. Free to play. Official website: **[voltvale.it](https://voltvale.it/en/)**.
+An original game by **Marco Scarlino**. Free to play. Official website: **[voltvale.it](https://voltvale.it/en/)**. Full manual: **[how to play](https://voltvale.it/en/wiki/)**.
 
 ![A game in progress: the town with its roads around the town hall, districts, solar farms, wind farms, batteries and industries; on the right, the Tile panel, and at the bottom the charts](immagini/schermata-partita.png)
 

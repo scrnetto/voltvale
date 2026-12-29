@@ -27,7 +27,7 @@ travar o trânsito e faça seu povoado crescer até **400 habitantes em dois ano
 dívidas e sem sufocá-lo com a poluição. É a sua primeira vez? **Onze níveis** ensinam o jogo uma parte de cada vez;
 depois há **mapas maiores** e **sete cenários** com regras próprias.
 
-Um jogo original de **Marco Scarlino**. Gratuito. Site oficial: **[voltvale.it](https://voltvale.it/pt/)**.
+Um jogo original de **Marco Scarlino**. Gratuito. Site oficial: **[voltvale.it](https://voltvale.it/pt/)**. Manual completo: **[como jogar](https://voltvale.it/pt/wiki/)**.
 
 ![Um jogo em andamento: a cidade com suas estradas em volta da prefeitura, bairros, usinas solares, parques eólicos, baterias e indústrias; à direita, o painel Quadrado e, embaixo, os gráficos](immagini/schermata-partita-pt.png)
 

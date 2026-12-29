@@ -26,7 +26,7 @@ l'acqua nelle case e togli i rifiuti dalle strade, porta merci e materiali coi c
 debiti e senza soffocarlo di inquinamento. Se è la prima volta, **undici livelli** ti insegnano il gioco un pezzo alla
 volta; poi ci sono **mappe più grandi** e **sette scenari** con regole proprie.
 
-Un gioco originale di **Marco Scarlino**. Gratuito. Sito ufficiale: **[voltvale.it](https://voltvale.it/it/)**.
+Un gioco originale di **Marco Scarlino**. Gratuito. Sito ufficiale: **[voltvale.it](https://voltvale.it/it/)**. Manuale completo: **[come si gioca](https://voltvale.it/it/wiki/)**.
 
 ![Una partita in corso: la città con le sue strade attorno al municipio, quartieri, impianti solari, parchi eolici, batterie e industrie; a destra la Casella, in basso i grafici](immagini/schermata-partita-it.png)
 

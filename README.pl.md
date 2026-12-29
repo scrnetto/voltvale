@@ -28,7 +28,7 @@ Pierwszy raz w tej grze? **Jedenaście poziomów** uczy jej krok po kroku, a pot
 scenariuszy** z własnymi zasadami.
 
 Oryginalna gra, której autorem jest **Marco Scarlino**. Darmowa. Oficjalna strona:
-**[voltvale.it](https://voltvale.it/pl/)**.
+**[voltvale.it](https://voltvale.it/pl/)**. Pełny podręcznik: **[jak grać](https://voltvale.it/pl/wiki/)**.
 
 ![Gra w toku: miasto z drogami wokół ratusza, osiedla, farmy słoneczne, farmy wiatrowe, baterie i zakłady przemysłowe; po prawej panel Pole, a na dole wykresy](immagini/schermata-partita-pl.png)
 

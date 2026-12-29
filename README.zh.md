@@ -26,7 +26,7 @@
 不能总是停电，不能负债累累，也不能让污染把它压垮。
 第一次玩？**十一个关卡**会一步一步教你上手；之后还有**更大的地图**和规则各不相同的**七个场景**。
 
-由 **Marco Scarlino** 制作的原创游戏，免费游玩。官方网站：**[voltvale.it](https://voltvale.it/zh/)**。
+由 **Marco Scarlino** 制作的原创游戏，免费游玩。官方网站：**[voltvale.it](https://voltvale.it/zh/)**。完整手册：**[玩法说明](https://voltvale.it/zh/wiki/)**。
 
 ![游戏进行中的画面：城市的道路环绕着市政厅，周围是住宅区、太阳能电站、风电场、蓄电池和工业设施；右侧是“地块”面板，底部是图表](immagini/schermata-partita-zh.png)
 
