@@ -12,6 +12,69 @@ Ogni versione ha queste sezioni, quando servono:
 
 ## [Non ancora pubblicata]
 
+## [0.19.0-alpha.1] - 2026-12-29
+
+Undici livelli per imparare il gioco, sette scenari, mappe più grandi con fiumi e ponti, incendi e disastri naturali, quartieri
+più alti, riciclo e depuratore, e sei lingue nuove. *Eleven levels that teach the game, seven scenarios, larger maps with rivers
+and bridges, fires and natural disasters, taller districts, recycling and sewage treatment, and six new languages.*
+
+### Novità
+- **Impara a giocare**: undici livelli, dal menu iniziale, ognuno con poche costruzioni nuove. Ogni livello
+  comincia dai suoi obiettivi, con un consiglio per ciascuno, e a ogni obiettivo raggiunto dice che cosa manca. Il primo ha una
+  **guida** passo per passo; una scheda spiega ogni costruzione nuova e un riquadro spiega che cosa fare quando qualcosa va storto. Due stelle
+  facoltative per livello. Al primo avvio il gioco chiede se vuoi cominciare da lì. *Learn to play: eleven levels from the start
+  menu, with a step-by-step guide in the first one.*
+- **Scenari**: sette partite con una città già avviata, regole proprie e medaglie di bronzo, argento e oro: Nuovi arrivi, Inverno
+  lungo, Crisi del gas, Pochi manutentori, Città da ricostruire, L'isola e, dopo gli undici livelli, Addio al carbone. *Seven
+  scenarios with their own rules and medals.*
+- **Mappe nuove**: in «Nuova partita» scegli fra piccola (32 × 24), media (64 × 48) e grande (128 × 96), diverse a ogni partita, con
+  l'anteprima e il seme per rigiocarle; la mappa delle versioni precedenti resta come «Classica». Le mappe media e grande hanno
+  **fiumi** da attraversare con i **ponti**, giacimenti lontani e una **minimappa** (tasto **N**). *Small, medium and large maps, a
+  new one every game, with rivers, bridges and a minimap.*
+- **Incendi e pompieri**: le costruzioni possono prendere fuoco, più spesso se sono consumate. L'autopompa della **caserma dei
+  pompieri** (da paese) parte da sola e viaggia nel traffico. La vista nuova **Pompieri** mostra in quante ore arriva. *Fires, and
+  a fire station whose engine has to get through the traffic.*
+- **Proteste**: una città infelice per dieci giorni di fila si ferma per un giorno. L'avviso arriva al quinto. *A town unhappy for
+  ten days in a row will protest.*
+- **Disastri naturali**, se li scegli in «Nuova partita»: uragani, terremoti e maremoti, rari o frequenti. *Hurricanes, earthquakes
+  and tsunamis, only if you choose them.*
+- **Quartieri più alti**: si potenziano ai livelli II e III e alloggiano 16 e 24 persone nella stessa casella. Anche **ospedale** e
+  **scuole** hanno i livelli II e III. *Districts, hospitals and schools can be upgraded to levels II and III.*
+- **Riciclo, termovalorizzatore e depuratore**: tre costruzioni nuove della scheda Servizi, da sbloccare con la ricerca. Il primo
+  ricava plastica e rame dai rifiuti, il secondo dà corrente e calore, il terzo pulisce gli scarichi. *Recycling, waste-to-energy
+  and sewage plants, unlocked by research.*
+- **Bonifica**: centrali a carbone, raffinerie e pozzi di petrolio lasciano il terreno inquinato; una squadra lo può ripulire, e può
+  togliere una discarica piena. *Polluted land can be cleaned up.*
+- **Sei lingue nuove**: portoghese (Brasile), polacco, russo, cinese semplificato, giapponese e coreano. Le traduzioni sono nuove e
+  non ancora rilette da persone di madrelingua: segnalaci gli errori. *Six new languages: Portuguese (Brazil), Polish, Russian,
+  Simplified Chinese, Japanese and Korean. Please report any mistakes.*
+
+### Modifiche
+- **Scarichi**: oltre i 200 abitanti gli scarichi non depurati inquinano. Un avviso arriva poco prima. *Above 200 residents,
+  untreated sewage pollutes.*
+- Le ricerche sono **30**.
+- **Android**: la partita si salva da sola quando esci dall'app o passi a un'altra. *The game saves by itself when you leave the app.*
+- **Linux**: le impostazioni stanno ora in `preferenze.json`, accanto ai salvataggi. *Settings are now stored next to the saves.*
+
+### Correzioni
+- **Pannelli sovrapposti**: aprendo un pannello dai pulsanti in alto, quello di prima ora si chiude sempre. *Opening a panel from the
+  top bar now always closes the previous one.*
+- **«Sconfitta» sopra una partita nuova**: la schermata poteva restare aperta dopo averne cominciata un'altra. *The defeat screen could
+  stay on top of a new game.*
+- **Campanella degli eventi**: il numero si fermava quando il registro era pieno. *The event counter got stuck once the log was full.*
+- **Barra in alto**: i valori a quattro cifre finivano sopra l'icona, la data sotto l'ingranaggio e la freccia sull'ultima cifra.
+  *Numbers, date and arrows no longer overlap in the top bar.*
+- **Casella** schiacciata quando il pannello degli obiettivi era lungo. *The Tile panel no longer gets squashed.*
+- **Windows**: il programma ha ora la sua icona e la versione giusta. *The Windows program now has its own icon and version.*
+
+### Da sapere
+- I salvataggi hanno un formato nuovo: quelli delle versioni precedenti si caricano, con la mappa di prima, i disastri spenti e i
+  terreni puliti; un salvataggio della 0.19.0 non si apre nelle versioni precedenti. *Older saves load; 0.19.0 saves won't open in
+  earlier versions.*
+- La mappa grande può andare a scatti sui telefoni e sui computer meno recenti: in quel caso scegli la media. *The large map can
+  stutter on phones and older computers.*
+- La versione per macOS non è ancora stata provata su un Mac vero. *The macOS version hasn't been tested on a real Mac yet.*
+
 ## [0.18.1-alpha.1] - 2026-12-26
 
 Solo correzioni: le città grandi tornano fluide. *Fixes only: large towns run smoothly again.*

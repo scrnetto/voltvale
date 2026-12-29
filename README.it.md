@@ -2,7 +2,7 @@
   <img src="immagini/logo.png" alt="Logo di Voltvale: Energy Grid Tycoon" width="700">
 </p>
 
-🇮🇹 Italiano · 🇬🇧 [English](README.md) · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇪🇸 [Español](README.es.md)
+🇮🇹 Italiano · 🇬🇧 [English](README.md) · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇪🇸 [Español](README.es.md) · 🇧🇷 [Português](README.pt.md) · 🇵🇱 [Polski](README.pl.md) · 🇷🇺 [Русский](README.ru.md) · 🇨🇳 [简体中文](README.zh.md) · 🇯🇵 [日本語](README.ja.md) · 🇰🇷 [한국어](README.ko.md)
 
 # ⚡ Voltvale: Energy Grid Tycoon
 
@@ -14,7 +14,7 @@
 [![Ultimo aggiornamento](https://img.shields.io/github/release-date-pre/scrnetto/voltvale?label=ultimo%20aggiornamento&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Download](https://img.shields.io/github/downloads/scrnetto/voltvale/total?label=download&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Licenza](https://img.shields.io/badge/licenza-gratuito%2C%20tutti%20i%20diritti%20riservati-lightgrey)](LICENSE.md)
-[![Lingue](https://img.shields.io/badge/lingue-it%20%7C%20en%20%7C%20de%20%7C%20fr%20%7C%20es-009246)](#lingue)
+[![Lingue](https://img.shields.io/badge/lingue-11-009246)](#lingue)
 [![Fatto con Unity](https://img.shields.io/badge/fatto%20con-Unity%206-1d2330?logo=unity)](https://unity.com/)
 [![Sito ufficiale](https://img.shields.io/badge/sito-voltvale.it-f2c230)](https://voltvale.it/it/)
 
@@ -23,7 +23,8 @@ la sera. Costruisci centrali, impianti solari, parchi eolici e batterie, collega
 le strade, trova chi ci lavori, un turno dopo l'altro, forma operai, tecnici e ingegneri nelle scuole, fai ricerca
 per sbloccare tecnologie nuove, dai da mangiare a tutti, scalda le case d'inverno, estrai petrolio e gas, porta
 l'acqua nelle case e togli i rifiuti dalle strade, porta merci e materiali coi camion senza intasare il traffico, e fai crescere il villaggio fino a **400 abitanti in due anni di gioco**, senza blackout continui, senza
-debiti e senza soffocarlo di inquinamento.
+debiti e senza soffocarlo di inquinamento. Se è la prima volta, **undici livelli** ti insegnano il gioco un pezzo alla
+volta; poi ci sono **mappe più grandi** e **sette scenari** con regole proprie.
 
 Un gioco originale di **Marco Scarlino**. Gratuito. Sito ufficiale: **[voltvale.it](https://voltvale.it/it/)**.
 
@@ -31,13 +32,19 @@ Un gioco originale di **Marco Scarlino**. Gratuito. Sito ufficiale: **[voltvale.
 
 ## Trailer
 
-[![Trailer di Voltvale: clic per vedere il video intero di un minuto](immagini/trailer-it.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4)
+[![Trailer di Voltvale: clic per vedere il video intero](immagini/trailer-it.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4)
 
-**[▶ Guarda il trailer (1 minuto)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4)** ·
+**[▶ Guarda il trailer (74 secondi)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4)** ·
 anche in [inglese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4),
 [tedesco](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4),
-[francese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4) e
-[spagnolo](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)
+[francese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4),
+[spagnolo](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4),
+[portoghese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pt.mp4),
+[polacco](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pl.mp4),
+[russo](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ru.mp4),
+[cinese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-zh.mp4),
+[giapponese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ja.mp4) e
+[coreano](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ko.mp4)
 
 > **Stato: in sviluppo (alpha).** Il gioco si gioca dall'inizio alla fine, ma mancano ancora molte cose e qualcosa
 > può non funzionare. Ogni segnalazione aiuta: vedi [Segnalare un problema o un'idea](#segnalare-un-problema-o-unidea).
@@ -95,17 +102,20 @@ Su Linux si controlla con `sha256sum -c --ignore-missing SHA256SUMS.txt`, su mac
 
 ## Come si gioca
 
-Il gioco si apre con il **menu iniziale**: **Nuova partita**, dove scegli il nome della città e la difficoltà (vedi
+La prima volta il gioco chiede **«Vuoi imparare a giocare?»**: con «Sì» comincia il primo livello di
+[Impara](#impara-a-giocare), con «No» resti nel **menu iniziale**. Da lì puoi aprire **Impara**, gli
+[**Scenari**](#scenari), una **Nuova partita**, dove scegli nome della città, difficoltà, disastri e mappa (vedi
 [Nuova partita](#nuova-partita)), oppure **Continua** per riprendere l'ultimo salvataggio. La partita comincia **domenica 18 ottobre 2020** alle 8 e parte **in pausa**: premi **Spazio** per far
 scorrere il tempo. A velocità 1× un'ora di gioco dura un secondo, e puoi accelerare a 2× e 4×. Le stagioni seguono
 il calendario: si parte in autunno, e d'inverno le giornate sono più corte e il cielo più coperto. La barra in alto
 mostra il giorno della partita, il giorno della settimana, la data e l'ora, per esempio
 «Giorno 1 · dom 18/10/2020 · 08:00».
 
-- **Obiettivo**: arrivare a **400 abitanti** con l'inquinamento **sotto la soglia** entro **2 anni**. Dopo la
+- **Obiettivo**: arrivare a **400 abitanti** con l'inquinamento **sotto la soglia** entro **2 anni** (sulle mappe più
+  grandi gli abitanti e gli anni sono di più: vedi [Mappe, fiumi e ponti](#mappe-fiumi-e-ponti)). Dopo la
   vittoria puoi **continuare a giocare**, senza più limite di tempo.
 - **Sconfitta**: se resti in rosso con i soldi per **30 giorni di fila**, se la città resta sotto i **5 abitanti per
-  14 giorni di fila**, oppure se finiscono i 2 anni prima della vittoria.
+  14 giorni di fila**, oppure se il tempo finisce prima della vittoria.
 - **Il municipio cresce**: da **villaggio** a **paese**, **cittadina** e **città**, compiendo piccoli obiettivi. A ogni
   livello si sbloccano costruzioni nuove: vedi [Livelli del municipio e obiettivi](#livelli-del-municipio-e-obiettivi).
 - **Si costruisce con le squadre**: un edificio nuovo è prima un **cantiere**, e funziona quando una squadra ha finito
@@ -150,6 +160,8 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
   [Ricerca](#ricerca).
 - **Livelli degli edifici**: impianti solari, parchi eolici, batterie, centrali, miniere, industrie, pozzi e fattorie si
   potenziano fino al livello III e producono di più. Vedi [Livelli degli edifici](#livelli-degli-edifici).
+- **Emergenze**: le costruzioni possono prendere fuoco, e una città infelice a lungo protesta. Vedi
+  [Emergenze e disastri](#emergenze-e-disastri).
 - **Petrolio e gas**: sotto la mappa ci sono giacimenti da sfruttare con i pozzi, e il greggio diventa carburante e
   bitume in raffineria. Vedi [Petrolio e gas](#petrolio-e-gas).
 - **Transizione energetica**: con la ricerca le case si scaldano con le pompe di calore o con il calore delle centrali,
@@ -157,16 +169,69 @@ mostra il giorno della partita, il giorno della settimana, la data e l'ora, per 
 - **Risorse in vista**: energia, cibo, acqua e abitanti stanno sempre nella barra in alto, con una freccia e un colore
   che dicono come vanno. Vedi [Risorse in vista](#risorse-in-vista).
 
+### Impara a giocare
+
+- La voce **Impara** del menu iniziale apre **undici livelli**, ognuno con una città già pronta, un obiettivo e poche
+  costruzioni nuove: Prima luce, Il vento, Carbone e fumo, Merci e strade, Dar da mangiare, Le persone, Il ponte, Il freddo,
+  Acqua e rifiuti, Scuole e ricerca, Guasti ed emergenze. Finirne uno apre il successivo.
+- Nel **primo livello** una **guida** dice una cosa alla volta, e una cornice gialla indica il pulsante o la casella da usare.
+  Il resto del gioco funziona lo stesso, e la guida aspetta. **Salta la guida** la chiude.
+- Una **scheda** spiega ogni costruzione nuova; si rilegge dal pannello **Obiettivi**. La prima volta che c'è un blackout, che
+  la gente se ne va o che manca qualcosa, un riquadro spiega perché e che cosa fare.
+- Ogni livello ha due **stelle** facoltative. Nei primi tre livelli non si perde: se la cassa si vuota arriva un aiuto. Dal
+  quarto si può perdere, e si riprova.
+- Finiti tutti e undici si apre l'esame finale, lo scenario **Addio al carbone**.
+
 ### Nuova partita
 
 **Nuova partita** (dal menu iniziale o dal menu di pausa) apre una schermata dove scegli:
 
 - il **nome della città**: il gioco ne propone uno, il pulsante con il dado ne propone un altro, oppure lo scrivi tu.
   Il municipio porta il nome della città;
-- la **difficoltà**: **facile** (denaro iniziale ×1,5, manutenzione ×0,8, usura dimezzata, niente guasti né scioperi), **normale** o **difficile** (denaro
-  iniziale ×0,7, manutenzione ×1,2).
+- la **difficoltà**: **facile** (denaro iniziale ×1,5, manutenzione ×0,8, usura dimezzata, niente guasti, scioperi, incendi né proteste), **normale** o **difficile** (denaro
+  iniziale ×0,7, manutenzione ×1,2);
+- i **disastri** naturali: nessuno, rari (in media un anno su due) o frequenti (ogni anno). Vedi
+  [Emergenze e disastri](#emergenze-e-disastri);
+- la **mappa**: piccola, media o grande, diversa a ogni partita, oppure la **classica**, quella delle versioni precedenti.
+  Un'**anteprima** la mostra prima di cominciare. Il **seme** è il numero che la genera: lo stesso seme dà sempre la stessa
+  mappa, quindi puoi rigiocarla o passarla a un amico.
 
-Le voci «Disastri» e «Dimensione della mappa» ci sono già, ma per ora i disastri sono spenti e la mappa è una sola.
+### Mappe, fiumi e ponti
+
+| Mappa | Caselle | Si vince con | Entro | Denaro iniziale |
+|---|---|---|---|---|
+| **Piccola** e **Classica** | 32 × 24 | 400 abitanti | 2 anni | normale |
+| **Media** | 64 × 48 | 600 abitanti | 3 anni | +25 % |
+| **Grande** | 128 × 96 | 900 abitanti | 4 anni | +50 % |
+
+- **Fiumi**: la mappa media ha un fiume, la grande uno o due. Una strada che lo attraversa è un **ponte**: costa 4 volte una casella
+  normale e chiede 4 di cemento e 6 di legname. Le linee elettriche lo passano senza ponte. Il fiume è acqua dolce: accanto si
+  può costruire una presa, come sul lago.
+- **Giacimenti lontani**: sulla mappa media ci sono 2 o 3 gruppi di giacimenti lontano dal municipio, sulla grande da 6 a 8.
+  Per usarli servono strade, linee e camion.
+- **Minimappa**: sulle mappe media e grande, col pulsante sulla mappa o il tasto **N**. Un clic o un trascinamento sposta la
+  vista.
+- La mappa grande chiede un computer o un telefono recente.
+
+### Scenari
+
+La voce **Scenari** del menu iniziale apre partite con una città già avviata, regole proprie e tappe da raggiungere entro un
+tempo. La difficoltà è fissa. Secondo il giorno in cui vinci prendi una medaglia di **bronzo**, **argento** o **oro**, e
+l'elenco ricorda il tuo risultato migliore.
+
+| Scenario | Che cosa succede |
+|---|---|
+| **Nuovi arrivi** | Trecento persone arrivano a gruppi, una settimana dopo l'altra: dai una casa a tutti e tieni il bilancio in attivo |
+| **Inverno lungo** | Un inverno di tre mesi più lungo e più freddo, col gas e il cibo da fuori molto più cari |
+| **Crisi del gas** | Per 120 giorni il gas costa otto volte tanto: passa dieci giorni d'inverno senza comprarne, con le case calde |
+| **Pochi manutentori** | Impianti consumati e una sola squadra: riporta le costruzioni in buono stato |
+| **Città da ricostruire** | Una tempesta ha buttato giù 26 edifici: ricostruiscili e ridai una casa a tutti |
+| **L'isola** | Un cavo sottile e un ponte: arriva a 250 abitanti, poi 30 giorni senza comprare energia |
+| **Addio al carbone** | L'esame di Impara: demolisci cinque centrali a carbone senza lasciare la città al buio |
+
+- **Macerie**: in alcuni scenari ci sono edifici crollati. Puoi **sgomberare** la casella (100, 8 ore di una squadra) oppure
+  **ricostruire** lì lo stesso edificio a metà prezzo e con metà materiali. Finché ci sono le macerie, sulla casella non si
+  costruisce altro e non passano strade né linee.
 
 ### Livelli del municipio e obiettivi
 
@@ -185,9 +250,9 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
 | Livello | Costruzioni |
 |---|---|
 | **I villaggio** | linee, sterrate, quartieri, impianti solari, parchi eolici, centrali e miniere di carbone, batterie, fattorie, parchi, pozzi, centri di raccolta, discariche, scuole professionali |
-| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori, pozzi di petrolio e di gas, miniere di rame, serbatoi; fonti d'acqua di livello II; livello II degli edifici |
-| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III; livello III degli edifici. Con la ricerca: viali, pompaggio, desalinizzatori, linee di livello III, l'accumulo di calore e la raffineria (vedi [Ricerca](#ricerca)) |
-| **IV città** | il pozzo del municipio arriva più lontano; raffineria di livello III. Con la ricerca: il reattore modulare (vedi [Reattore modulare](#reattore-modulare)) |
+| **II paese** | strade asfaltate, depositi, autoparchi, segherie, cave, serre, magazzini frigoriferi, pescherecci, centrali a gas, centrali termiche a legna, Mercato, Officina, torri dell'acqua, prese dal lago, istituti tecnici, laboratori, pozzi di petrolio e di gas, miniere di rame, serbatoi, caserme dei pompieri; fonti d'acqua di livello II; livello II degli edifici, dei quartieri e della scuola professionale |
+| **III cittadina** | cementifici, trasformatori, ospedali, università; fonti d'acqua di livello III; livello III degli edifici e dei quartieri; livello II dell'ospedale. Con la ricerca: viali, pompaggio, desalinizzatori, linee di livello III, l'accumulo di calore, la raffineria, l'impianto di riciclo, il termovalorizzatore, il depuratore e la bonifica (vedi [Ricerca](#ricerca)) |
+| **IV città** | il pozzo del municipio arriva più lontano; raffineria e ospedale di livello III. Con la ricerca: il reattore modulare (vedi [Reattore modulare](#reattore-modulare)) |
 
 - Nella lista le costruzioni ancora bloccate sono spente, con il **lucchetto**; passando il mouse si legge il livello
   che serve, oppure «Serve la ricerca …». Il **Mercato** si costruisce una volta sola per città: dopo il primo diventa grigio.
@@ -235,6 +300,14 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
   finito, l'edificio produce **un quarto** del solito.
 - Alcuni livelli vogliono una ricerca: il solare II **Pannelli efficienti** e il III **Pannelli avanzati**, l'eolico II
   **Turbine più alte**, la batteria II **Batterie capienti**, la centrale a carbone II **Caldaie efficienti**.
+- I **quartieri** potenziati alloggiano più persone nella stessa casella, da 10 a **16** al livello II e **24** al III. La
+  manutenzione cresce con gli abitanti.
+  - Il **livello II** (350, 10 di legname e 25 di cemento, 24 ore) chiede il municipio a paese, felicità 55 e acqua ad almeno
+    il 95 % degli abitanti;
+  - il **livello III** (700, 50 di cemento e 5 di rame, 48 ore) chiede il municipio a cittadina, felicità 65, la stessa acqua e
+    un parco o una scuola entro 4 caselle.
+- **Ospedale** e **scuole**: il livello II cura o forma 1,6 volte le persone, il III 2,4 volte, con un posto qualificato in più
+  per livello.
 - Gli edifici potenziati hanno un disegno proprio per ogni livello, e la Casella mostra il livello attuale e le ore del
   potenziamento in corso.
 
@@ -281,6 +354,23 @@ Il municipio cresce con la città: **I villaggio**, **II paese**, **III cittadin
   - **resistere**: lo sciopero si fa, e la felicità perde 8 punti.
 - Il primo arriva non prima di due mesi di partita, e fra uno e l'altro passano almeno due mesi. In difficoltà facile non
   ce ne sono.
+
+### Emergenze e disastri
+
+- **Incendi**: possono prendere fuoco i quartieri, le centrali a carbone e a gas, le batterie, i serbatoi, i pozzi di petrolio e
+  di gas, la raffineria, la segheria e gli impianti a biogas, di riciclo e di termovalorizzazione. Succede più spesso sotto il
+  60 % di condizione, col caldo e con le centrali spinte oltre il massimo. Una costruzione in fiamme si ferma, si danneggia e
+  può incendiare le vicine. Se nessuna autopompa lo spegne, la città perde **5 punti di felicità**.
+- **Caserma dei pompieri** (scheda Città, da paese; 1 500, 15 di legname e 25 di cemento, 36 ore): l'**autopompa** parte da sola e
+  viaggia sulle strade, col traffico di quell'ora. Ci mette 2 ore a spegnere, il doppio se la caserma non è nel raggio di una
+  fonte d'acqua. La vista **Pompieri** mostra in quante ore arriva.
+- **Proteste**: dieci giorni di fila con felicità sotto 25 portano a una protesta di 24 ore, senza tasse e col lavoro dimezzato.
+  L'avviso arriva al quinto giorno; le tasse basse fermano il conto.
+- **Disastri naturali**, se li hai scelti in [Nuova partita](#nuova-partita): al massimo uno all'anno, mai nei primi 120 giorni.
+  - **Uragano**, in autunno, con due giorni d'avviso: spezza linee e danneggia pale e pannelli;
+  - **terremoto**, senza avviso: danneggia le costruzioni e le linee attorno all'epicentro;
+  - **maremoto**, con sei ore d'avviso: colpisce le coste.
+- In difficoltà facile non ci sono incendi né proteste.
 
 ### Collegamenti con la terraferma
 
@@ -374,6 +464,8 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
   - nei **problemi in corso** del registro degli eventi, «Mancano tecnici: N posti scoperti» (o operai, o ingegneri) e
     la scuola senza insegnanti;
   - nella scheda **Città** dei grafici, operai, tecnici e ingegneri ora per ora.
+- Le scuole si potenziano fino al livello III: più studenti nello stesso edificio (vedi
+  [Livelli degli edifici](#livelli-degli-edifici)).
 
 ### Ricerca
 
@@ -381,7 +473,7 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
   ricerca all'ora** alla ricerca in corso. Vuole 2 ingegneri e 1 tecnico, consuma 1 MW, è aperto dalle 8 alle 17 dal
   lunedì al venerdì, si costruisce in pianura o in collina e costa 2 500, 40 di cemento e 10 di rame (48 ore). Se ne
   possono avere **al massimo due** per città: i punti si sommano.
-- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **27
+- Pannello **Ricerca** (tasto **C** o il pulsante con la provetta in alto; sul telefono dal foglio **Altro**): le **30
   ricerche** in tre colonne, **Energia e rete**, **Città** e **Industria e trasporti**. In cima la ricerca in corso, con
   la barra, i punti al giorno e i giorni che mancano, e la coda.
 - **Una ricerca alla volta**: le altre si mettono **in coda** (fino a quattro) e partono da sole, nell'ordine. Avviarla
@@ -406,13 +498,16 @@ Le costruzioni hanno bisogno di qualcuno che le faccia funzionare.
 | Città | **Isolamento delle case** | quartieri: −15 % di calore richiesto |
 | Città | **Medicina preventiva** | −20 % di malattie |
 | Città | **Desalinizzazione** | sblocca il desalinizzatore |
-| Città | **Riciclo** | −20 % di rifiuti prodotti |
+| Città | **Riciclo** | −20 % di rifiuti prodotti; sblocca l'impianto di riciclo |
+| Città | **Termovalorizzazione** (dopo Riciclo) | sblocca il termovalorizzatore |
+| Città | **Depurazione** | sblocca il depuratore |
+| Città | **Bonifica dei terreni** | le squadre possono ripulire i terreni inquinati e le discariche piene |
 | Città | **Fertilizzanti** | le fattorie usano un po' di gas e raccolgono il 20 % in più |
 | Città | **Pompe di calore** (dopo Isolamento delle case) | i quartieri si scaldano con la corrente invece del gas |
 | Città | **Pompe ad alto rendimento** (dopo Pompe di calore) | le pompe danno lo stesso calore con meno corrente |
 | Città | **Biogas** | sblocca l'impianto a biogas |
 | Industria e trasporti | **Prospezione** | mostra la riserva di carbone, pietra, petrolio e gas prima di costruire la miniera, la cava o il pozzo |
-| Industria e trasporti | **Estrazione profonda** (dopo Prospezione) | miniere e cave costruite dopo: +30 % di riserva |
+| Industria e trasporti | **Estrazione profonda** (dopo Prospezione) | miniere e pozzi costruiti dopo: +30 % di riserva |
 | Industria e trasporti | **Logistica** | camion: +20 % di carico |
 | Industria e trasporti | **Viali** | sblocca il viale |
 | Industria e trasporti | **Rilievi sismici** (dopo Prospezione) | mostra i giacimenti profondi di petrolio e gas |
@@ -432,9 +527,9 @@ Ogni costruzione con personale ha il suo orario, che la Casella mostra:
 
 | Orario | Costruzioni | Persone per posto |
 |---|---|---|
-| **Sempre aperta, 3 turni (6, 14, 22)** | centrali a carbone e a gas, reattori modulari, centrali termiche a legna, miniere di carbone e di rame, ospedali, magazzini frigoriferi, autoparchi, pompaggio, desalinizzatori | circa 4: un posto coperto giorno e notte vuole tre turni più i riposi |
+| **Sempre aperta, 3 turni (6, 14, 22)** | centrali a carbone e a gas, reattori modulari, centrali termiche a legna, miniere di carbone e di rame, ospedali, magazzini frigoriferi, autoparchi, pompaggio, desalinizzatori, depuratori, termovalorizzatori, caserme | circa 4: un posto coperto giorno e notte vuole tre turni più i riposi |
 | **Aperta 8–17, dal lunedì al venerdì** | segherie, cave, cementifici, depositi, scuole, laboratori | 1 |
-| **Aperta 8–17, tutti i giorni** | fattorie, pescherecci, serre, parchi, officine, centri di raccolta, i servizi dei quartieri | circa 1,4, per i giorni di riposo |
+| **Aperta 8–17, tutti i giorni** | fattorie, pescherecci, serre, parchi, officine, centri di raccolta, impianti di riciclo, i servizi dei quartieri | circa 1,4, per i giorni di riposo |
 
 - Una centrale a carbone con tutti i posti coperti impiega circa **17 persone**: tienine conto quando costruisci i
   quartieri.
@@ -471,7 +566,7 @@ sta per finire.
 - **Salute** (il cuore): cala con l'inquinamento, con la fame, con il freddo nelle case, con l'acqua che manca e con i
   rifiuti per strada. I **malati restano a casa**, quindi ci sono meno
   lavoratori, e una città poco sana è anche meno felice.
-- **Ospedale** (pianura): cura fino a 250 abitanti, ha bisogno di personale e consuma energia. Durante un
+- **Ospedale** (pianura): cura fino a 250 abitanti (400 al livello II, 600 al III), ha bisogno di personale e consuma energia. Durante un
   blackout non cura. Indispensabile se punti sul carbone.
 - **Parco** (pianura o collina): rende la gente più felice. Conta di più in una città piccola: ogni parco vale +3
   ogni 100 abitanti, fino a +10.
@@ -646,6 +741,9 @@ per quelle nuove.
     Serve almeno una torre.
 - **Senz'acqua**: l'acqua che manca toglie fino a **15 punti di felicità** («Senz'acqua» nel tooltip) e peggiora la
   **salute**. I quartieri che ricevono meno di metà dell'acqua che serve mostrano una goccia barrata.
+- **Scarichi**: oltre i **200 abitanti** gli scarichi non depurati inquinano; un avviso arriva poco prima. Il **depuratore**
+  (da cittadina, con la ricerca Depurazione; 1 800, 50 di cemento e 3 di rame, 40 ore) tratta gli scarichi di 250 abitanti e
+  consuma energia.
 - Le famiglie pagano al comune la **bolletta dell'acqua** che ricevono, con la tariffa scelta nel pannello Famiglie.
 
 ### Rifiuti
@@ -665,6 +763,14 @@ per quelle nuove.
   - **non si demolisce** finché contiene rifiuti.
 - **Rifiuti per strada**: quando restano per strada più di un giorno di rifiuti, la città perde fino a **10 punti di
   felicità** e un po' di salute.
+- **Impianto di riciclo** (scheda Servizi, da cittadina, con la ricerca Riciclo; 1 200 e 30 di cemento, 24 ore): tratta fino a 1
+  tonnellata di rifiuti all'ora e ne ricava **plastica** e **rame**; il 40 % resta e va in discarica.
+- **Termovalorizzatore** (scheda Servizi, da cittadina, con la ricerca Termovalorizzazione; 2 500, 60 di cemento e 5 di rame, 48
+  ore): brucia fino a 2 tonnellate di rifiuti all'ora, dà un po' di corrente e **scalda le case** entro 4 caselle. Inquina poco
+  e lascia ceneri per la discarica.
+- **Terreno inquinato**: una centrale a carbone, una raffineria o un pozzo di petrolio lasciano la casella inquinata. Lì non si
+  fanno case, parchi, scuole, ospedali, fonti d'acqua o campi; centrali, industrie e strade sì. La **bonifica** (ricerca Bonifica
+  dei terreni; 1 500 e 240 ore di lavoro di una squadra) la ripulisce, e toglie anche una discarica piena.
 - Le famiglie pagano la **tassa sui rifiuti**, fissa per abitante.
 - Il pannello **Acquedotto e rifiuti** (tasto **U** o il pulsante con il rubinetto in alto) mostra acqua richiesta e
   fornita, serbatoi e pompe, case fuori dal raggio, e i rifiuti prodotti, raccolti, per strada, nelle discariche e
@@ -828,7 +934,7 @@ nell'ultima ora), **cibo** (la scorta), **acqua** (le case servite) e **abitanti
 
 - Il pulsante **Viste** in alto a sinistra sulla mappa (tasto **I**) colora la mappa secondo un tema: **Traffico**,
   **Rete elettrica**, **Acqua**, **Rifiuti e discariche**, **Giacimenti**, **Calore**, **Inquinamento**, **Salute**,
-  **Lavoro**, **Condizione**, **Merci**, **Vicinato** o **Vento**. Il resto della mappa si scurisce, e in basso a sinistra una
+  **Lavoro**, **Condizione**, **Pompieri**, **Merci**, **Vicinato** o **Vento**. Il resto della mappa si scurisce, e in basso a sinistra una
   **legenda** spiega i colori e dice che cosa c'è sotto il mouse. **Esc** spegne la vista.
   - **Traffico**: le strade secondo quanto sono cariche.
   - **Rete elettrica**: costruzioni collegate e scollegate, linee per livello, energia persa lungo le linee.
@@ -843,6 +949,7 @@ nell'ultima ora), **cibo** (la scorta), **acqua** (le case servite) e **abitanti
   - **Salute**: come stanno gli abitanti dei quartieri, e gli ospedali.
   - **Lavoro**: posti coperti, scoperti, costruzioni ferme o chiuse.
   - **Condizione**: quanto sono consumate le costruzioni, e quelle guaste.
+  - **Pompieri**: in quante ore l'autopompa arriva in ogni punto.
   - **Merci**: piazzali pieni e costruzioni ferme per mancanza di materiale.
   - **Vicinato**: i disagi vicino alle case e i laghi.
   - **Vento**: quanto vento tolgono le pale già posate, le colline e la direzione prevalente.
@@ -912,6 +1019,7 @@ mappa vedi il suo stato e quanta energia produce o consuma.
 | **M** | Strumento **Migliora strada**: sterrata → strada asfaltata → viale |
 | **L** | Strumento **Migliora linea**: linee di livello I → II → III |
 | **G** | Vista del traffico |
+| **N** o il pulsante sulla mappa | Minimappa, sulle mappe media e grande |
 | **I** o pulsante **Viste** (sulla mappa, in alto a sinistra) | Viste della mappa: traffico, rete elettrica, acqua, condizione, vento e le altre |
 | **J** o pulsante **Trasporti** (in alto) | Pannello dei trasporti: persone, merci, strade più cariche |
 | **E** o la campanella (in alto) | Registro degli eventi: problemi in corso e storico |
@@ -919,7 +1027,7 @@ mappa vedi il suo stato e quanta energia produce o consuma.
 | **K** o il pulsante con la bilancia (in alto) | Pannello del Mercato: compra e vendi materiali e cibo |
 | **U** o il pulsante con il rubinetto (in alto) | Pannello Acquedotto e rifiuti: acqua, pompe, raccolta e discariche |
 | **P** o il pulsante con il casco (in alto) | Pannello Lavoro: priorità dei lavoratori, manutenzione, distacco a rotazione, malcontento |
-| **C** o il pulsante con la provetta (in alto) | Pannello Ricerca: la ricerca in corso, la coda e le 27 ricerche |
+| **C** o il pulsante con la provetta (in alto) | Pannello Ricerca: la ricerca in corso, la coda e le 30 ricerche |
 | Pulsante **Rinomina** (nella Casella) | Cambia il nome di una via, di un quartiere, di un ospedale o di un parco |
 | Pulsante **Demolisci** (icona nella Casella) | Demolisce la costruzione o il cantiere selezionato (rimborso di metà del costo) |
 | Pulsante **Potenzia** (icona nella Casella del municipio) | Porta il municipio al livello successivo, quando gli obiettivi del livello sono compiuti |
@@ -934,10 +1042,11 @@ mappa vedi il suo stato e quanta energia produce o consuma.
 
 ### Lingue
 
-Il gioco è in **italiano, inglese, tedesco, francese e spagnolo**. Nelle **Impostazioni** (menu iniziale o menu di
-pausa) la voce **Lingua** la cambia al volo, senza riavviare la partita, e la scelta resta salvata. Al primo avvio il
-gioco usa la lingua del sistema se è una di queste cinque, altrimenti l'inglese. Nella versione web si può aprire
-direttamente una lingua aggiungendo `?lingua=it` (oppure `en`, `de`, `fr`, `es`) all'indirizzo.
+Il gioco è in **undici lingue**: italiano, inglese, tedesco, francese, spagnolo, portoghese (Brasile), polacco, russo, cinese
+semplificato, giapponese e coreano. Nelle **Impostazioni** (menu iniziale o menu di pausa) la voce **Lingua** la cambia al volo,
+senza riavviare la partita, e la scelta resta salvata. Al primo avvio il gioco usa la lingua del sistema se è una di queste,
+altrimenti l'inglese. Nella versione web si può aprire direttamente una lingua aggiungendo `?lingua=it` (oppure `en`, `de`, `fr`,
+`es`, `pt`, `pl`, `ru`, `zh`, `ja`, `ko`) all'indirizzo.
 
 ### Impostazioni
 
@@ -1000,12 +1109,15 @@ La disposizione si sceglie da sola; nelle Impostazioni si può passare da quella
 - **Goccia barrata**: **senz'acqua**, il quartiere riceve meno di metà dell'acqua che gli serve.
 - **Goccia torbida**: il pozzo è fermo, **falda inquinata** da una discarica vicina.
 - **Cumulo con la freccia**: **discarica piena**, i rifiuti vanno fuori città a pagamento.
+- **Fiamme** sopra una costruzione: è in corso un **incendio** (vedi [Emergenze e disastri](#emergenze-e-disastri)).
 - **Distintivo grigio con la pausa**: costruzione **sospesa** da te.
 - **Distintivo verde con due frecce**: costruzione con **priorità alta**.
 - **Luci di notte**: col buio quartieri e municipio accendono le luci. Una costruzione senza corrente resta al
   buio: un quartiere spento di notte è un campanello d'allarme.
 
 ### Consigli per la prima partita
+
+Il modo più semplice di cominciare è [Impara](#impara-a-giocare). Se preferisci una partita libera:
 
 1. Metti in pausa e guarda la mappa: le **colline** sono buone per l'eolico, i **giacimenti** scuri servono alle
    miniere. A ovest c'è il **ponte**: da lì arrivano la corrente e le merci da fuori.
@@ -1057,6 +1169,9 @@ La disposizione si sceglie da sola; nelle Impostazioni si può passare da quella
     laboratori non restano mai fermi. Gli ingegneri servono ai laboratori, e da cittadina li forma l'università.
 25. Tieni i **quartieri** ad almeno 6 caselle da centrali, industrie pesanti e discariche: lì vicino l'aria è peggiore.
 26. Tieni da parte denaro e un po' di materiali per le **riparazioni**, e guarda ogni tanto la vista **Condizione**.
+27. Da paese costruisci una **caserma dei pompieri** vicino a una fonte d'acqua e al centro della città, e controlla la vista
+    **Pompieri**: un incendio lontano arriva a bruciare anche le costruzioni vicine.
+28. Prima di arrivare a **200 abitanti** metti in coda la ricerca **Depurazione**: gli scarichi di una città grande inquinano.
 
 ## Salvataggi
 
@@ -1065,7 +1180,7 @@ La disposizione si sceglie da sola; nelle Impostazioni si può passare da quella
 - **Salvataggio rapido**: **F5** salva, **F9** riprende da lì. Ce n'è uno per partita e si sovrascrive ogni volta.
   Sul tablet è nel menu di pausa.
 - **Salvataggi automatici**: all'inizio di ogni giorno di gioco, oppure ogni 3 o 7 giorni, o mai (Impostazioni);
-  restano gli ultimi tre.
+  restano gli ultimi tre. Su **Android** la partita si salva da sola anche quando esci dall'app o passi a un'altra.
 - **Carica partita** (menu iniziale e menu di pausa): tutti i salvataggi, raggruppati per partita, con giorno,
   denaro, abitanti e data. Da qui puoi **caricare**, **rinominare** un salvataggio con nome o **eliminarne** uno.
 - **Continua** (menu iniziale) riprende il salvataggio più recente, di qualunque tipo.
@@ -1139,6 +1254,11 @@ si caricano.
 **Dalla 0.18.0** il formato cambia di nuovo: usura, reattori e scioperi. I salvataggi delle versioni precedenti si
 caricano con tutte le costruzioni come nuove. Un salvataggio della 0.18.0 non si apre nelle versioni precedenti.
 
+**Dalla 0.19.0** il formato cambia di nuovo: emergenze, quartieri, mappe e scenari. I salvataggi delle versioni precedenti si
+caricano: la mappa resta quella che avevi, i disastri sono spenti e i terreni sono puliti. Un salvataggio della 0.19.0 non si
+apre nelle versioni precedenti. Su **Linux** le impostazioni (lingua, volume, dimensione dell'interfaccia) stanno ora nel file
+`preferenze.json`, accanto ai salvataggi.
+
 I salvataggi di una versione alpha potrebbero non funzionare con la versione successiva: lo scrive il
 [changelog](CHANGELOG.md) quando succede.
 
@@ -1146,18 +1266,16 @@ I salvataggi di una versione alpha potrebbero non funzionare con la versione suc
 
 Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 
-- **Emergenze**: incendi e pompieri, proteste e, per chi li sceglie, disastri naturali.
-- **Quartieri e servizi**: più varietà fra i quartieri della città.
-- **Mappe nuove**: mappe di dimensioni diverse, una mappa diversa a ogni partita, fiumi e ponti, e una minimappa.
-- **Più lingue**: russo, cinese, giapponese, coreano, portoghese e polacco.
-- **Tutorial a livelli**: una guida all'inizio, poi livelli con poche costruzioni alla volta, spiegate con esempi.
-- **Beta**: dopo il tutorial il gioco passa alla fase beta, con tutte le parti principali.
+- **Beta**: tutte le parti principali ci sono; si sistemano errori ed equilibrio del gioco, anche con i vostri commenti.
+- **Altri scenari**: una valle senza strade, una siccità, una rete elettrica vecchia.
+- **Un giro in macchina** per le strade della tua città.
 - **Dopo la 1.0**: più città collegate fra loro e la vista isometrica.
 
 ## Problemi noti
 
-- Le versioni per **Windows** e **macOS** non sono ancora state provate su computer veri: se qualcosa non va,
-  [segnalalo](#segnalare-un-problema-o-unidea).
+- La versione per **macOS** non è ancora stata provata su un Mac vero, e quella per **Windows** solo in parte: se qualcosa non
+  va, [segnalalo](#segnalare-un-problema-o-unidea).
+- La mappa **grande** può andare a scatti sui telefoni e sui computer meno recenti: scegli la media.
 - La versione **Android** si installa a mano, fuori dal Play Store.
 - La disposizione per **telefono** è stata provata su schermi simulati e su un telefono Android vero, non ancora nel
   browser di un telefono. Se qualcosa non va, [segnalalo](#segnalare-un-problema-o-unidea).
@@ -1167,8 +1285,8 @@ Cosa è già previsto, più o meno in quest'ordine. I piani possono cambiare.
 - È una **alpha**: l'equilibrio del gioco (costi, produzione, crescita, traffico) cambia ancora da una versione
   all'altra. Le industrie producono molto in poche ore: se i loro piazzali si riempiono, costruisci presto un
   autoparco.
-- Le traduzioni in tedesco, francese e spagnolo non sono ancora state rilette da una persona di madrelingua: le
-  segnalazioni di errori sono benvenute.
+- Le traduzioni, tranne l'italiano, non sono ancora state rilette da una persona di madrelingua: le segnalazioni di errori
+  sono benvenute, soprattutto per portoghese, polacco, russo, cinese, giapponese e coreano, che sono nuove.
 
 ## Versioni
 
@@ -1204,7 +1322,8 @@ Nel gioco la pagina **Crediti** si apre dal menu iniziale.
 Ideazione e realizzazione di **Marco Scarlino**, con Unity e con l'aiuto di strumenti di intelligenza artificiale
 per il codice, la grafica e le traduzioni.
 
-Caratteri: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (licenza Bitstream Vera).
+Caratteri: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (licenza Bitstream Vera), Noto Sans CJK per cinese, giapponese e
+coreano (SIL Open Font License 1.1).
 
 Musica ed effetti sonori sono sintetizzati nota per nota da un programma scritto per il gioco: nessun campione di
 terzi, nessuna musica generata con l'intelligenza artificiale.

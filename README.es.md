@@ -2,7 +2,7 @@
   <img src="immagini/logo.png" alt="Logo de Voltvale: Energy Grid Tycoon" width="700">
 </p>
 
-🇮🇹 [Italiano](README.it.md) · 🇬🇧 [English](README.md) · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇪🇸 Español
+🇮🇹 [Italiano](README.it.md) · 🇬🇧 [English](README.md) · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇪🇸 Español · 🇧🇷 [Português](README.pt.md) · 🇵🇱 [Polski](README.pl.md) · 🇷🇺 [Русский](README.ru.md) · 🇨🇳 [简体中文](README.zh.md) · 🇯🇵 [日本語](README.ja.md) · 🇰🇷 [한국어](README.ko.md)
 
 # ⚡ Voltvale: Energy Grid Tycoon
 
@@ -14,7 +14,7 @@
 [![Última actualización](https://img.shields.io/github/release-date-pre/scrnetto/voltvale?label=%C3%BAltima%20actualizaci%C3%B3n&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Descargas](https://img.shields.io/github/downloads/scrnetto/voltvale/total?label=descargas&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Licencia](https://img.shields.io/badge/licencia-gratuito%2C%20todos%20los%20derechos%20reservados-lightgrey)](LICENSE.md)
-[![Idiomas](https://img.shields.io/badge/idiomas-it%20%7C%20en%20%7C%20de%20%7C%20fr%20%7C%20es-009246)](#idiomas)
+[![Idiomas](https://img.shields.io/badge/idiomas-11-009246)](#idiomas)
 [![Hecho con Unity](https://img.shields.io/badge/hecho%20con-Unity%206-1d2330?logo=unity)](https://unity.com/)
 [![Sitio oficial](https://img.shields.io/badge/sitio-voltvale.it-f2c230)](https://voltvale.it/es/)
 
@@ -23,7 +23,9 @@ noche, mucha por la tarde. Construye centrales, plantas solares, parques eólico
 líneas eléctricas y carreteras, encuentra gente que trabaje en ellas, turno tras turno, forma obreros, técnicos e
 ingenieros en tus escuelas, investiga tecnologías nuevas, da de comer a todos, calienta las casas en
 invierno, extrae petróleo y gas, lleva el agua a las casas y quita la basura de las calles, lleva mercancías y materiales en camión sin atascar el tráfico, y haz crecer tu aldea hasta **400 habitantes en dos años
-de juego**, sin apagones continuos, sin deudas y sin ahogarla en contaminación.
+de juego**, sin apagones continuos, sin deudas y sin ahogarla en contaminación. ¿Es tu primera
+vez? **Once niveles** te enseñan el juego poco a poco; después hay **mapas más grandes** y **siete escenarios** con reglas
+propias.
 
 Un juego original de **Marco Scarlino**. Gratuito. Sitio oficial: **[voltvale.it](https://voltvale.it/es/)**.
 
@@ -31,13 +33,19 @@ Un juego original de **Marco Scarlino**. Gratuito. Sitio oficial: **[voltvale.it
 
 ## Tráiler
 
-[![Tráiler de Voltvale: haz clic para ver el vídeo completo de un minuto](immagini/trailer-es.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)
+[![Tráiler de Voltvale: haz clic para ver el vídeo completo](immagini/trailer-es.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)
 
-**[▶ Ver el tráiler (1 minuto)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)** ·
+**[▶ Ver el tráiler (74 segundos)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)** ·
 también en [italiano](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4),
 [inglés](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4),
-[alemán](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4) y
-[francés](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4)
+[alemán](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4),
+[francés](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4),
+[portugués](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pt.mp4),
+[polaco](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pl.mp4),
+[ruso](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ru.mp4),
+[chino](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-zh.mp4),
+[japonés](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ja.mp4) y
+[coreano](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ko.mp4)
 
 > **Estado: en desarrollo (alpha).** Se puede jugar de principio a fin, pero aún faltan muchas cosas y algunas
 > pueden no funcionar. Cada aviso ayuda: consulta
@@ -98,17 +106,21 @@ En Linux se comprueba con `sha256sum -c --ignore-missing SHA256SUMS.txt`, en mac
 
 ## Cómo se juega
 
-El juego se abre con el **menú de inicio**: **Nueva partida**, donde eliges el nombre de la ciudad y la dificultad
-(consulta [Nueva partida](#nueva-partida)), o **Continuar** para retomar tu última partida guardada. La partida empieza el **domingo 18 de octubre de 2020** a las 8 y arranca **en pausa**: pulsa
+La primera vez, el juego te pregunta **«¿Quieres aprender a jugar?»**: con «Sí» empieza el primer nivel de
+[Aprender](#aprende-a-jugar); con «No» te quedas en el **menú de inicio**. Desde ahí puedes abrir **Aprender**, los
+[**Escenarios**](#escenarios) o una **Nueva partida**, donde eliges el nombre de la ciudad, la dificultad, los desastres y el
+mapa (consulta [Nueva partida](#nueva-partida)), o pulsar **Continuar** para retomar tu última partida guardada. La partida
+empieza el **domingo 18 de octubre de 2020** a las 8 y arranca **en pausa**: pulsa
 **Espacio** para que corra el tiempo. A velocidad 1× una hora de juego dura un segundo, y puedes acelerar a 2× y
 4×. Las estaciones siguen el calendario: empiezas en otoño, y en invierno los días son más cortos y el cielo está
 más nublado. La barra de arriba muestra el día de la partida, el día de la semana, la fecha y la hora, por ejemplo
 «Día 1 · dom 18/10/2020 · 08:00».
 
-- **Objetivo**: llegar a **400 habitantes** con la contaminación **por debajo del límite** en **2 años**. Después de
-  la victoria puedes **seguir jugando**, sin límite de tiempo.
+- **Objetivo**: llegar a **400 habitantes** con la contaminación **por debajo del límite** en **2 años** (los
+  mapas más grandes piden más habitantes y te dan más años: consulta [Mapas, ríos y puentes](#mapas-ríos-y-puentes)).
+  Después de la victoria puedes **seguir jugando**, sin límite de tiempo.
 - **Derrota**: si tu dinero se queda en números rojos **30 días seguidos**, si la ciudad se queda con **menos de 5
-  habitantes durante 14 días seguidos**, o si se acaban los 2 años antes de la victoria.
+  habitantes durante 14 días seguidos**, o si se acaba el tiempo antes de la victoria.
 - **El ayuntamiento crece**: de **aldea** a **pueblo**, **villa** y **ciudad**, cumpliendo pequeños objetivos. Cada
   nivel desbloquea edificios nuevos: consulta
   [Niveles del ayuntamiento y objetivos](#niveles-del-ayuntamiento-y-objetivos).
@@ -154,6 +166,8 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
   [Educación](#educación) e [Investigación](#investigación).
 - **Niveles de los edificios**: plantas solares, parques eólicos, baterías, centrales, minas, industrias, pozos y granjas
   se mejoran hasta el nivel III y producen más. Consulta [Niveles de los edificios](#niveles-de-los-edificios).
+- **Emergencias**: los edificios pueden incendiarse, y una ciudad descontenta durante mucho tiempo protesta. Consulta
+  [Emergencias y desastres](#emergencias-y-desastres).
 - **Petróleo y gas**: bajo el mapa hay yacimientos que explotar con pozos, y el crudo se convierte en combustible y
   betún en la refinería. Consulta [Petróleo y gas](#petróleo-y-gas).
 - **Transición energética**: con la investigación, las casas se calientan con bombas de calor o con el calor de las
@@ -162,17 +176,69 @@ más nublado. La barra de arriba muestra el día de la partida, el día de la se
 - **Recursos a la vista**: energía, comida, agua y habitantes están siempre en la barra de arriba, con una flecha y un
   color que dicen cómo van. Consulta [Recursos a la vista](#recursos-a-la-vista).
 
+### Aprende a jugar
+
+- **Aprender**, en el menú de inicio, abre **once niveles**, cada uno con una ciudad ya preparada, un objetivo y unos pocos
+  edificios nuevos: Primera luz, El viento, Carbón y humo, Mercancías y carreteras, Dar de comer, La gente, El puente, El
+  frío, Agua y residuos, Escuelas e investigación, Averías y emergencias. Al completar uno se abre el siguiente.
+- En el **primer nivel** una **guía** te dice las cosas de una en una, y un marco amarillo señala el botón o la casilla que
+  hay que usar. El resto del juego funciona igual que siempre, y la guía espera. **Saltar la guía** la cierra.
+- Una **ficha** explica cada edificio nuevo; puedes volver a leerla desde el panel **Objetivos**. La primera vez que hay un
+  apagón, que la gente se va o que falta algo, un recuadro explica por qué y qué hacer.
+- Cada nivel tiene dos **estrellas** opcionales. En los tres primeros niveles no se puede perder: si te quedas sin dinero,
+  llega una ayuda. Desde el cuarto puedes perder, y volver a intentarlo.
+- Al completar los once se abre el examen final, el escenario **Adiós al carbón**.
+
 ### Nueva partida
 
 **Nueva partida** (desde el menú de inicio o el menú de pausa) abre una pantalla donde eliges:
 
 - el **nombre de la ciudad**: el juego propone uno, el botón del dado propone otro, o escribes el tuyo. El
   ayuntamiento lleva el nombre de la ciudad;
-- la **dificultad**: **fácil** (dinero inicial ×1,5, mantenimiento ×0,8, la mitad de desgaste, sin averías ni
-  huelgas), **normal** o **difícil** (dinero inicial ×0,7, mantenimiento ×1,2).
+- la **dificultad**: **fácil** (dinero inicial ×1,5, mantenimiento ×0,8, la mitad de desgaste, sin averías,
+  huelgas, incendios ni protestas), **normal** o **difícil** (dinero inicial ×0,7, mantenimiento ×1,2);
+- los **desastres** naturales: ninguno, raros (uno cada dos años de media) o frecuentes (cada año). Consulta
+  [Emergencias y desastres](#emergencias-y-desastres);
+- el **mapa**: pequeño, mediano o grande, distinto en cada partida, o el **clásico**, el de las versiones anteriores. Una
+  **vista previa** lo muestra antes de empezar. La **semilla** es el número que lo genera: la misma semilla da siempre el
+  mismo mapa, así que puedes volver a jugarlo o pasárselo a alguien.
 
-Las opciones «Desastres» y «Tamaño del mapa» ya están, pero por ahora los desastres están desactivados y hay un solo
-mapa.
+### Mapas, ríos y puentes
+
+| Mapa | Casillas | Ganas con | En | Dinero inicial |
+|---|---|---|---|---|
+| **Pequeño** y **Clásico** | 32 × 24 | 400 habitantes | 2 años | normal |
+| **Mediano** | 64 × 48 | 600 habitantes | 3 años | +25 % |
+| **Grande** | 128 × 96 | 900 habitantes | 4 años | +50 % |
+
+- **Ríos**: el mapa mediano tiene un río, el grande uno o dos. Una carretera que lo cruza es un **puente**: cuesta 4 veces lo
+  que una casilla normal y pide 4 de cemento y 6 de madera. Las líneas eléctricas lo cruzan sin puente. El río es agua dulce:
+  puedes construir una toma a su lado, como en un lago.
+- **Yacimientos lejanos**: en el mapa mediano hay 2 o 3 grupos de yacimientos lejos del ayuntamiento, en el grande de 6 a 8.
+  Para usarlos hacen falta carreteras, líneas y camiones.
+- **Minimapa**: en los mapas mediano y grande, con el botón del mapa o la tecla **N**. Haz clic o arrastra para mover la
+  vista.
+- El mapa grande necesita un ordenador o un teléfono reciente.
+
+### Escenarios
+
+**Escenarios**, en el menú de inicio, abre partidas con una ciudad ya en marcha, reglas propias y etapas que alcanzar a
+tiempo. La dificultad es fija. Según el día en que ganes, consigues una medalla de **bronce**, **plata** u **oro**, y la lista
+recuerda tu mejor resultado.
+
+| Escenario | Qué pasa |
+|---|---|
+| **Recién llegados** | Llegan trescientas personas en grupos, semana tras semana: dales casa a todas y mantén el balance en positivo |
+| **Invierno largo** | Un invierno tres meses más largo y más frío, con el gas y la comida de fuera mucho más caros |
+| **Crisis del gas** | Durante 120 días el gas cuesta ocho veces más: pasa diez días de invierno sin comprarlo, con las casas calientes |
+| **Pocos técnicos** | Edificios desgastados y una sola cuadrilla: déjalo todo otra vez en buen estado |
+| **Una ciudad por reconstruir** | Una tormenta ha derribado 26 edificios: reconstrúyelos y vuelve a dar casa a todos |
+| **La isla** | Un cable delgado y un puente: llega a 250 habitantes y luego pasa 30 días sin comprar energía |
+| **Adiós al carbón** | El examen final de Aprender: demuele cinco centrales de carbón sin dejar la ciudad a oscuras |
+
+- **Escombros**: en algunos escenarios hay edificios derrumbados. Puedes **retirar** los escombros de la casilla (100, 8 horas
+  de trabajo de una cuadrilla) o **reconstruir** ahí el mismo edificio a mitad de precio y con la mitad de los materiales.
+  Mientras haya escombros, en la casilla no se construye nada más, y no pasan carreteras ni líneas.
 
 ### Niveles del ayuntamiento y objetivos
 
@@ -192,9 +258,9 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
 | Nivel | Edificios |
 |---|---|
 | **I aldea** | líneas, caminos de tierra, barrios, plantas solares, parques eólicos, centrales y minas de carbón, baterías, granjas, parques, pozos, centros de recogida, vertederos, escuelas profesionales |
-| **II pueblo** | carreteras asfaltadas, almacenes, parques de camiones, aserraderos, canteras, invernaderos, almacenes frigoríficos, pesqueros, centrales de gas, centrales térmicas de leña, Mercado, Taller, torres de agua, tomas del lago, institutos técnicos, laboratorios, pozos de petróleo y de gas, minas de cobre, depósitos; fuentes de agua de nivel II; nivel II de los edificios |
-| **III villa** | cementeras, transformadores, hospitales, universidades; fuentes de agua de nivel III; nivel III de los edificios. Con la investigación: avenidas, bombeo, desalinizadoras, líneas de nivel III, el acumulador de calor y la refinería (consulta [Investigación](#investigación)) |
-| **IV ciudad** | el pozo del ayuntamiento llega más lejos; refinería de nivel III. Con la investigación: el reactor modular (consulta [Reactor modular](#reactor-modular)) |
+| **II pueblo** | carreteras asfaltadas, almacenes, parques de camiones, aserraderos, canteras, invernaderos, almacenes frigoríficos, pesqueros, centrales de gas, centrales térmicas de leña, Mercado, Taller, torres de agua, tomas del lago, institutos técnicos, laboratorios, pozos de petróleo y de gas, minas de cobre, depósitos, parques de bomberos; fuentes de agua de nivel II; nivel II de los edificios, los barrios y la escuela profesional |
+| **III villa** | cementeras, transformadores, hospitales, universidades; fuentes de agua de nivel III; nivel III de los edificios y los barrios; nivel II del hospital. Con la investigación: avenidas, bombeo, desalinizadoras, líneas de nivel III, el acumulador de calor, la refinería, la planta de reciclaje, la planta incineradora, la depuradora y la descontaminación de suelos (consulta [Investigación](#investigación)) |
+| **IV ciudad** | el pozo del ayuntamiento llega más lejos; refinería y hospital de nivel III. Con la investigación: el reactor modular (consulta [Reactor modular](#reactor-modular)) |
 
 - En la lista, los edificios aún bloqueados están apagados, con un **candado**; al pasar el ratón por encima se lee
   el nivel que hace falta, o «Requiere la investigación …». El **Mercado** se construye una sola vez por ciudad: después del primero se vuelve gris.
@@ -244,6 +310,14 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
 - Algunos niveles piden una investigación: la planta solar II **Paneles eficientes** y la III **Paneles avanzados**,
   el parque eólico II **Turbinas más altas**, la batería II **Baterías más grandes**, la central de carbón II
   **Calderas eficientes**.
+- Los **barrios** mejorados alojan a más gente en la misma casilla: de 10 a **16** en el nivel II y **24** en el III. El
+  mantenimiento crece con los habitantes.
+  - El **nivel II** (350, 10 de madera y 25 de cemento, 24 horas) pide el ayuntamiento a nivel de pueblo, felicidad 55 y agua
+    para al menos el 95 % de los habitantes;
+  - el **nivel III** (700, 50 de cemento y 5 de cobre, 48 horas) pide el ayuntamiento a nivel de villa, felicidad 65, la misma
+    agua y un parque o una escuela a 4 casillas como máximo.
+- **Hospital** y **escuelas**: el nivel II multiplica por 1,6 las personas que atienden o forman, y el III por 2,4, con un
+  puesto cualificado más por nivel.
 - Los edificios mejorados tienen un dibujo propio para cada nivel, y el panel Casilla muestra el nivel actual y las
   horas de la mejora en curso.
 
@@ -293,6 +367,25 @@ El ayuntamiento crece con la ciudad: **I aldea**, **II pueblo**, **III villa**, 
   - **resistir**: la huelga se hace, y la felicidad pierde 8 puntos.
 - La primera no llega antes de dos meses de partida, y entre una y otra pasan al menos dos meses. En dificultad fácil no
   hay huelgas.
+
+### Emergencias y desastres
+
+- **Incendios**: pueden arder los barrios, las centrales de carbón y de gas, las baterías, los depósitos, los pozos de
+  petróleo y de gas, la refinería, los aserraderos y las plantas de biogás, de reciclaje e incineradoras. Pasa más a menudo
+  con el estado por debajo del 60 %, con calor y en las centrales forzadas por encima del máximo. Un edificio en llamas se
+  para, se daña y puede incendiar a los vecinos. Si ningún camión de bomberos apaga el fuego, la ciudad pierde **5 puntos de
+  felicidad**.
+- **Parque de bomberos** (pestaña Ciudad, desde pueblo; 1500, 15 de madera y 25 de cemento, 36 horas): el **camión de
+  bomberos** sale solo y va por carretera, con el tráfico de esa hora. Tarda 2 horas en apagar un incendio, el doble si el
+  parque no está en el radio de una fuente de agua. La vista **Bomberos** muestra en cuántas horas llega.
+- **Protestas**: diez días seguidos con la felicidad por debajo de 25 llevan a una protesta de 24 horas, sin impuestos y con la
+  mitad del trabajo hecho. El aviso llega al quinto día; los impuestos bajos detienen la cuenta.
+- **Desastres naturales**, si los has elegido en [Nueva partida](#nueva-partida): uno al año como máximo, nunca en los primeros
+  120 días.
+  - **Huracán**, en otoño, con dos días de aviso: corta líneas y daña aerogeneradores y paneles solares;
+  - **terremoto**, sin aviso: daña los edificios y las líneas alrededor del epicentro;
+  - **tsunami**, con seis horas de aviso: golpea las costas.
+- En dificultad fácil no hay incendios ni protestas.
 
 ### Conexiones con tierra firme
 
@@ -390,6 +483,8 @@ Los edificios necesitan gente que los haga funcionar.
   - en los **problemas en curso** del registro de eventos, «Faltan técnicos: N puestos sin cubrir» (u obreros, o
     ingenieros) y las escuelas sin profesores;
   - en la pestaña **Ciudad** de los gráficos, obreros, técnicos e ingenieros hora a hora.
+- Las escuelas se mejoran hasta el nivel III: más estudiantes en el mismo edificio (consulta
+  [Niveles de los edificios](#niveles-de-los-edificios)).
 
 ### Investigación
 
@@ -398,7 +493,7 @@ Los edificios necesitan gente que los haga funcionar.
   de 8 a 17 de lunes a viernes, se construye en llanura o colina y cuesta 2500, 40 de cemento y 10 de cobre (48 horas).
   Se pueden tener **como máximo dos** por ciudad: sus puntos se suman.
 - Panel **Investigación** (tecla **C** o el botón del tubo de ensayo, arriba; en el teléfono desde la hoja **Más**):
-  las **27 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
+  las **30 investigaciones** en tres columnas, **Energía y red**, **Ciudad** e **Industria y transporte**. Arriba, la
   investigación en curso con su barra, los puntos al día y los días que faltan, y la cola.
 - **Una investigación cada vez**: las demás van **a la cola** (hasta cuatro) y empiezan solas, por orden. Iniciarla o
   ponerla en cola cuesta en el acto un poco de dinero, de 300 a 1200; el precio de verdad son los puntos, de 100 a 400,
@@ -422,13 +517,16 @@ Los edificios necesitan gente que los haga funcionar.
 | Ciudad | **Aislamiento de viviendas** | barrios: −15 % de demanda de calor |
 | Ciudad | **Medicina preventiva** | −20 % de enfermedades |
 | Ciudad | **Desalinización** | desbloquea la desalinizadora |
-| Ciudad | **Reciclaje** | −20 % de residuos producidos |
+| Ciudad | **Reciclaje** | −20 % de residuos producidos; desbloquea la planta de reciclaje |
+| Ciudad | **Valorización energética** (después de Reciclaje) | desbloquea la planta incineradora |
+| Ciudad | **Depuración** | desbloquea la depuradora |
+| Ciudad | **Descontaminación de suelos** | las cuadrillas pueden descontaminar terrenos contaminados y vertederos llenos |
 | Ciudad | **Fertilizantes** | las granjas usan un poco de gas y cosechan un 20 % más |
 | Ciudad | **Bombas de calor** (después de Aislamiento de viviendas) | los barrios se calientan con electricidad en lugar de gas |
 | Ciudad | **Bombas de alto rendimiento** (después de Bombas de calor) | las bombas dan el mismo calor con menos electricidad |
 | Ciudad | **Biogás** | desbloquea la planta de biogás |
 | Industria y transporte | **Prospección** | muestra la reserva de carbón, piedra, petróleo y gas antes de construir la mina, la cantera o el pozo |
-| Industria y transporte | **Extracción profunda** (después de Prospección) | minas y canteras construidas después: +30 % de reserva |
+| Industria y transporte | **Extracción profunda** (después de Prospección) | minas y pozos construidos después: +30 % de reserva |
 | Industria y transporte | **Logística** | camiones: +20 % de carga |
 | Industria y transporte | **Avenidas** | desbloquea la avenida |
 | Industria y transporte | **Estudios sísmicos** (después de Prospección) | muestra los yacimientos profundos de petróleo y gas |
@@ -449,9 +547,9 @@ Cada edificio con personal tiene su propio horario, que muestra el panel **Casil
 
 | Horario | Edificios | Personas por puesto |
 |---|---|---|
-| **Siempre abierto, 3 turnos (6, 14, 22)** | centrales de carbón y de gas, reactores modulares, centrales térmicas de leña, minas de carbón y de cobre, hospitales, almacenes frigoríficos, parques de camiones, bombeo, desalinizadoras | unas 4: un puesto cubierto día y noche necesita tres turnos más los días de descanso |
+| **Siempre abierto, 3 turnos (6, 14, 22)** | centrales de carbón y de gas, reactores modulares, centrales térmicas de leña, minas de carbón y de cobre, hospitales, almacenes frigoríficos, parques de camiones, bombeo, desalinizadoras, depuradoras, plantas incineradoras, parques de bomberos | unas 4: un puesto cubierto día y noche necesita tres turnos más los días de descanso |
 | **Abierto 8–17, de lunes a viernes** | aserraderos, canteras, cementeras, almacenes, escuelas, laboratorios | 1 |
-| **Abierto 8–17, todos los días** | granjas, pesqueros, invernaderos, parques, talleres, centros de recogida, los servicios de los barrios | unas 1,4, por los días libres |
+| **Abierto 8–17, todos los días** | granjas, pesqueros, invernaderos, parques, talleres, centros de recogida, plantas de reciclaje, los servicios de los barrios | unas 1,4, por los días libres |
 
 - Una central de carbón con todos los puestos cubiertos emplea a unas **17 personas**: tenlo en cuenta al construir
   barrios.
@@ -490,8 +588,8 @@ en rojo cuando se están acabando.
 - **Salud** (el corazón): baja con la contaminación, el hambre, las casas frías, la falta de agua y los residuos en
   la calle. **Los enfermos se quedan en casa**, así que hay
   menos trabajadores, y una ciudad poco sana también es menos feliz.
-- **Hospital** (llanura): atiende hasta 250 habitantes, necesita personal y consume electricidad. Durante un apagón
-  no atiende a nadie. Imprescindible si apuestas por el carbón.
+- **Hospital** (llanura): atiende hasta 250 habitantes (400 en el nivel II, 600 en el III), necesita personal y consume
+  electricidad. Durante un apagón no atiende a nadie. Imprescindible si apuestas por el carbón.
 - **Parque** (llanura o colina): hace más feliz a la gente. Cuenta más en una ciudad pequeña: cada parque vale +3
   por cada 100 habitantes, hasta +10.
 - **Impuestos**: son el impuesto sobre la renta de quien trabaja, en tres niveles, bajos, normales y altos, con el
@@ -675,6 +773,9 @@ que tienes y para los nuevos.
     pesan menos en la red. Hace falta al menos una torre.
 - **Sin agua**: el agua que falta quita hasta **15 puntos de felicidad** («Falta de agua» en la información) y
   empeora la **salud**. Los barrios que reciben menos de la mitad del agua que necesitan muestran una gota tachada.
+- **Aguas residuales**: a partir de **200 habitantes** las aguas residuales sin depurar contaminan; poco antes llega un aviso.
+  La **depuradora** (desde villa, con la investigación Depuración; 1800, 50 de cemento y 3 de cobre, 40 horas) trata las aguas
+  residuales de 250 habitantes y consume electricidad.
 - Las familias pagan al ayuntamiento la **factura del agua** que reciben, con la tarifa elegida en el panel de las
   familias.
 
@@ -695,6 +796,15 @@ que tienes y para los nuevos.
   - **no se puede demoler** mientras contenga residuos.
 - **Residuos en la calle**: cuando en la calle queda más de un día de residuos, la ciudad pierde hasta **10 puntos de
   felicidad** y algo de salud.
+- **Planta de reciclaje** (pestaña Servicios, desde villa, con la investigación Reciclaje; 1200 y 30 de cemento, 24 horas):
+  trata hasta 1 tonelada de residuos por hora y recupera **plástico** y **cobre**; queda un 40 %, que va al vertedero.
+- **Planta incineradora** (pestaña Servicios, desde villa, con la investigación Valorización energética; 2500, 60 de cemento y
+  5 de cobre, 48 horas): quema hasta 2 toneladas de residuos por hora, da un poco de electricidad y **calienta las casas** a 4
+  casillas como máximo. Contamina un poco y deja cenizas para el vertedero.
+- **Terreno contaminado**: una central de carbón, una refinería o un pozo de petróleo dejan su casilla contaminada. Ahí no se
+  pueden poner casas, parques, escuelas, hospitales, fuentes de agua ni campos; centrales, industrias y carreteras, sí. La
+  **descontaminación** (investigación Descontaminación de suelos; 1500 y 240 horas de trabajo de una cuadrilla) la deja limpia
+  otra vez, y también elimina un vertedero lleno.
 - Las familias pagan la **tasa de basuras**, fija por habitante.
 - El panel **Agua y residuos** (tecla **U** o el botón del grifo arriba) muestra el agua necesaria y suministrada, los
   depósitos y las bombas, las casas fuera del radio, y los residuos producidos, recogidos, en la calle, en los
@@ -868,7 +978,7 @@ demanda cubierta en la última hora), **comida** (las reservas), **agua** (las c
 
 - El botón **Vistas** arriba a la izquierda del mapa (tecla **I**) colorea el mapa según un tema: **Tráfico**,
   **Red eléctrica**, **Agua**, **Residuos y vertederos**, **Yacimientos**, **Calefacción**,
-  **Contaminación**, **Salud**, **Empleo**, **Estado**, **Mercancías**, **Vecindario** o **Viento**. El resto del mapa se
+  **Contaminación**, **Salud**, **Empleo**, **Estado**, **Bomberos**, **Mercancías**, **Vecindario** o **Viento**. El resto del mapa se
   oscurece, y abajo a la izquierda una
   **leyenda** explica los colores y dice qué hay bajo el ratón. **Esc** apaga la vista.
   - **Tráfico**: las carreteras según su carga.
@@ -884,6 +994,7 @@ demanda cubierta en la última hora), **comida** (las reservas), **agua** (las c
   - **Salud**: cómo están los habitantes de los barrios, y los hospitales.
   - **Empleo**: puestos cubiertos y sin cubrir, edificios parados o cerrados.
   - **Estado**: lo desgastados que están los edificios, y los averiados.
+  - **Bomberos**: en cuántas horas llega el camión de bomberos a cada punto.
   - **Mercancías**: patios llenos y edificios parados por falta de material.
   - **Vecindario**: las molestias cerca de las casas y los lagos.
   - **Viento**: cuánto viento quitan los aerogeneradores ya colocados, las colinas y la dirección dominante.
@@ -954,6 +1065,7 @@ su estado y cuánta energía produce o consume.
 | **M** | Herramienta **Mejorar carretera**: camino de tierra → carretera asfaltada → avenida |
 | **L** | Herramienta **Mejorar línea**: líneas del nivel I → II → III |
 | **G** | Vista del tráfico |
+| **N** o el botón del mapa | Minimapa, en los mapas mediano y grande |
 | **I** o el botón **Vistas** (en el mapa, arriba a la izquierda) | Vistas del mapa: tráfico, red eléctrica, agua, estado, viento y las demás |
 | **J** o el botón **Transportes** (arriba) | Panel de transportes: personas, mercancías, carreteras más cargadas |
 | **E** o la campana (arriba) | Registro de eventos: problemas actuales e historial |
@@ -961,7 +1073,7 @@ su estado y cuánta energía produce o consume.
 | **K** o el botón de la balanza (arriba) | Panel del Mercado: comprar y vender materiales y comida |
 | **U** o el botón del grifo (arriba) | Panel Agua y residuos: agua, bombas, recogida y vertederos |
 | **P** o el botón del casco (arriba) | Panel Trabajo: prioridades de los trabajadores, mantenimiento, cortes rotativos, malestar |
-| **C** o el botón del tubo de ensayo (arriba) | Panel Investigación: la investigación en curso, la cola y las 27 investigaciones |
+| **C** o el botón del tubo de ensayo (arriba) | Panel Investigación: la investigación en curso, la cola y las 30 investigaciones |
 | Botón **Renombrar** (en el panel Casilla) | Cambia el nombre de una calle, un barrio, un hospital o un parque |
 | Botón **Demoler** (icono en el panel Casilla) | Demuele el edificio o la obra seleccionados (se devuelve la mitad del coste) |
 | Botón **Mejorar** (icono en el panel Casilla del ayuntamiento) | Sube el ayuntamiento al nivel siguiente, cuando los objetivos del nivel están cumplidos |
@@ -976,10 +1088,11 @@ su estado y cuánta energía produce o consume.
 
 ### Idiomas
 
-El juego está en **italiano, inglés, alemán, francés y español**. En los **Ajustes** (menú de inicio o menú de
-pausa), la opción **Idioma** lo cambia en cualquier momento, sin reiniciar; tu elección se guarda. La primera vez
-que lo abres, el juego usa el idioma de tu sistema si es uno de estos cinco, y si no, el inglés. En la versión web
-puedes abrir directamente un idioma añadiendo `?lingua=es` (o `it`, `en`, `de`, `fr`) a la dirección.
+El juego está en **once idiomas**: español, inglés, italiano, alemán, francés, portugués (Brasil), polaco, ruso, chino
+simplificado, japonés y coreano. En los **Ajustes** (menú de inicio o menú de pausa), la opción **Idioma** lo cambia en
+cualquier momento, sin reiniciar; tu elección se guarda. La primera vez que lo abres, el juego usa el idioma de tu sistema si
+es uno de estos, y si no, el inglés. En la versión web puedes abrir directamente un idioma añadiendo `?lingua=es` (o `it`,
+`en`, `de`, `fr`, `pt`, `pl`, `ru`, `zh`, `ja`, `ko`) a la dirección.
 
 ### Ajustes
 
@@ -1044,12 +1157,15 @@ La disposición se elige sola; en los Ajustes puedes cambiar entre la del teléf
 - **Gota tachada**: **sin agua**, el barrio recibe menos de la mitad del agua que necesita.
 - **Gota turbia**: el pozo está parado, **acuífero contaminado** por un vertedero cercano.
 - **Montón con la flecha**: **vertedero lleno**, los residuos se llevan fuera de la ciudad pagando.
+- **Llamas** sobre un edificio: hay un **incendio** (consulta [Emergencias y desastres](#emergencias-y-desastres)).
 - **Insignia gris con pausa**: edificio **suspendido** por ti.
 - **Insignia verde con dos flechas**: edificio con **prioridad alta**.
 - **Luces de noche**: al oscurecer, los barrios y el ayuntamiento encienden las luces. Un edificio sin electricidad
   se queda a oscuras: un barrio apagado de noche es una señal de alarma.
 
 ### Consejos para la primera partida
+
+La forma más fácil de empezar es [Aprender](#aprende-a-jugar). Si prefieres una partida libre:
 
 1. Pon pausa y mira el mapa: las **colinas** son buenas para la eólica, y los **yacimientos de carbón** oscuros son
    para las minas. Al oeste está el **puente**: por ahí llegan la electricidad y las mercancías de fuera.
@@ -1073,7 +1189,7 @@ La disposición se elige sola; en los Ajustes puedes cambiar entre la del teléf
 10. Vigila el gráfico **Energía** de abajo: si la línea roja (demanda) supera a la verde (producción), estás
     comprando electricidad o se acerca un apagón.
 11. Cuando las obras esperen mucho en la cola, construye un **Taller**.
-12. Cuando aparezca «Faltan camiones», construye un **parque de camiones**. Cuando la ciudad crezca, mira el
+12. Cuando aparezca «Faltan camiones», construye un **parque de camiones**. Cuando la ciudad crezca, mira la
     **vista del tráfico** (G) y mejora las carreteras más cargadas (M); no pongas avenidas justo al lado de los
     barrios.
 13. Mantén las centrales cerca del ayuntamiento o de un **transformador**: lejos pierden energía.
@@ -1104,6 +1220,10 @@ La disposición se elige sola; en los Ajustes puedes cambiar entre la del teléf
 25. Deja los **barrios** al menos a 6 casillas de centrales, industrias pesadas y vertederos: cerca de ellos el aire es
     peor.
 26. Reserva dinero y algunos materiales para las **reparaciones**, y mira de vez en cuando la vista **Estado**.
+27. Desde pueblo, construye un **parque de bomberos** cerca de una fuente de agua y del centro de la ciudad, y mira la vista
+    **Bomberos**: un incendio lejano tiene tiempo de pasar a los edificios de al lado.
+28. Antes de llegar a **200 habitantes**, pon en cola la investigación **Depuración**: las aguas residuales de una ciudad
+    grande contaminan.
 
 ## Partidas guardadas
 
@@ -1112,7 +1232,7 @@ La disposición se elige sola; en los Ajustes puedes cambiar entre la del teléf
 - **Guardado rápido**: **F5** guarda, **F9** vuelve a ese punto. Hay uno por partida y se sobrescribe cada vez. En
   tableta está en el menú de pausa.
 - **Guardados automáticos**: al principio de cada día de juego, o cada 3 o 7 días, o nunca (Ajustes); se
-  conservan los tres últimos.
+  conservan los tres últimos. En **Android** la partida también se guarda sola cuando sales de la aplicación o pasas a otra.
 - **Cargar partida** (menú de inicio y menú de pausa): todas tus partidas guardadas, agrupadas por partida, con día,
   dinero, habitantes y fecha. Desde aquí puedes **cargar**, **renombrar** una partida guardada con nombre o
   **borrar** una.
@@ -1193,6 +1313,11 @@ partidas guardadas anteriores se cargan.
 anteriores se cargan con todos los edificios como nuevos. Una partida guardada con la 0.18.0 no se abre en versiones
 anteriores.
 
+**Desde la 0.19.0** el formato cambia de nuevo: emergencias, barrios, mapas y escenarios. Las partidas guardadas de versiones
+anteriores se cargan: el mapa sigue siendo el que tenías, los desastres están desactivados y los terrenos están limpios. Una
+partida guardada con la 0.19.0 no se abre en versiones anteriores. En **Linux** los ajustes (idioma, volumen, tamaño de la
+interfaz) están ahora en el archivo `preferenze.json`, junto a las partidas guardadas.
+
 Las partidas guardadas de una versión alpha podrían no funcionar con la siguiente: el
 [changelog](CHANGELOG.md) lo dice cuando ocurre.
 
@@ -1200,19 +1325,17 @@ Las partidas guardadas de una versión alpha podrían no funcionar con la siguie
 
 Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 
-- **Emergencias**: incendios y bomberos, protestas y, para quien los elija, desastres naturales.
-- **Barrios y servicios**: más variedad entre los barrios de la ciudad.
-- **Mapas nuevos**: mapas de distintos tamaños, un mapa distinto en cada partida, ríos y puentes, y un minimapa.
-- **Más idiomas**: ruso, chino, japonés, coreano, portugués y polaco.
-- **Tutorial por niveles**: una guía al principio, y luego niveles con pocos edificios cada vez, explicados con
-  ejemplos.
-- **Beta**: después del tutorial el juego pasa a la fase beta, con todas las partes principales.
+- **Beta**: ya están todas las partes principales; se corrigen los errores y el equilibrio del juego, también con ayuda de tus
+  comentarios.
+- **Más escenarios**: un valle sin carreteras, una sequía, una red eléctrica vieja.
+- **Un paseo en coche** por las calles de tu ciudad.
 - **Después de la 1.0**: varias ciudades conectadas entre sí y una vista isométrica.
 
 ## Problemas conocidos
 
-- Las versiones para **Windows** y **macOS** aún no se han probado en ordenadores reales: si algo falla,
+- La versión para **macOS** aún no se ha probado en un Mac real, y la de **Windows** solo en parte: si algo falla,
   [avísanos](#informar-de-un-problema-o-proponer-una-idea).
+- El mapa **grande** puede ir a tirones en teléfonos y ordenadores menos recientes: elige el mediano.
 - La versión **Android** se instala a mano, fuera de Play Store.
 - La disposición para **teléfono** se ha probado en pantallas simuladas y en un teléfono Android real, todavía no
   en el navegador de un teléfono. Si algo falla, [avísanos](#informar-de-un-problema-o-proponer-una-idea).
@@ -1222,8 +1345,8 @@ Lo que ya está previsto, más o menos en este orden. Los planes pueden cambiar.
 - Es una **alpha**: el equilibrio del juego (costes, producción, crecimiento, tráfico) aún cambia de una versión a
   otra. Las industrias producen mucho en pocas horas: si sus patios se llenan, construye pronto un parque de
   camiones.
-- Las traducciones al alemán, francés y español aún no las ha revisado una persona nativa: los avisos de errores
-  son bienvenidos.
+- Ninguna traducción la ha revisado todavía una persona nativa: los avisos de errores son bienvenidos, sobre todo para el
+  portugués, el polaco, el ruso, el chino, el japonés y el coreano, que son nuevos.
 
 ## Versiones
 
@@ -1259,7 +1382,8 @@ En el juego, la página **Créditos** se abre desde el menú de inicio.
 Ideado y realizado por **Marco Scarlino**, con Unity y con la ayuda de herramientas de inteligencia artificial para
 el código, los gráficos y las traducciones.
 
-Fuentes: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (licencia Bitstream Vera).
+Fuentes: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (licencia Bitstream Vera), Noto Sans CJK para
+chino, japonés y coreano (SIL Open Font License 1.1).
 
 La música y los efectos de sonido se sintetizan nota a nota con un programa escrito para el juego: sin muestras de
 terceros y sin música generada con inteligencia artificial.

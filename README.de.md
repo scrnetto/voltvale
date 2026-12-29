@@ -2,7 +2,7 @@
   <img src="immagini/logo.png" alt="Logo von Voltvale: Energy Grid Tycoon" width="700">
 </p>
 
-🇮🇹 [Italiano](README.it.md) · 🇬🇧 [English](README.md) · 🇩🇪 Deutsch · 🇫🇷 [Français](README.fr.md) · 🇪🇸 [Español](README.es.md)
+🇮🇹 [Italiano](README.it.md) · 🇬🇧 [English](README.md) · 🇩🇪 Deutsch · 🇫🇷 [Français](README.fr.md) · 🇪🇸 [Español](README.es.md) · 🇧🇷 [Português](README.pt.md) · 🇵🇱 [Polski](README.pl.md) · 🇷🇺 [Русский](README.ru.md) · 🇨🇳 [简体中文](README.zh.md) · 🇯🇵 [日本語](README.ja.md) · 🇰🇷 [한국어](README.ko.md)
 
 # ⚡ Voltvale: Energy Grid Tycoon
 
@@ -14,7 +14,7 @@
 [![Letztes Update](https://img.shields.io/github/release-date-pre/scrnetto/voltvale?label=letztes%20update&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Downloads](https://img.shields.io/github/downloads/scrnetto/voltvale/total?label=downloads&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Lizenz](https://img.shields.io/badge/lizenz-kostenlos%2C%20alle%20rechte%20vorbehalten-lightgrey)](LICENSE.md)
-[![Sprachen](https://img.shields.io/badge/sprachen-it%20%7C%20en%20%7C%20de%20%7C%20fr%20%7C%20es-009246)](#sprachen)
+[![Sprachen](https://img.shields.io/badge/sprachen-11-009246)](#sprachen)
 [![Mit Unity gemacht](https://img.shields.io/badge/gemacht%20mit-Unity%206-1d2330?logo=unity)](https://unity.com/)
 [![Offizielle Website](https://img.shields.io/badge/website-voltvale.it-f2c230)](https://voltvale.it/de/)
 
@@ -23,7 +23,9 @@ Nacht, viel am Abend. Baue Kraftwerke, Solarparks, Windparks und Batterien, verb
 Straßen, finde Leute, die dort arbeiten, Schicht für Schicht, bilde in deinen Schulen Facharbeiter, Techniker und
 Ingenieure aus, erforsche neue Technologien, versorge alle mit Nahrung, halte im Winter die Häuser warm, fördere Öl und Gas, bring
 Wasser in die Häuser, schaff den Abfall von den Straßen, bringe Waren und Baustoffe mit Lkw ans Ziel, ohne den Verkehr lahmzulegen, und lass dein Dorf **innerhalb von zwei Spieljahren auf 400
-Einwohner** wachsen, ohne ständige Stromausfälle, ohne Schulden und ohne es in Abgasen zu ersticken.
+Einwohner** wachsen, ohne ständige Stromausfälle, ohne Schulden und ohne es in Abgasen zu ersticken. Neu
+dabei? **Elf Level** bringen dir das Spiel Stück für Stück bei; danach gibt es **größere Karten** und **sieben Szenarien**
+mit eigenen Regeln.
 
 Ein Originalspiel von **Marco Scarlino**. Kostenlos. Offizielle Website: **[voltvale.it](https://voltvale.it/de/)**.
 
@@ -31,13 +33,19 @@ Ein Originalspiel von **Marco Scarlino**. Kostenlos. Offizielle Website: **[volt
 
 ## Trailer
 
-[![Trailer von Voltvale: klicken, um das ganze einminütige Video zu sehen](immagini/trailer-de.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4)
+[![Trailer von Voltvale: klicken, um das ganze Video zu sehen](immagini/trailer-de.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4)
 
-**[▶ Trailer ansehen (1 Minute)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4)** ·
+**[▶ Trailer ansehen (74 Sekunden)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4)** ·
 auch auf [Italienisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4),
 [Englisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4),
-[Französisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4) und
-[Spanisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)
+[Französisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4),
+[Spanisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4),
+[Portugiesisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pt.mp4),
+[Polnisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pl.mp4),
+[Russisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ru.mp4),
+[Chinesisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-zh.mp4),
+[Japanisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ja.mp4) und
+[Koreanisch](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ko.mp4)
 
 > **Status: in Entwicklung (Alpha).** Das Spiel lässt sich von Anfang bis Ende spielen, aber vieles fehlt noch,
 > und manches funktioniert vielleicht nicht. Jede Meldung hilft: siehe
@@ -98,17 +106,20 @@ Unter Linux mit `sha256sum -c --ignore-missing SHA256SUMS.txt`, unter macOS mit 
 
 ## So wird gespielt
 
-Das Spiel öffnet mit dem **Startmenü**: **Neues Spiel**, wo du den Namen der Stadt und den Schwierigkeitsgrad
-wählst (siehe [Neues Spiel](#neues-spiel)), oder **Fortsetzen**, um mit dem letzten Spielstand weiterzumachen. Das Spiel beginnt am **Sonntag, 18. Oktober 2020**, um 8 Uhr und startet **pausiert**: Drücke die
+Beim ersten Mal fragt das Spiel: **„Möchtest du das Spiel kennenlernen?“** Mit „Ja“ beginnt das erste Level von
+[Lernen](#spielen-lernen), mit „Nein“ bleibst du im **Startmenü**. Von dort öffnest du **Lernen**, die
+[**Szenarien**](#szenarien) oder ein **Neues Spiel**, wo du Name der Stadt, Schwierigkeitsgrad, Katastrophen und Karte
+wählst (siehe [Neues Spiel](#neues-spiel)), oder du machst mit **Fortsetzen** beim letzten Spielstand weiter. Das Spiel beginnt am **Sonntag, 18. Oktober 2020**, um 8 Uhr und startet **pausiert**: Drücke die
 **Leertaste**, damit die Zeit läuft. Bei 1× dauert eine Spielstunde eine Sekunde; du kannst auf 2× und 4×
 beschleunigen. Die Jahreszeiten folgen dem Kalender: Du beginnst im Herbst, und im Winter sind die Tage kürzer und
 der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Datum und die Uhrzeit, zum Beispiel
 „Tag 1 · So 18.10.2020 · 08:00“.
 
-- **Ziel**: **400 Einwohner** mit einer Verschmutzung **unter dem Grenzwert** innerhalb von **2 Jahren**. Nach dem
-  Sieg kannst du **weiterspielen**, ohne Zeitlimit.
+- **Ziel**: **400 Einwohner** mit einer Verschmutzung **unter dem Grenzwert** innerhalb von **2 Jahren** (größere
+  Karten verlangen mehr Einwohner und geben dir mehr Jahre: siehe
+  [Karten, Flüsse und Brücken](#karten-flüsse-und-brücken)). Nach dem Sieg kannst du **weiterspielen**, ohne Zeitlimit.
 - **Niederlage**: wenn dein Geld **30 Tage am Stück** im Minus bleibt, wenn die Stadt **14 Tage am Stück unter 5
-  Einwohnern** bleibt oder wenn die 2 Jahre vor dem Sieg abgelaufen sind.
+  Einwohnern** bleibt oder wenn die Zeit vor dem Sieg abgelaufen ist.
 - **Das Rathaus wächst**: vom **Dorf** zur **Kleinstadt**, zur **Stadt** und zur **Großstadt**, indem du kleine Ziele
   erfüllst. Jede Stufe schaltet neue Gebäude frei: siehe [Rathausstufen und Ziele](#rathausstufen-und-ziele).
 - **Gebaut wird mit Trupps**: Ein neues Gebäude ist zuerst eine **Baustelle** und arbeitet erst, wenn ein Trupp fertig
@@ -155,6 +166,8 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
   und [Forschung](#forschung).
 - **Gebäudestufen**: Solarparks, Windparks, Batterien, Kraftwerke, Minen, Industrie, Bohrungen und Bauernhöfe lassen sich bis
   Stufe III ausbauen und produzieren mehr. Siehe [Gebäudestufen](#gebäudestufen).
+- **Notfälle**: Gebäude können in Brand geraten, und eine Stadt, die lange unzufrieden ist, protestiert. Siehe
+  [Notfälle und Katastrophen](#notfälle-und-katastrophen).
 - **Öl und Gas**: Unter der Karte liegen Vorkommen, die du mit Ölquellen und Gasbohrungen erschließt, und in der Raffinerie wird aus
   Rohöl Kraftstoff und Bitumen. Siehe [Öl und Gas](#öl-und-gas).
 - **Energiewende**: Mit der Forschung werden die Häuser mit Wärmepumpen oder über das Wärmenetz der Kraftwerke beheizt,
@@ -162,18 +175,70 @@ der Himmel bewölkter. Die Leiste oben zeigt den Spieltag, den Wochentag, das Da
 - **Ressourcen im Blick**: Energie, Nahrung, Wasser und Einwohner stehen immer in der Leiste oben, mit einem Pfeil und
   einer Farbe, die zeigen, wie es läuft. Siehe [Ressourcen im Blick](#ressourcen-im-blick).
 
+### Spielen lernen
+
+- **Lernen** im Startmenü öffnet **elf Level**, jedes mit einer fertigen Stadt, einem Ziel und ein paar neuen Gebäuden:
+  Erstes Licht, Der Wind, Kohle und Rauch, Waren und Straßen, Die Stadt ernähren, Die Menschen, Die Brücke, Die Kälte,
+  Wasser und Abfall, Schulen und Forschung, Störungen und Notfälle. Schaffst du eines, öffnet sich das nächste.
+- Im **ersten Level** sagt dir eine **Anleitung** eins nach dem anderen, und ein gelber Rahmen zeigt den Knopf oder das
+  Feld, das du brauchst. Der Rest des Spiels funktioniert wie gewohnt, und die Anleitung wartet. **Anleitung überspringen**
+  schließt sie.
+- Eine **Infokarte** erklärt jedes neue Gebäude; im Fenster **Ziele** kannst du sie noch einmal lesen. Wenn zum ersten Mal der
+  Strom ausfällt, Leute wegziehen oder etwas fehlt, erklärt ein Hinweis, warum das so ist und was du tun kannst.
+- Jedes Level hat zwei optionale **Sterne**. Die ersten drei Level kannst du nicht verlieren: Geht das Geld aus, kommt
+  Hilfe. Ab dem vierten kannst du verlieren und es noch einmal versuchen.
+- Hast du alle elf geschafft, öffnet sich die Abschlussprüfung, das Szenario **Abschied von der Kohle**.
+
 ### Neues Spiel
 
 **Neues Spiel** (im Startmenü oder im Pausenmenü) öffnet einen Bildschirm, auf dem du wählst:
 
 - den **Namen der Stadt**: Das Spiel schlägt einen vor, der Knopf mit dem Würfel einen anderen, oder du schreibst
   deinen eigenen. Das Rathaus trägt den Namen der Stadt;
-- den **Schwierigkeitsgrad**: **leicht** (Startgeld ×1,5, Unterhalt ×0,8, halber Verschleiß, keine Störungen und keine
-  Streiks), **normal** oder **schwer** (Startgeld ×0,7,
-  Unterhalt ×1,2).
+- den **Schwierigkeitsgrad**: **leicht** (Startgeld ×1,5, Unterhalt ×0,8, halber Verschleiß, keine Störungen, Streiks,
+  Brände oder Proteste), **normal** oder **schwer** (Startgeld ×0,7, Unterhalt ×1,2);
+- die **Naturkatastrophen**: keine, selten (im Schnitt jedes zweite Jahr) oder häufig (jedes Jahr).
+  Siehe [Notfälle und Katastrophen](#notfälle-und-katastrophen);
+- die **Karte**: klein, mittel oder groß, in jedem Spiel anders, oder die **klassische** aus den früheren Versionen. Eine
+  **Vorschau** zeigt sie dir, bevor du beginnst. Der **Startwert** ist die Zahl, aus der sie entsteht: Derselbe Startwert
+  ergibt immer dieselbe Karte, du kannst sie also noch einmal spielen oder an Freunde weitergeben.
 
-Die Punkte „Katastrophen“ und „Kartengröße“ gibt es schon, aber vorerst sind Katastrophen aus und es gibt nur eine
-Karte.
+### Karten, Flüsse und Brücken
+
+| Karte | Felder | Sieg mit | Innerhalb von | Startgeld |
+|---|---|---|---|---|
+| **Klein** und **Klassisch** | 32 × 24 | 400 Einwohnern | 2 Jahren | normal |
+| **Mittel** | 64 × 48 | 600 Einwohnern | 3 Jahren | +25 % |
+| **Groß** | 128 × 96 | 900 Einwohnern | 4 Jahren | +50 % |
+
+- **Flüsse**: Die mittlere Karte hat einen Fluss, die große einen oder zwei. Eine Straße über den Fluss ist eine
+  **Brücke**: Sie kostet 4-mal so viel wie ein normales Feld und braucht 4 Zement und 6 Holz. Stromleitungen führen ohne
+  Brücke hinüber. Der Fluss ist Süßwasser: Du kannst daneben eine Seepumpe bauen, wie an einem See.
+- **Entfernte Vorkommen**: Auf der mittleren Karte liegen 2 oder 3 Gruppen von Vorkommen weit weg vom Rathaus, auf der
+  großen 6 bis 8. Um sie zu nutzen, brauchst du Straßen, Leitungen und Lkw.
+- **Minikarte**: auf mittleren und großen Karten, mit dem Knopf auf der Karte oder der Taste **N**. Klicke oder ziehe, um
+  die Ansicht zu verschieben.
+- Die große Karte braucht einen neueren Computer oder ein neueres Smartphone.
+
+### Szenarien
+
+**Szenarien** im Startmenü öffnet Spiele mit einer Stadt, die schon läuft, eigenen Regeln und Etappen, die du rechtzeitig
+erreichen musst. Der Schwierigkeitsgrad ist fest. Je nachdem, an welchem Tag du gewinnst, bekommst du eine Medaille in
+**Bronze**, **Silber** oder **Gold**, und die Liste merkt sich dein bestes Ergebnis.
+
+| Szenario | Was passiert |
+|---|---|
+| **Neuankömmlinge** | Dreihundert Menschen kommen in Gruppen, Woche für Woche: Gib allen ein Zuhause und halte den Haushalt im Plus |
+| **Langer Winter** | Ein Winter, der drei Monate länger und kälter ist, mit viel teurerem Gas und teurerer Nahrung von außen |
+| **Gaskrise** | 120 Tage lang kostet Gas das Achtfache: Überstehe zehn Wintertage, ohne welches zu kaufen, und mit warmen Häusern |
+| **Zu wenig Techniker** | Abgenutzte Gebäude und ein einziger Trupp: Bring alles wieder in guten Zustand |
+| **Eine Stadt im Wiederaufbau** | Ein Sturm hat 26 Gebäude zerstört: Bau sie wieder auf und gib allen wieder ein Zuhause |
+| **Die Insel** | Ein dünnes Kabel und eine Brücke: Erreiche 250 Einwohner und komm dann 30 Tage aus, ohne Strom zu kaufen |
+| **Abschied von der Kohle** | Die Abschlussprüfung von Lernen: Reiß fünf Kohlekraftwerke ab, ohne die Stadt im Dunkeln zu lassen |
+
+- **Trümmer**: In manchen Szenarien gibt es eingestürzte Gebäude. Du kannst das Feld **räumen** (100, 8 Arbeitsstunden
+  eines Trupps) oder dasselbe Gebäude dort zum halben Preis und mit der Hälfte der Baustoffe **wiederaufbauen**. Solange
+  die Trümmer liegen, lässt sich auf dem Feld nichts anderes bauen, und weder Straßen noch Leitungen führen darüber.
 
 ### Rathausstufen und Ziele
 
@@ -193,9 +258,9 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
 | Stufe | Gebäude |
 |---|---|
 | **I Dorf** | Stromleitungen, Feldwege, Wohnviertel, Solarparks, Windparks, Kohlekraftwerke und Kohleminen, Batterien, Bauernhöfe, Parks, Brunnen, Entsorgungshöfe, Deponien, Berufsschulen |
-| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore, Ölquellen und Gasbohrungen, Kupferminen, Tanklager; Wasserquellen der Stufe II; Gebäudestufe II |
-| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III; Gebäudestufe III. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen, Stromleitungen der Stufe III, der Wärmespeicher und die Raffinerie (siehe [Forschung](#forschung)) |
-| **IV Großstadt** | der Brunnen des Rathauses reicht weiter; Raffinerie der Stufe III. Mit Forschung: der modulare Reaktor (siehe [Modularer Reaktor](#modularer-reaktor)) |
+| **II Kleinstadt** | asphaltierte Straßen, Lager, Fuhrparks, Sägewerke, Steinbrüche, Gewächshäuser, Kühlhäuser, Fischkutter, Gaskraftwerke, Holzheizwerke, Markt, Bauhof, Wassertürme, Seepumpen, Technikerschulen, Forschungslabore, Ölquellen und Gasbohrungen, Kupferminen, Tanklager, Feuerwachen; Wasserquellen der Stufe II; Stufe II der Gebäude, der Wohnviertel und der Berufsschule |
+| **III Stadt** | Zementwerke, Umspannwerke, Krankenhäuser, Universitäten; Wasserquellen der Stufe III; Stufe III der Gebäude und der Wohnviertel; Stufe II des Krankenhauses. Mit Forschung: Alleen, Pumpspeicher, Entsalzungsanlagen, Stromleitungen der Stufe III, der Wärmespeicher, die Raffinerie, die Recyclinganlage, das Müllheizkraftwerk, die Kläranlage und die Bodensanierung (siehe [Forschung](#forschung)) |
+| **IV Großstadt** | der Brunnen des Rathauses reicht weiter; Raffinerie und Krankenhaus der Stufe III. Mit Forschung: der modulare Reaktor (siehe [Modularer Reaktor](#modularer-reaktor)) |
 
 - In der Liste sind noch gesperrte Gebäude ausgegraut, mit einem **Schloss**; fährst du mit der Maus darüber, siehst
   du die nötige Stufe oder „Erfordert die Forschung …“. Den **Markt** gibt es nur einmal pro Stadt: Nach dem ersten wird er grau.
@@ -245,6 +310,14 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
   ist, produziert das Gebäude **ein Viertel** des Üblichen.
 - Manche Stufen brauchen eine Forschung: Solar II **Effiziente Module** und III **Fortschrittliche Module**, Wind II
   **Höhere Turbinen**, Batterie II **Größere Batterien**, Kohlekraftwerk II **Effiziente Kessel**.
+- Ausgebaute **Wohnviertel** bieten auf demselben Feld mehr Menschen Platz: statt 10 sind es **16** auf Stufe II und **24**
+  auf Stufe III. Der Unterhalt wächst mit den Einwohnern.
+  - **Stufe II** (350, 10 Holz und 25 Zement, 24 Stunden) verlangt das Rathaus als Kleinstadt, Zufriedenheit 55 und Wasser
+    für mindestens 95 % der Einwohner;
+  - **Stufe III** (700, 50 Zement und 5 Kupfer, 48 Stunden) verlangt das Rathaus als Stadt, Zufriedenheit 65, ebenso viel
+    Wasser und einen Park oder eine Schule in bis zu 4 Feldern Entfernung.
+- **Krankenhaus** und **Schulen**: Auf Stufe II werden 1,6-mal so viele Menschen behandelt oder ausgebildet, auf Stufe III
+  2,4-mal so viele, mit einer qualifizierten Stelle mehr pro Stufe.
 - Ausgebaute Gebäude haben für jede Stufe ein eigenes Aussehen, und das Fenster Feld zeigt die aktuelle Stufe und die
   Stunden des laufenden Ausbaus.
 
@@ -292,6 +365,25 @@ Das Rathaus wächst mit der Stadt: **I Dorf**, **II Kleinstadt**, **III Stadt**,
   - **hart bleiben**: Der Streik findet statt, und die Zufriedenheit verliert 8 Punkte.
 - Der erste kommt frühestens nach zwei Spielmonaten, und zwischen zwei Streiks liegen mindestens zwei Monate. Im
   Schwierigkeitsgrad leicht gibt es keine.
+
+### Notfälle und Katastrophen
+
+- **Brände**: In Brand geraten können Wohnviertel, Kohle- und Gaskraftwerke, Batterien, Tanklager, Ölquellen und
+  Gasbohrungen, die Raffinerie, Sägewerke, Biogas- und Recyclinganlagen und Müllheizkraftwerke. Das passiert öfter bei einem
+  Zustand unter 60 %, bei Hitze und bei Kraftwerken, die über dem Maximum laufen. Ein brennendes Gebäude steht still, wird
+  beschädigt und kann seine Nachbarn anstecken. Löscht kein Löschfahrzeug den Brand, verliert die Stadt **5 Punkte
+  Zufriedenheit**.
+- **Feuerwache** (Registerkarte Stadt, ab Kleinstadt; 1.500, 15 Holz und 25 Zement, 36 Stunden): Das **Löschfahrzeug** fährt
+  von selbst los und nimmt die Straßen, im Verkehr dieser Stunde. Das Löschen dauert 2 Stunden, doppelt so lange, wenn die
+  Wache nicht in Reichweite einer Wasserquelle liegt. Die Ansicht **Feuerwehr** zeigt, in wie vielen Stunden es ankommt.
+- **Proteste**: Zehn Tage am Stück mit einer Zufriedenheit unter 25 führen zu einem Protest von 24 Stunden, ohne Steuern und
+  mit halber Arbeitsleistung. Die Warnung kommt am fünften Tag; niedrige Steuern halten den Zähler an.
+- **Naturkatastrophen**, wenn du sie unter [Neues Spiel](#neues-spiel) gewählt hast: höchstens eine im Jahr, nie in den ersten
+  120 Tagen.
+  - **Hurrikan**, im Herbst, mit zwei Tagen Vorwarnung: unterbricht Leitungen und beschädigt Windräder und Solarmodule;
+  - **Erdbeben**, ohne Vorwarnung: beschädigt Gebäude und Leitungen rund um das Epizentrum;
+  - **Tsunami**, mit sechs Stunden Vorwarnung: trifft die Küsten.
+- Im Schwierigkeitsgrad leicht gibt es weder Brände noch Proteste.
 
 ### Verbindungen zum Festland
 
@@ -391,6 +483,7 @@ Gebäude brauchen Leute, die sie betreiben.
   - unter den **aktuellen Problemen** des Ereignisprotokolls „Zu wenig Techniker: N Stellen unbesetzt“ (oder
     Facharbeiter, oder Ingenieure) und Schulen ohne Lehrkräfte;
   - im Reiter **Stadt** der Diagramme Facharbeiter, Techniker und Ingenieure Stunde für Stunde.
+- Schulen lassen sich bis Stufe III ausbauen: mehr Schüler im selben Gebäude (siehe [Gebäudestufen](#gebäudestufen)).
 
 ### Forschung
 
@@ -400,7 +493,7 @@ Gebäude brauchen Leute, die sie betreiben.
   kostet 2.500, 40 Zement und 10 Kupfer (48 Stunden). Pro Stadt gibt es **höchstens zwei**: Ihre Punkte zählen
   zusammen.
 - Fenster **Forschung** (Taste **C** oder der Knopf mit dem Reagenzglas oben; auf dem Smartphone über das Blatt
-  **Mehr**): die **27 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
+  **Mehr**): die **30 Forschungen** in drei Spalten, **Energie und Netz**, **Stadt** und **Industrie und Verkehr**. Oben
   die laufende Forschung mit Balken, Punkten pro Tag und den restlichen Tagen, dazu die Warteschlange.
 - **Eine Forschung auf einmal**: Die anderen kommen **in die Warteschlange** (bis zu vier) und starten von selbst, der
   Reihe nach. Starten oder Einreihen kostet sofort etwas Geld, 300 bis 1.200; der eigentliche Preis sind die Punkte,
@@ -424,13 +517,16 @@ Gebäude brauchen Leute, die sie betreiben.
 | Stadt | **Wärmedämmung** | Wohnviertel: −15 % Wärmebedarf |
 | Stadt | **Vorsorgemedizin** | −20 % Krankheiten |
 | Stadt | **Entsalzung** | schaltet die Entsalzungsanlage frei |
-| Stadt | **Recycling** | −20 % erzeugter Abfall |
+| Stadt | **Recycling** | −20 % erzeugter Abfall; schaltet die Recyclinganlage frei |
+| Stadt | **Müllverbrennung** (nach Recycling) | schaltet das Müllheizkraftwerk frei |
+| Stadt | **Abwasserreinigung** | schaltet die Kläranlage frei |
+| Stadt | **Bodensanierung** | Trupps können verseuchte Böden und volle Deponien sanieren |
 | Stadt | **Düngemittel** | Bauernhöfe brauchen etwas Gas und ernten 20 % mehr |
 | Stadt | **Wärmepumpen** (nach Wärmedämmung) | Wohnviertel heizen mit Strom statt mit Gas |
 | Stadt | **Hocheffiziente Wärmepumpen** (nach Wärmepumpen) | die Wärmepumpen liefern dieselbe Wärme mit weniger Strom |
 | Stadt | **Biogas** | schaltet die Biogasanlage frei |
 | Industrie und Verkehr | **Prospektion** | zeigt die Reserve an Kohle, Stein, Öl und Gas, bevor du die Mine, den Steinbruch oder die Bohrung baust |
-| Industrie und Verkehr | **Tiefbau** (nach Prospektion) | danach gebaute Minen und Steinbrüche: +30 % Reserve |
+| Industrie und Verkehr | **Tiefbau** (nach Prospektion) | danach gebaute Minen und Bohrungen: +30 % Reserve |
 | Industrie und Verkehr | **Logistik** | Lastwagen: +20 % Ladung |
 | Industrie und Verkehr | **Alleen** | schaltet die Allee frei |
 | Industrie und Verkehr | **Seismische Erkundung** (nach Prospektion) | zeigt tiefe Öl- und Gasvorkommen |
@@ -451,9 +547,9 @@ Jedes Gebäude mit Personal hat eigene Arbeitszeiten, die das Fenster **Feld** a
 
 | Arbeitszeit | Gebäude | Menschen pro Stelle |
 |---|---|---|
-| **Immer geöffnet, 3 Schichten (6, 14, 22)** | Kohle- und Gaskraftwerke, modulare Reaktoren, Holzheizwerke, Kohle- und Kupferminen, Krankenhäuser, Kühlhäuser, Fuhrparks, Pumpspeicher, Entsalzungsanlagen | etwa 4: Eine Stelle, die Tag und Nacht besetzt ist, braucht drei Schichten plus Ruhetage |
+| **Immer geöffnet, 3 Schichten (6, 14, 22)** | Kohle- und Gaskraftwerke, modulare Reaktoren, Holzheizwerke, Kohle- und Kupferminen, Krankenhäuser, Kühlhäuser, Fuhrparks, Pumpspeicher, Entsalzungsanlagen, Kläranlagen, Müllheizkraftwerke, Feuerwachen | etwa 4: Eine Stelle, die Tag und Nacht besetzt ist, braucht drei Schichten plus Ruhetage |
 | **Geöffnet 8–17, Montag bis Freitag** | Sägewerke, Steinbrüche, Zementwerke, Lager, Schulen, Forschungslabore | 1 |
-| **Geöffnet 8–17, jeden Tag** | Bauernhöfe, Fischkutter, Gewächshäuser, Parks, Bauhöfe, Entsorgungshöfe, die Dienste der Wohnviertel | etwa 1,4, für die freien Tage |
+| **Geöffnet 8–17, jeden Tag** | Bauernhöfe, Fischkutter, Gewächshäuser, Parks, Bauhöfe, Entsorgungshöfe, Recyclinganlagen, die Dienste der Wohnviertel | etwa 1,4, für die freien Tage |
 
 - Ein Kohlekraftwerk mit allen Stellen besetzt beschäftigt etwa **17 Menschen**: Plane deine Wohnviertel danach.
 - **Außerhalb der Arbeitszeit ist ein Gebäude geschlossen**: Es produziert nichts und verbraucht weder Strom noch
@@ -491,8 +587,8 @@ knapp wird.
 - **Gesundheit** (das Herz): sinkt mit Verschmutzung, Hunger, kalten Häusern, Wassermangel und Abfall auf den
   Straßen. **Kranke bleiben zu Hause**, also gibt es weniger
   Arbeitskräfte, und eine ungesunde Stadt ist auch eine weniger zufriedene.
-- **Krankenhaus** (Ebene): behandelt bis zu 250 Einwohner, braucht Personal und verbraucht Strom. Bei einem
-  Stromausfall kann es niemanden behandeln. Ein Muss, wenn du auf Kohle setzt.
+- **Krankenhaus** (Ebene): behandelt bis zu 250 Einwohner (400 auf Stufe II, 600 auf Stufe III), braucht Personal und
+  verbraucht Strom. Bei einem Stromausfall kann es niemanden behandeln. Ein Muss, wenn du auf Kohle setzt.
 - **Park** (Ebene oder Hügel): macht die Leute zufriedener. In einer kleinen Stadt zählt er mehr: Jeder Park bringt
   +3 pro 100 Einwohner, bis zu +10.
 - **Steuern**: die Einkommensteuer auf die Löhne der Arbeitenden, in drei Stufen, niedrig, normal und hoch, mit dem
@@ -678,6 +774,9 @@ Gebäude, die du schon hast, und für neue.
 - **Wassermangel**: Fehlendes Wasser kostet bis zu **15 Punkte Zufriedenheit** („Wassermangel“ im Tooltip) und
   verschlechtert die **Gesundheit**. Wohnviertel, die weniger als die Hälfte des nötigen Wassers bekommen, zeigen einen
   durchgestrichenen Tropfen.
+- **Abwasser**: Ab **200 Einwohnern** verschmutzt ungeklärtes Abwasser die Stadt; kurz vorher kommt eine Warnung. Die
+  **Kläranlage** (ab Stadt, mit der Forschung Abwasserreinigung; 1.800, 50 Zement und 3 Kupfer, 40 Stunden) klärt das
+  Abwasser von 250 Einwohnern und verbraucht Strom.
 - Die Haushalte zahlen der Stadt eine **Wasserrechnung** für das Wasser, das sie bekommen, mit dem Tarif aus dem
   Fenster Haushalte.
 
@@ -699,6 +798,15 @@ Gebäude, die du schon hast, und für neue.
   - **lässt sich nicht abreißen**, solange Abfall darin liegt.
 - **Abfall auf den Straßen**: Liegt mehr als ein Tag Abfall auf den Straßen, verliert die Stadt bis zu **10 Punkte
   Zufriedenheit** und etwas Gesundheit.
+- **Recyclinganlage** (Registerkarte Versorgung, ab Stadt, mit der Forschung Recycling; 1.200 und 30 Zement, 24 Stunden):
+  verarbeitet bis zu 1 Tonne Abfall pro Stunde und gewinnt daraus **Kunststoff** und **Kupfer**; 40 % bleiben übrig und
+  kommen auf die Deponie.
+- **Müllheizkraftwerk** (Registerkarte Versorgung, ab Stadt, mit der Forschung Müllverbrennung; 2.500, 60 Zement und 5
+  Kupfer, 48 Stunden): verbrennt bis zu 2 Tonnen Abfall pro Stunde, liefert etwas Strom und **heizt die Häuser** in bis zu
+  4 Feldern Entfernung. Es verschmutzt ein wenig und hinterlässt Asche für die Deponie.
+- **Verseuchter Boden**: Ein Kohlekraftwerk, eine Raffinerie oder eine Ölquelle hinterlässt verseuchten Boden. Wohnviertel,
+  Parks, Schulen, Krankenhäuser, Wasserquellen und Äcker sind dort nicht möglich, Kraftwerke, Industrie und Straßen schon. Die **Sanierung** (Forschung Bodensanierung; 1.500 und 240 Arbeitsstunden eines Trupps) macht
+  den Boden wieder sauber und beseitigt auch eine volle Deponie.
 - Die Haushalte zahlen eine **Müllgebühr**, fest pro Einwohner.
 - Das Fenster **Wasser und Abfall** (Taste **U** oder der Knopf mit dem Wasserhahn oben) zeigt Wasserbedarf und
   geliefertes Wasser, Speicher und Pumpen, Häuser außerhalb der Reichweite sowie erzeugten, abgeholten, auf den
@@ -877,7 +985,7 @@ In der Leiste oben stehen vier Anzeigen, auf dem Computer und auf dem Smartphone
 
 - Der Knopf **Ansichten** oben links auf der Karte (Taste **I**) färbt die Karte nach einem Thema: **Verkehr**,
   **Stromnetz**, **Wasser**, **Abfall und Deponien**, **Vorkommen**, **Wärme**, **Verschmutzung**, **Gesundheit**,
-  **Arbeit**, **Zustand**, **Waren**, **Nachbarschaft** oder **Wind**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
+  **Arbeit**, **Zustand**, **Feuerwehr**, **Waren**, **Nachbarschaft** oder **Wind**. Der Rest der Karte wird abgedunkelt, und unten links erklärt
   eine **Legende** die Farben und sagt, was unter der Maus liegt. **Esc** schaltet die Ansicht aus.
   - **Verkehr**: die Straßen nach ihrer Auslastung.
   - **Stromnetz**: verbundene und nicht verbundene Gebäude, Leitungen nach Stufe, Strom, der auf den Leitungen verloren geht.
@@ -893,6 +1001,7 @@ In der Leiste oben stehen vier Anzeigen, auf dem Computer und auf dem Smartphone
   - **Gesundheit**: wie es den Einwohnern der Wohnviertel geht, und die Krankenhäuser.
   - **Arbeit**: besetzte und unbesetzte Stellen, stillstehende oder geschlossene Gebäude.
   - **Zustand**: wie abgenutzt die Gebäude sind, und welche defekt sind.
+  - **Feuerwehr**: in wie vielen Stunden das Löschfahrzeug jede Stelle erreicht.
   - **Waren**: volle Höfe und Gebäude, die stillstehen, weil Material fehlt.
   - **Nachbarschaft**: die Belästigungen in der Nähe der Häuser und die Seen.
   - **Wind**: wie viel Wind die schon gebauten Windparks wegnehmen, die Hügel und die vorherrschende Windrichtung.
@@ -966,6 +1075,7 @@ auf der Karte stehen, siehst du seinen Zustand und wie viel Strom es erzeugt ode
 | **M** | Werkzeug **Straße ausbauen**: Feldweg → asphaltierte Straße → Allee |
 | **L** | Werkzeug **Leitung ausbauen**: Leitungen von Stufe I → II → III |
 | **G** | Verkehrsansicht |
+| **N** oder der Knopf auf der Karte | Minikarte, auf mittleren und großen Karten |
 | **I** oder der Knopf **Ansichten** (auf der Karte, oben links) | Kartenansichten: Verkehr, Stromnetz, Wasser, Zustand, Wind und die anderen |
 | **J** oder der Knopf **Verkehr** (oben) | Fenster Verkehr: Personen, Waren, am stärksten belastete Straßen |
 | **E** oder die Glocke (oben) | Ereignisprotokoll: aktuelle Probleme und Verlauf |
@@ -973,7 +1083,7 @@ auf der Karte stehen, siehst du seinen Zustand und wie viel Strom es erzeugt ode
 | **K** oder der Knopf mit der Waage (oben) | Fenster Markt: Baustoffe und Nahrung kaufen und verkaufen |
 | **U** oder der Knopf mit dem Wasserhahn (oben) | Fenster Wasser und Abfall: Wasser, Pumpen, Abholung und Deponien |
 | **P** oder der Knopf mit dem Schutzhelm (oben) | Fenster Arbeit: Arbeitsprioritäten, Wartung, rollierende Abschaltung, Unmut |
-| **C** oder der Knopf mit dem Reagenzglas (oben) | Fenster Forschung: die laufende Forschung, die Warteschlange und die 27 Forschungen |
+| **C** oder der Knopf mit dem Reagenzglas (oben) | Fenster Forschung: die laufende Forschung, die Warteschlange und die 30 Forschungen |
 | Knopf **Umbenennen** (im Fenster Feld) | Benennt eine Straße, ein Wohnviertel, ein Krankenhaus oder einen Park um |
 | Knopf **Abreißen** (Symbol im Fenster Feld) | Reißt das gewählte Gebäude oder die gewählte Baustelle ab (die Hälfte der Kosten wird erstattet) |
 | Knopf **Ausbauen** (Symbol im Fenster Feld des Rathauses) | Hebt das Rathaus auf die nächste Stufe, wenn die Ziele der Stufe erfüllt sind |
@@ -988,10 +1098,11 @@ auf der Karte stehen, siehst du seinen Zustand und wie viel Strom es erzeugt ode
 
 ### Sprachen
 
-Das Spiel gibt es auf **Italienisch, Englisch, Deutsch, Französisch und Spanisch**. In den **Einstellungen**
-(Startmenü oder Pausenmenü) wechselt der Punkt **Sprache** jederzeit, ohne Neustart; deine Wahl wird gespeichert.
-Beim ersten Start verwendet das Spiel die Sprache deines Systems, wenn es eine dieser fünf ist, sonst Englisch. In
-der Web-Version kannst du eine Sprache direkt öffnen, indem du `?lingua=de` (oder `it`, `en`, `fr`, `es`) an die
+Das Spiel gibt es in **elf Sprachen**: Deutsch, Englisch, Italienisch, Französisch, Spanisch, Portugiesisch (Brasilien),
+Polnisch, Russisch, vereinfachtes Chinesisch, Japanisch und Koreanisch. In den **Einstellungen** (Startmenü oder
+Pausenmenü) änderst du sie mit dem Punkt **Sprache** jederzeit, ohne Neustart; deine Wahl wird gespeichert. Beim ersten
+Start verwendet das Spiel die Sprache deines Systems, wenn sie dabei ist, sonst Englisch. In der Web-Version kannst du eine
+Sprache direkt öffnen, indem du `?lingua=de` (oder `it`, `en`, `fr`, `es`, `pt`, `pl`, `ru`, `zh`, `ja`, `ko`) an die
 Adresse anhängst.
 
 ### Einstellungen
@@ -1058,12 +1169,15 @@ Die Anordnung wird automatisch gewählt; in den Einstellungen kannst du zwischen
   braucht.
 - **Trüber Tropfen**: Der Brunnen steht still, **Grundwasser verschmutzt** durch eine Deponie in der Nähe.
 - **Haufen mit Pfeil**: **Deponie voll**, der Abfall wird gegen Bezahlung aus der Stadt gebracht.
+- **Flammen** über einem Gebäude: Es **brennt** (siehe [Notfälle und Katastrophen](#notfälle-und-katastrophen)).
 - **Graues Abzeichen mit Pausezeichen**: von dir **stillgelegtes** Gebäude.
 - **Grünes Abzeichen mit zwei Pfeilen**: Gebäude mit **hoher Priorität**.
 - **Licht in der Nacht**: Bei Dunkelheit machen Wohnviertel und Rathaus Licht. Ein Gebäude ohne Strom bleibt
   dunkel: Ein dunkles Wohnviertel in der Nacht ist ein Warnzeichen.
 
 ### Tipps für das erste Spiel
+
+Am leichtesten fängst du mit [Lernen](#spielen-lernen) an. Wenn du lieber ein freies Spiel beginnst:
 
 1. Pausiere und sieh dir die Karte an: **Hügel** eignen sich für Windparks, und auf die dunklen **Kohlevorkommen**
    kommen die Minen. Im Westen liegt die **Brücke**: Über sie kommen Strom und Waren von außen.
@@ -1117,6 +1231,10 @@ Die Anordnung wird automatisch gewählt; in den Einstellungen kannst du zwischen
 25. Halte **Wohnviertel** mindestens 6 Felder von Kraftwerken, Schwerindustrie und Deponien entfernt: In deren Nähe ist
     die Luft schlechter.
 26. Leg Geld und ein paar Baustoffe für die **Reparaturen** zurück, und sieh ab und zu in die Ansicht **Zustand**.
+27. Baue als Kleinstadt eine **Feuerwache** nahe an einer Wasserquelle und an der Stadtmitte, und sieh in die Ansicht
+    **Feuerwehr**: Ein weit entfernter Brand hat Zeit, auf die Gebäude daneben überzugreifen.
+28. Reihe die Forschung **Abwasserreinigung** ein, bevor du **200 Einwohner** erreichst: Das Abwasser einer großen Stadt
+    verschmutzt sie.
 
 ## Spielstände
 
@@ -1125,7 +1243,8 @@ Die Anordnung wird automatisch gewählt; in den Einstellungen kannst du zwischen
 - **Schnellspeichern**: **F5** speichert, **F9** kehrt dorthin zurück. Es gibt einen pro Spiel, der jedes Mal
   überschrieben wird. Auf dem Tablet steht er im Pausenmenü.
 - **Automatische Spielstände**: zu Beginn jedes Spieltags, oder alle 3 oder 7 Tage, oder nie (Einstellungen); die
-  letzten drei bleiben erhalten.
+  letzten drei bleiben erhalten. Unter **Android** speichert das Spiel auch von selbst, wenn du die App verlässt oder zu
+  einer anderen wechselst.
 - **Spiel laden** (Startmenü und Pausenmenü): alle deine Spielstände, nach Spiel gruppiert, mit Tag, Geld,
   Einwohnern und Datum. Hier kannst du **laden**, einen benannten Spielstand **umbenennen** oder einen **löschen**.
 - **Fortsetzen** (Startmenü) setzt den neuesten Spielstand fort, egal welcher Art.
@@ -1201,6 +1320,11 @@ sich laden.
 **Ab 0.18.0** ändert sich das Format erneut: Verschleiß, Reaktoren und Streiks. Spielstände früherer Versionen laden mit
 allen Gebäuden wie neu. Ein Spielstand der 0.18.0 öffnet sich nicht in früheren Versionen.
 
+**Ab 0.19.0** ändert sich das Format erneut: Notfälle, Wohnviertel, Karten und Szenarien. Spielstände früherer Versionen
+lassen sich laden: Die Karte bleibt die, die du hattest, Katastrophen sind aus, und die Böden sind sauber. Ein Spielstand der
+0.19.0 öffnet sich nicht in früheren Versionen. Unter **Linux** stehen die Einstellungen (Sprache, Lautstärke, Größe der
+Oberfläche) jetzt in der Datei `preferenze.json` neben den Spielständen.
+
 Spielstände einer Alpha-Version funktionieren in der nächsten vielleicht nicht: Das [Changelog](CHANGELOG.md) sagt
 es, wenn das passiert.
 
@@ -1208,20 +1332,16 @@ es, wenn das passiert.
 
 Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich ändern.
 
-- **Notfälle**: Brände und Feuerwehr, Proteste und, für alle, die sie wählen, Naturkatastrophen.
-- **Wohnviertel und Dienste**: mehr Abwechslung zwischen den Wohnvierteln der Stadt.
-- **Neue Karten**: Karten in verschiedenen Größen, in jedem Spiel eine andere Karte, Flüsse und Brücken und eine
-  Minikarte.
-- **Mehr Sprachen**: Russisch, Chinesisch, Japanisch, Koreanisch, Portugiesisch und Polnisch.
-- **Tutorial in Stufen**: eine Anleitung zu Beginn, dann Level mit wenigen Gebäuden auf einmal, mit Beispielen
-  erklärt.
-- **Beta**: Nach dem Tutorial geht das Spiel in die Beta-Phase, mit allen Hauptteilen.
+- **Beta**: Alle Hauptteile sind da; Fehler und Spielgleichgewicht werden verbessert, auch mit Hilfe deiner Kommentare.
+- **Mehr Szenarien**: ein Tal ohne Straßen, eine Dürre, ein altes Stromnetz.
+- **Eine Autofahrt** durch die Straßen deiner Stadt.
 - **Nach der 1.0**: mehrere miteinander verbundene Städte und eine isometrische Ansicht.
 
 ## Bekannte Probleme
 
-- Die Versionen für **Windows** und **macOS** wurden noch nicht auf echten Computern getestet: Wenn etwas nicht
-  klappt, [sag Bescheid](#ein-problem-oder-eine-idee-melden).
+- Die **macOS**-Version wurde noch nicht auf einem echten Mac getestet und die **Windows**-Version nur teilweise: Wenn etwas
+  nicht klappt, [sag Bescheid](#ein-problem-oder-eine-idee-melden).
+- Die **große** Karte kann auf Smartphones und älteren Computern ruckeln: Wähle dann die mittlere.
 - Die **Android**-Version wird von Hand installiert, außerhalb des Play Store.
 - Die Anordnung für **Smartphones** wurde auf simulierten Bildschirmen und auf einem echten Android-Telefon
   ausprobiert, noch nicht im Browser eines Telefons. Wenn etwas nicht klappt,
@@ -1232,8 +1352,8 @@ Was schon geplant ist, ungefähr in dieser Reihenfolge. Pläne können sich änd
 - Es ist eine **Alpha**: Das Gleichgewicht des Spiels (Kosten, Produktion, Wachstum, Verkehr) ändert sich noch von
   Version zu Version. Die Industrie produziert in wenigen Stunden viel: Wenn ihre Höfe voll werden, baue früh einen
   Fuhrpark.
-- Die Übersetzungen ins Deutsche, Französische und Spanische hat noch keine Person mit dieser Muttersprache
-  durchgesehen: Meldungen zu Fehlern sind willkommen.
+- Noch keine Übersetzung wurde von einer Person mit dieser Muttersprache durchgesehen: Meldungen zu Fehlern sind willkommen,
+  vor allem für Portugiesisch, Polnisch, Russisch, Chinesisch, Japanisch und Koreanisch, die neu sind.
 
 ## Versionen
 
@@ -1270,7 +1390,8 @@ Im Spiel öffnest du die Seite **Mitwirkende** über das Startmenü.
 Entworfen und umgesetzt von **Marco Scarlino**, mit Unity und mit Hilfe von KI-Werkzeugen für Code, Grafik und
 Übersetzungen.
 
-Schriften: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (Bitstream-Vera-Lizenz).
+Schriften: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (Bitstream-Vera-Lizenz), Noto Sans CJK für
+Chinesisch, Japanisch und Koreanisch (SIL Open Font License 1.1).
 
 Musik und Soundeffekte werden von einem eigens für das Spiel geschriebenen Programm Note für Note synthetisiert:
 keine fremden Samples und keine mit künstlicher Intelligenz erzeugte Musik.

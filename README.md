@@ -2,7 +2,7 @@
   <img src="immagini/logo.png" alt="Voltvale: Energy Grid Tycoon logo" width="700">
 </p>
 
-🇮🇹 [Italiano](README.it.md) · 🇬🇧 English · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇪🇸 [Español](README.es.md)
+🇮🇹 [Italiano](README.it.md) · 🇬🇧 English · 🇩🇪 [Deutsch](README.de.md) · 🇫🇷 [Français](README.fr.md) · 🇪🇸 [Español](README.es.md) · 🇧🇷 [Português](README.pt.md) · 🇵🇱 [Polski](README.pl.md) · 🇷🇺 [Русский](README.ru.md) · 🇨🇳 [简体中文](README.zh.md) · 🇯🇵 [日本語](README.ja.md) · 🇰🇷 [한국어](README.ko.md)
 
 # ⚡ Voltvale: Energy Grid Tycoon
 
@@ -14,7 +14,7 @@
 [![Last update](https://img.shields.io/github/release-date-pre/scrnetto/voltvale?label=last%20update&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Downloads](https://img.shields.io/github/downloads/scrnetto/voltvale/total?label=downloads&color=3f8fc9)](https://github.com/scrnetto/voltvale/releases)
 [![Licence](https://img.shields.io/badge/licence-free%2C%20all%20rights%20reserved-lightgrey)](LICENSE.md)
-[![Languages](https://img.shields.io/badge/languages-it%20%7C%20en%20%7C%20de%20%7C%20fr%20%7C%20es-009246)](#languages)
+[![Languages](https://img.shields.io/badge/languages-11-009246)](#languages)
 [![Made with Unity](https://img.shields.io/badge/made%20with-Unity%206-1d2330?logo=unity)](https://unity.com/)
 [![Official website](https://img.shields.io/badge/website-voltvale.it-f2c230)](https://voltvale.it/en/)
 
@@ -23,7 +23,8 @@ evening. Build power plants, solar farms, wind farms and batteries, connect ever
 roads, find people to work in them, shift after shift, train skilled workers, technicians and engineers in your
 schools, research new technologies, feed everyone, keep their homes warm in winter, drill for oil and gas, bring water to
 their homes and clear the waste from the streets, move freight and materials by truck without jamming the traffic, and grow your village to **400 residents within two game years**, without constant blackouts, without debt
-and without choking it with pollution.
+and without choking it with pollution. New to the game? **Eleven levels** teach it one piece at a time; then there are
+**larger maps** and **seven scenarios** with rules of their own.
 
 An original game by **Marco Scarlino**. Free to play. Official website: **[voltvale.it](https://voltvale.it/en/)**.
 
@@ -31,13 +32,19 @@ An original game by **Marco Scarlino**. Free to play. Official website: **[voltv
 
 ## Trailer
 
-[![Voltvale trailer: click to watch the full one-minute video](immagini/trailer-en.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4)
+[![Voltvale trailer: click to watch the full video](immagini/trailer-en.webp)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4)
 
-**[▶ Watch the trailer (1 minute)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4)** ·
+**[▶ Watch the trailer (74 seconds)](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-en.mp4)** ·
 also in [Italian](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-it.mp4),
 [German](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-de.mp4),
-[French](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4) and
-[Spanish](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4)
+[French](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-fr.mp4),
+[Spanish](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-es.mp4),
+[Portuguese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pt.mp4),
+[Polish](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-pl.mp4),
+[Russian](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ru.mp4),
+[Chinese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-zh.mp4),
+[Japanese](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ja.mp4) and
+[Korean](https://scrnetto.github.io/voltvale/trailer/voltvale-trailer-ko.mp4)
 
 > **Status: in development (alpha).** You can play from start to finish, but a lot is still missing and some
 > things may not work. Every report helps: see [Reporting a problem or an idea](#reporting-a-problem-or-an-idea).
@@ -95,17 +102,19 @@ On Linux run `sha256sum -c --ignore-missing SHA256SUMS.txt`, on macOS `shasum -a
 
 ## How to play
 
-The game opens with the **start menu**: **New game**, where you choose the town's name and the difficulty (see
+The first time, the game asks **«Do you want to learn how to play?»**: «Yes» starts the first level of
+[Learn](#learn-to-play), «No» leaves you in the **start menu**. From there you can open **Learn**, the
+[**Scenarios**](#scenarios), a **New game**, where you choose the town's name, difficulty, disasters and map (see
 [New game](#new-game)), or **Continue** to pick up your last save. The game starts on
 **Sunday 18 October 2020** at 8 am and begins **paused**: press **Space** to start the clock. At 1× speed one game
 hour lasts one second, and you can speed up to 2× and 4×. The seasons follow the calendar: you start in autumn, and in winter the
 days are shorter and the sky is cloudier. The top bar shows the day of the game, the day of the week, the date and
 the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
 
-- **Goal**: reach **400 residents** with pollution **below the limit** within **2 years**. After the victory you
-  can **keep playing**, with no more time limit.
+- **Goal**: reach **400 residents** with pollution **below the limit** within **2 years** (larger maps ask for
+  more residents and give you more years: see [Maps, rivers and bridges](#maps-rivers-and-bridges)). After the victory you can **keep playing**, with no more time limit.
 - **Defeat**: if your money stays in the red for **30 days in a row**, if the town stays below **5 residents for 14
-  days in a row**, or if the 2 years run out before you win.
+  days in a row**, or if time runs out before you win.
 - **The town hall grows**: from **village** to **small town**, **town** and **city**, as you complete small goals.
   Each level unlocks new buildings: see [Town hall levels and goals](#town-hall-levels-and-goals).
 - **Crews do the building**: a new building is first a **construction site**, and it works once a crew has finished
@@ -148,6 +157,8 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
   [Research](#research).
 - **Building levels**: solar farms, wind farms, batteries, power plants, mines, industries, wells and farms can be upgraded
   up to level III and produce more. See [Building levels](#building-levels).
+- **Emergencies**: buildings can catch fire, and a town that stays unhappy for long will protest. See
+  [Emergencies and disasters](#emergencies-and-disasters).
 - **Oil and gas**: under the map there are deposits to tap with wells, and the refinery turns crude oil into fuel and
   bitumen. See [Oil and gas](#oil-and-gas).
 - **Energy transition**: with research, homes can be heated by heat pumps or by heat from power plants, and gas can be
@@ -155,16 +166,68 @@ the time, for example «Day 1 · Sun 18 Oct 2020 · 08:00».
 - **Resources at a glance**: energy, food, water and residents are always in the top bar, with an arrow and a colour
   that tell you how they're doing. See [Resources at a glance](#resources-at-a-glance).
 
+### Learn to play
+
+- **Learn**, in the start menu, opens **eleven levels**, each with a ready-made town, a goal and a few new buildings: First
+  light, The wind, Coal and smoke, Goods and roads, Feeding the town, The people, The bridge, The cold, Water and waste, Schools
+  and research, Breakdowns and emergencies. Finishing one opens the next.
+- In the **first level** a **guide** tells you one thing at a time, and a yellow frame marks the button or tile to use. The rest
+  of the game works as usual, and the guide waits. **Skip the guide** closes it.
+- A **card** explains each new building; you can read it again from the **Goals** panel. The first time there's a blackout, people
+  leave or something runs out, a box explains why and what to do.
+- Every level has two optional **stars**. You can't lose the first three levels: if the money runs out, help arrives. From the
+  fourth on you can lose, and try again.
+- Finishing all eleven opens the final exam, the scenario **Goodbye to coal**.
+
 ### New game
 
 **New game** (from the start menu or the pause menu) opens a screen where you choose:
 
 - the **town's name**: the game suggests one, the dice button suggests another, or you type your own. The town
   hall takes the town's name;
-- the **difficulty**: **easy** (starting money ×1.5, upkeep ×0.8, half the wear, no breakdowns or strikes), **normal** or **hard** (starting money ×0.7,
-  upkeep ×1.2).
+- the **difficulty**: **easy** (starting money ×1.5, upkeep ×0.8, half the wear, no faults, strikes, fires or protests),
+  **normal** or **hard** (starting money ×0.7, upkeep ×1.2);
+- natural **disasters**: none, rare (every other year on average) or frequent (every year). See
+  [Emergencies and disasters](#emergencies-and-disasters);
+- the **map**: small, medium or large, different every game, or the **classic** one from earlier versions. A **preview** shows it
+  before you start. The **seed** is the number that generates it: the same seed always gives the same map, so you can play it
+  again or pass it on to a friend.
 
-The «Disasters» and «Map size» options are already there, but for now disasters are off and there's only one map.
+### Maps, rivers and bridges
+
+| Map | Tiles | You win with | Within | Starting money |
+|---|---|---|---|---|
+| **Small** and **Classic** | 32 × 24 | 400 residents | 2 years | normal |
+| **Medium** | 64 × 48 | 600 residents | 3 years | +25% |
+| **Large** | 128 × 96 | 900 residents | 4 years | +50% |
+
+- **Rivers**: the medium map has one river, the large map one or two. A road across a river is a **bridge**: it costs 4 times a
+  normal tile and needs 4 cement and 6 timber. Power lines cross without a bridge. The river is fresh water: you can build an
+  intake next to it, as on a lake.
+- **Distant deposits**: on the medium map there are 2 or 3 groups of deposits far from the town hall, on the large one 6 to 8. To
+  use them you need roads, lines and trucks.
+- **Minimap**: on medium and large maps, from the button on the map or with the **N** key. Click or drag to move the view.
+- The large map needs a recent computer or phone.
+
+### Scenarios
+
+**Scenarios**, in the start menu, opens games with a town already up and running, their own rules and stages to reach in time.
+The difficulty is fixed. Depending on the day you win you get a **bronze**, **silver** or **gold** medal, and the list remembers
+your best result.
+
+| Scenario | What happens |
+|---|---|
+| **New arrivals** | Three hundred people arrive in groups, week after week: give everyone a home and keep the budget in the black |
+| **The long winter** | A winter three months longer and colder, with gas and food from outside costing far more |
+| **Gas crisis** | For 120 days gas costs eight times as much: get through ten winter days without buying any, with warm homes |
+| **Short-staffed** | Worn-out buildings and a single crew: bring everything back into good shape |
+| **A city to rebuild** | A storm has knocked down 26 buildings: rebuild them and give everyone a home again |
+| **The island** | A thin cable and a bridge: reach 250 residents, then go 30 days without buying energy |
+| **Goodbye to coal** | The final exam of Learn: demolish five coal power plants without leaving the town in the dark |
+
+- **Rubble**: some scenarios have collapsed buildings. You can **clear** the tile (100, 8 hours of a crew's work) or **rebuild**
+  the same building there at half the price and with half the materials. While the rubble is there, nothing else can be built on
+  the tile, and no roads or lines can cross it.
 
 ### Town hall levels and goals
 
@@ -184,9 +247,9 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
 | Level | Buildings |
 |---|---|
 | **I village** | power lines, dirt roads, districts, solar farms, wind farms, coal power plants and mines, batteries, farms, parks, wells, waste collection centres, landfills, vocational schools |
-| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs, oil wells and gas wells, copper mines, storage tanks; level II water sources; level II of buildings |
-| **III town** | cement works, transformers, hospitals, universities; level III water sources; level III of buildings. With research: avenues, pumped storage, desalination plants, level III power lines, heat storage and the refinery (see [Research](#research)) |
-| **IV city** | the town hall's well reaches further; level III refinery. With research: the modular reactor (see [Modular reactor](#modular-reactor)) |
+| **II small town** | paved roads, depots, truck depots, sawmills, quarries, greenhouses, cold stores, fishing boats, gas power plants, wood-fired heating plants, Market, Workshop, water towers, lake intakes, technical colleges, research labs, oil wells and gas wells, copper mines, storage tanks; fire stations; level II water sources; level II of buildings, districts and the vocational school |
+| **III town** | cement works, transformers, hospitals, universities; level III water sources; level III of buildings and districts; level II hospital. With research: avenues, pumped storage, desalination plants, level III power lines, heat storage, the refinery, the recycling plant, the waste-to-energy plant, the sewage plant and land clean-up (see [Research](#research)) |
+| **IV city** | the town hall's well reaches further; level III refinery and hospital. With research: the modular reactor (see [Modular reactor](#modular-reactor)) |
 
 - In the list, buildings that are still locked are greyed out with a **padlock**; hover over them to see the level
   they need, or «Requires the research …». The **Market** can be built only once per town: after the first one it turns grey.
@@ -233,6 +296,14 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
   building produces **a quarter** of its usual output.
 - Some levels need a research: solar level II **Efficient panels** and level III **Advanced panels**, wind level II
   **Taller turbines**, battery level II **Bigger batteries**, coal power plant level II **Efficient boilers**.
+- Upgraded **districts** house more people on the same tile: from 10 to **16** at level II and **24** at level III. Upkeep grows
+  with the residents.
+  - **Level II** (350, 10 timber and 25 cement, 24 hours) needs a small-town town hall, happiness 55 and water for at least 95% of
+    the residents;
+  - **Level III** (700, 50 cement and 5 copper, 48 hours) needs a town-level town hall, happiness 65, the same water and a park or
+    school within 4 tiles.
+- **Hospital** and **schools**: level II treats or trains 1.6 times as many people, level III 2.4 times, with one more qualified
+  job per level.
 - Upgraded buildings have their own look for each level, and the Tile panel shows the current level and the hours left
   on an upgrade in progress.
 
@@ -280,6 +351,23 @@ The town hall grows with the town: **I village**, **II small town**, **III town*
   - **stand firm**: the strike goes ahead, and happiness loses 8 points.
 - The first one comes no sooner than two months into the game, and at least two months pass between one and the next. On
   easy difficulty there are none.
+
+### Emergencies and disasters
+
+- **Fires**: districts, coal and gas power plants, batteries, storage tanks, oil and gas wells, the refinery, sawmills and biogas,
+  recycling and waste-to-energy plants can catch fire. It happens more often below 60% condition, in hot weather and to power
+  plants pushed past their maximum. A burning building stops, gets damaged and can set its neighbours on fire. If no fire engine
+  puts the fire out, the town loses **5 points of happiness**.
+- **Fire station** (Town tab, from small town; 1,500, 15 timber and 25 cement, 36 hours): the **fire engine** leaves by itself and
+  travels by road, through the traffic of that hour. It takes 2 hours to put a fire out, twice as long if the station isn't within
+  range of a water source. The **Firefighters** view shows how many hours it takes to arrive.
+- **Protests**: ten days in a row with happiness below 25 lead to a 24-hour protest, with no taxes and half the work done. The
+  warning comes on the fifth day; low taxes stop the count.
+- **Natural disasters**, if you chose them in [New game](#new-game): one a year at most, never in the first 120 days.
+  - **Hurricane**, in autumn, with two days' warning: it breaks lines and damages turbines and solar panels;
+  - **earthquake**, without warning: it damages buildings and lines around the epicentre;
+  - **tsunami**, with six hours' warning: it hits the coasts.
+- On easy difficulty there are no fires and no protests.
 
 ### Links to the mainland
 
@@ -372,6 +460,7 @@ Buildings need people to run them.
   - in the **current problems** of the event log, «Not enough technicians: N jobs unfilled» (or skilled workers, or
     engineers) and schools with no teachers;
   - in the **Town** tab of the charts, skilled workers, technicians and engineers hour by hour.
+- Schools can be upgraded to level III: more students in the same building (see [Building levels](#building-levels)).
 
 ### Research
 
@@ -379,7 +468,7 @@ Buildings need people to run them.
   point per hour** to the current research. It needs 2 engineers and 1 technician, uses 1 MW, is open from 8 to 17
   Monday to Friday, is built on plains or hills and costs 2,500, 40 cement and 10 copper (48 hours). You can have **up
   to two** per town: their points add up.
-- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **27
+- **Research** panel (**C** key or the test-tube button at the top; on a phone from the **More** sheet): the **30
   researches** in three columns, **Energy and grid**, **Town** and **Industry and transport**. At the top, the current
   research with its bar, the points per day and the days left, and the queue.
 - **One research at a time**: the others go **in the queue** (up to four) and start by themselves, in order. Starting
@@ -404,13 +493,16 @@ Buildings need people to run them.
 | Town | **Home insulation** | districts: −15% heat demand |
 | Town | **Preventive medicine** | −20% illness |
 | Town | **Desalination** | unlocks the desalination plant |
-| Town | **Recycling** | −20% waste produced |
+| Town | **Recycling** | −20% waste produced; unlocks the recycling plant |
+| Town | **Waste to energy** (after Recycling) | unlocks the waste-to-energy plant |
+| Town | **Sewage treatment** | unlocks the sewage plant |
+| Town | **Land clean-up** | crews can clean up polluted land and full landfills |
 | Town | **Fertilisers** | farms use a little gas and harvest 20% more |
 | Town | **Heat pumps** (after Home insulation) | districts heat with electricity instead of gas |
 | Town | **High-efficiency heat pumps** (after Heat pumps) | heat pumps give the same heat with less power |
 | Town | **Biogas** | unlocks the biogas plant |
 | Industry and transport | **Prospecting** | shows the coal, stone, oil and gas reserve before you build the mine, quarry or well |
-| Industry and transport | **Deep mining** (after Prospecting) | mines and quarries built afterwards: +30% reserve |
+| Industry and transport | **Deep mining** (after Prospecting) | mines and wells built afterwards: +30% reserve |
 | Industry and transport | **Logistics** | trucks: +20% load |
 | Industry and transport | **Avenues** | unlocks the avenue |
 | Industry and transport | **Seismic surveys** (after Prospecting) | shows the deep oil and gas deposits |
@@ -430,9 +522,9 @@ Every building with staff has its own working hours, shown in the **Tile** panel
 
 | Hours | Buildings | People per job |
 |---|---|---|
-| **Always open, 3 shifts (6, 14, 22)** | coal and gas power plants, modular reactors, wood-fired heating plants, coal and copper mines, hospitals, cold stores, truck depots, pumped storage, desalination plants | about 4: one job covered day and night takes three shifts plus rest days |
+| **Always open, 3 shifts (6, 14, 22)** | coal and gas power plants, modular reactors, wood-fired heating plants, coal and copper mines, hospitals, cold stores, truck depots, pumped storage, desalination plants, sewage plants, waste-to-energy plants, fire stations | about 4: one job covered day and night takes three shifts plus rest days |
 | **Open 8–17, Monday to Friday** | sawmills, quarries, cement works, depots, schools, research labs | 1 |
-| **Open 8–17, every day** | farms, fishing boats, greenhouses, parks, Workshops, waste collection centres, the services of the districts | about 1.4, for the days off |
+| **Open 8–17, every day** | farms, fishing boats, greenhouses, parks, Workshops, waste collection centres, recycling plants, the services of the districts | about 1.4, for the days off |
 
 - A coal power plant with all its jobs filled employs about **17 people**: plan your districts accordingly.
 - **Outside its hours a building is closed**: it produces nothing and uses no power or materials. The Tile panel
@@ -467,7 +559,7 @@ running low.
 - **Health** (the heart): drops with pollution, hunger, cold homes, water shortage and waste in the streets. **Sick
   people stay home**, so there are fewer workers,
   and an unhealthy town is also a less happy one.
-- **Hospital** (plains): treats up to 250 residents, needs staff and uses power. It can't treat anyone during a
+- **Hospital** (plains): treats up to 250 residents (400 at level II, 600 at level III), needs staff and uses power. It can't treat anyone during a
   blackout. A must if you go for coal.
 - **Park** (plains or hills): makes people happier. It counts for more in a small town: each park is worth +3 per
   100 residents, up to +10.
@@ -641,6 +733,8 @@ have and to new ones.
     grid. You need at least one tower.
 - **Water shortage**: missing water costs up to **15 points of happiness** («Water shortage» in the tooltip) and
   harms **health**. Districts getting less than half the water they need show a crossed-out drop.
+- **Sewage**: above **200 residents** untreated sewage pollutes; a warning comes shortly before. The **sewage plant** (from town,
+  with the Sewage treatment research; 1,800, 50 cement and 3 copper, 40 hours) treats the sewage of 250 residents and uses power.
 - Households pay the town a **water bill** for the water they get, with the tariff chosen in the Households panel.
 
 ### Waste
@@ -659,6 +753,14 @@ have and to new ones.
   - **can't be demolished** while it holds any waste.
 - **Waste in the streets**: when more than a day's worth of waste is left in the streets, the town loses up to **10
   points of happiness** and some health.
+- **Recycling plant** (Utilities tab, from town, with the Recycling research; 1,200 and 30 cement, 24 hours): it processes up to 1
+  tonne of waste an hour and recovers **plastic** and **copper**; 40% is left over and goes to landfill.
+- **Waste-to-energy plant** (Utilities tab, from town, with the Waste to energy research; 2,500, 60 cement and 5 copper, 48 hours):
+  it burns up to 2 tonnes of waste an hour, gives a little power and **heats homes** within 4 tiles. It pollutes a little and
+  leaves ash for the landfill.
+- **Polluted land**: a coal power plant, a refinery or an oil well leaves its tile polluted. No homes, parks, schools, hospitals,
+  water sources or fields can go there; power plants, industries and roads can. **Clean-up** (Land clean-up research; 1,500 and
+  240 hours of a crew's work) makes it clean again, and also removes a full landfill.
 - Households pay a **waste charge**, a fixed amount per resident.
 - The **Water and waste** panel (**U** key or the tap button at the top) shows the water needed and supplied, tanks
   and pumps, homes out of range, and the waste produced, collected, in the streets, in the landfills and taken out of
@@ -823,7 +925,7 @@ hour), **food** (the stock), **water** (the homes supplied) and **residents**.
 
 - The **Views** button at the top left of the map (**I** key) colours the map by theme: **Traffic**, **Power grid**,
   **Water**, **Waste and landfills**, **Deposits**, **Heating**, **Pollution**, **Health**,
-  **Jobs**, **Condition**, **Goods**, **Neighbourhood** or **Wind**. The rest of the map goes dark, and a **legend** at the bottom left explains the
+  **Jobs**, **Condition**, **Firefighters**, **Goods**, **Neighbourhood** or **Wind**. The rest of the map goes dark, and a **legend** at the bottom left explains the
   colours and tells you what's under the mouse. **Esc** switches the view off.
   - **Traffic**: roads by how busy they are.
   - **Power grid**: connected and unconnected buildings, lines by level, energy lost along the lines.
@@ -838,6 +940,7 @@ hour), **food** (the stock), **water** (the homes supplied) and **residents**.
   - **Health**: how the residents of the districts are doing, and the hospitals.
   - **Jobs**: jobs filled and unfilled, buildings stopped or closed.
   - **Condition**: how worn the buildings are, and which have broken down.
+  - **Firefighters**: how many hours the fire engine takes to reach each spot.
   - **Goods**: full yards and buildings stopped for lack of materials.
   - **Neighbourhood**: nuisances near homes, and the lakes.
   - **Wind**: how much wind the turbines already placed take away, the hills and the prevailing direction.
@@ -906,6 +1009,7 @@ and how much energy it produces or uses.
 | **M** | **Upgrade road** tool: dirt road → paved road → avenue |
 | **L** | **Upgrade line** tool: lines from level I → II → III |
 | **G** | Traffic view |
+| **N** or the button on the map | Minimap, on medium and large maps |
 | **I** or the **Views** button (on the map, top left) | Map views: traffic, power grid, water, condition, wind and the others |
 | **J** or the **Transport** button (at the top) | Transport panel: people, freight, busiest roads |
 | **E** or the bell (at the top) | Event log: current problems and what happened |
@@ -913,7 +1017,7 @@ and how much energy it produces or uses.
 | **K** or the scales button (at the top) | Market panel: buy and sell materials and food |
 | **U** or the tap button (at the top) | Water and waste panel: water, pumps, collection and landfills |
 | **P** or the hard-hat button (at the top) | Work panel: worker priorities, maintenance, rolling cuts, discontent |
-| **C** or the test-tube button (at the top) | Research panel: the current research, the queue and the 27 researches |
+| **C** or the test-tube button (at the top) | Research panel: the current research, the queue and the 30 researches |
 | **Rename** button (in the Tile panel) | Renames a street, district, hospital or park |
 | **Demolish** button (icon in the Tile panel) | Demolishes the selected building or construction site (half the cost refunded) |
 | **Upgrade** button (icon in the town hall's Tile panel) | Raises the town hall to the next level, once the goals of the level are complete |
@@ -928,10 +1032,11 @@ and how much energy it produces or uses.
 
 ### Languages
 
-The game is in **Italian, English, German, French and Spanish**. Pick **Language** in the **Settings** (start menu or
-pause menu) to switch at any time, without restarting; your choice is remembered. On first launch the game uses your
-system language if it's one of these five, and English otherwise. In the web version you can open a language
-straight away by adding `?lingua=en` (or `it`, `de`, `fr`, `es`) to the address.
+The game is in **eleven languages**: English, Italian, German, French, Spanish, Portuguese (Brazil), Polish, Russian, Simplified
+Chinese, Japanese and Korean. Pick **Language** in the **Settings** (start menu or pause menu) to switch at any time, without
+restarting; your choice is remembered. On first launch the game uses your system language if it's one of these, and English
+otherwise. In the web version you can open a language directly by adding `?lingua=en` (or `it`, `de`, `fr`, `es`, `pt`, `pl`,
+`ru`, `zh`, `ja`, `ko`) to the address.
 
 ### Settings
 
@@ -992,12 +1097,15 @@ The layout is picked automatically; you can switch between phone and computer in
 - **Crossed-out drop**: **water shortage**, the district gets less than half the water it needs.
 - **Murky drop**: the well has stopped, **groundwater polluted** by a nearby landfill.
 - **Heap with an arrow**: **landfill full**, waste goes out of town at a price.
+- **Flames** on a building: there's a **fire** (see [Emergencies and disasters](#emergencies-and-disasters)).
 - **Grey badge with the pause sign**: a building you've **suspended**.
 - **Green badge with two arrows**: a building with **high priority**.
 - **Lights at night**: after dark, districts and the town hall switch their lights on. A building with no power
   stays dark, so a dark district at night is a warning.
 
 ### Tips for your first game
+
+The easiest way to start is [Learn](#learn-to-play). If you'd rather play a free game:
 
 1. Pause and look at the map: **hills** are good for wind farms, and the dark **coal deposits** are where mines go.
    To the west is the **bridge**: power and goods from outside come through it.
@@ -1046,6 +1154,9 @@ The layout is picked automatically; you can switch between phone and computer in
     are never idle. Labs need engineers, and from town level the university trains them.
 25. Keep **districts** at least 6 tiles away from power plants, heavy industries and landfills: the air is worse near them.
 26. Set aside some money and a few materials for **repairs**, and check the **Condition** view now and then.
+27. From small town, build a **fire station** near a water source and the middle of town, and check the **Firefighters** view: a
+    fire far away has time to spread to the buildings next to it.
+28. Before you reach **200 residents**, queue the **Sewage treatment** research: the sewage of a large town pollutes.
 
 ## Saves
 
@@ -1054,7 +1165,7 @@ The layout is picked automatically; you can switch between phone and computer in
 - **Quick save**: **F5** saves, **F9** goes back to it. There is one per game and it is overwritten each time. On a
   tablet it's in the pause menu.
 - **Autosaves**: at the start of every game day, or every 3 or 7 days, or never (Settings); the last three are
-  kept.
+  kept. On **Android** the game also saves by itself when you leave the app or switch to another one.
 - **Load game** (start menu and pause menu): all your saves, grouped by game, with day, money, residents and date.
   From here you can **load**, **rename** a named save or **delete** one.
 - **Continue** (start menu) resumes the most recent save of any kind.
@@ -1126,6 +1237,10 @@ still load.
 **From 0.18.0** the format changes again: wear, reactors and strikes. Saves from earlier versions load with every building
 as new. A 0.18.0 save doesn't open in earlier versions.
 
+**From 0.19.0** the format changes again: emergencies, districts, maps and scenarios. Saves from earlier versions load: the map
+stays the one you had, disasters are off and the land is clean. A 0.19.0 save won't open in earlier versions. On **Linux** the
+settings (language, volume, interface size) are now in the file `preferenze.json`, next to the saves.
+
 Saves from one alpha version might not work with the next one: the [changelog](CHANGELOG.md) says so when it
 happens.
 
@@ -1133,18 +1248,16 @@ happens.
 
 What's already planned, roughly in this order. Plans may change.
 
-- **Emergencies**: fires and firefighters, protests and, for those who choose them, natural disasters.
-- **Districts and services**: more variety between the town's districts.
-- **New maps**: maps of different sizes, a different map every game, rivers and bridges, and a minimap.
-- **More languages**: Russian, Chinese, Japanese, Korean, Portuguese and Polish.
-- **Tutorial in levels**: a guide at the start, then levels with a few buildings at a time, explained with examples.
-- **Beta**: after the tutorial the game moves to the beta stage, with all the main parts in place.
+- **Beta**: all the main parts are in place; mistakes and game balance get fixed, with the help of your comments.
+- **More scenarios**: a valley without roads, a drought, an old power grid.
+- **A drive** through the streets of your town.
 - **After 1.0**: several towns linked together and an isometric view.
 
 ## Known issues
 
-- The **Windows** and **macOS** versions haven't been tested on real computers yet: if something goes wrong,
+- The **macOS** version hasn't been tested on a real Mac yet, and the **Windows** one only in part: if something goes wrong,
   [let us know](#reporting-a-problem-or-an-idea).
+- The **large** map can stutter on phones and older computers: choose the medium one.
 - The **Android** version is installed by hand, outside the Play Store.
 - The **phone** layout has been tried on simulated screens and on a real Android phone, not yet in a phone's
   browser. If something doesn't work, [let us know](#reporting-a-problem-or-an-idea).
@@ -1153,8 +1266,8 @@ What's already planned, roughly in this order. Plans may change.
 - On a **phone**, the padlock on locked building tiles covers one digit of the cost.
 - It's an **alpha**: the game's balance (costs, production, growth, traffic) still changes from one version to
   the next. Industries produce a lot in a few hours: if their yards fill up, build a truck depot early.
-- The German, French and Spanish translations haven't been reviewed by a native speaker yet: reports of
-  mistakes are welcome.
+- No translation has been reviewed by a native speaker yet: reports of mistakes are welcome, above all for Portuguese, Polish,
+  Russian, Chinese, Japanese and Korean, which are new.
 
 ## Versions
 
@@ -1191,7 +1304,8 @@ In the game, the **Credits** page opens from the start menu.
 Designed and made by **Marco Scarlino**, with Unity and with the help of AI tools for code, graphics and
 translations.
 
-Fonts: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (Bitstream Vera license).
+Fonts: Barlow Semi Condensed (SIL Open Font License 1.1), DejaVu Sans (Bitstream Vera license), Noto Sans CJK for
+Chinese, Japanese and Korean (SIL Open Font License 1.1).
 
 Music and sound effects are synthesised note by note by a program written for the game: no third-party samples, and
 no music generated with artificial intelligence.
