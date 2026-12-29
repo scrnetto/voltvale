@@ -1,0 +1,26 @@
+{
+  "id": "pochi_manutentori",
+  "mappa": {"grandezza": "piccola", "seme": 1234},
+  "difficolta": "normale",
+  "disastri": "nessuno",
+  "costruzioni_vietate": ["officina"],
+  "regole": {"squadre": {"municipio": 1}, "degrado": {"riparazione": {"quota_ore": 1.0}, "manutenzione": {"bassa": {"usura": 6.3}, "normale": {"usura": 4.5}, "alta": {"usura": 2.7}}}},
+  "durata_giorni": 365,
+  "medaglie": {"oro": 200, "argento": 260},
+  "tappe": [
+    {"id": "condizione", "tipo": "condizione_media", "valore": 80, "giorni": 30},
+    {"id": "abitanti", "tipo": "abitanti", "valore": 300}
+  ],
+  "citta": {
+    "abitanti": 200,
+    "denaro": 10000,
+    "cibo": 548,
+    "carbone": 500,
+    "scorte": {"legname": 5502, "pietra": 5558},
+    "felicita": 71,
+    "municipio_livello": 2,
+    "ricerche": ["batterie_capienti", "caldaie_efficienti", "isolamento_case", "logistica", "pannelli_efficienti", "prospezione", "turbine_alte"],
+    "strade": [[1, 12, 1], [1, 15, 1], [2, 12, 1], [2, 14, 1], [2, 15, 1], [3, 12, 1], [3, 14, 1], [4, 12, 1], [4, 14, 1], [5, 12, 1], [5, 14, 1], [6, 12, 1], [6, 14, 1], [7, 12, 1], [7, 14, 1], [8, 12, 1], [8, 13, 1], [8, 14, 1], [9, 12, 1], [10, 12, 1], [11, 12, 1], [12, 12, 1], [13, 7, 1], [13, 8, 1], [13, 9, 1], [13, 10, 1], [13, 12, 1], [14, 7, 1], [14, 12, 1], [15, 7, 1], [15, 9, 1], [15, 12, 1], [16, 7, 1], [16, 9, 1], [16, 11, 1], [16, 13, 1], [17, 7, 1], [17, 9, 1], [17, 10, 1], [17, 12, 1], [18, 7, 1], [18, 8, 1], [18, 10, 1], [18, 11, 1], [18, 12, 1], [19, 8, 1], [19, 10, 1], [19, 12, 1], [20, 8, 1], [20, 10, 1], [20, 12, 1], [21, 8, 1], [21, 9, 1], [21, 12, 1], [22, 9, 1], [22, 10, 1], [22, 12, 1], [22, 13, 1], [22, 14, 1], [23, 10, 1], [23, 11, 1], [23, 12, 1], [23, 14, 1], [24, 12, 1], [24, 13, 1], [24, 14, 1], [25, 14, 1]],
+    "costruzioni": [["quartiere", 15, 11, 1, 0.55], ["quartiere", 17, 11, 1, 0.55], ["quartiere", 15, 13, 1, 0.55], ["quartiere", 17, 13, 1, 0.55], ["linea", 2, 12], ["linea", 3, 12], ["linea", 4, 12], ["linea", 5, 12], ["linea", 6, 12], ["linea", 7, 12], ["linea", 8, 12], ["linea", 9, 12], ["linea", 10, 12], ["linea", 11, 12], ["linea", 12, 12], ["linea", 13, 12], ["linea", 14, 12], ["linea", 15, 12], ["eolico", 1, 11, 1, 0.55], ["eolico", 2, 11, 1, 0.55], ["solare", 3, 11, 1, 0.55], ["solare", 4, 11, 1, 0.55], ["batteria", 7, 11, 1, 0.55], ["batteria", 8, 11, 1, 0.55], ["quartiere", 5, 11, 1, 0.55], ["fattoria", 9, 11, 1, 0.55], ["quartiere", 6, 11, 1, 0.55], ["scuola", 10, 11, 1, 0.55], ["quartiere", 11, 11, 1, 0.55], ["fattoria", 12, 11, 1, 0.55], ["eolico", 2, 13, 1, 0.55], ["quartiere", 13, 11, 1, 0.55], ["eolico", 14, 11, 1, 0.55], ["pozzo", 3, 13, 1, 0.55], ["quartiere", 4, 13, 1, 0.55], ["pozzo", 11, 13, 1, 0.55], ["eolico", 5, 13, 1, 0.55], ["quartiere", 6, 13, 1, 0.55], ["eolico", 7, 13, 1, 0.55], ["quartiere", 12, 13, 1, 0.55], ["centro_raccolta", 14, 13, 1, 0.55], ["linea", 0, 14], ["linea", 1, 15], ["discarica", 2, 16, 1, 0.55], ["linea", 16, 11], ["solare", 16, 10, 1, 0.55], ["quartiere", 15, 10, 1, 0.55], ["linea", 17, 10], ["linea", 16, 9], ["linea", 18, 10], ["linea", 19, 10], ["linea", 20, 11], ["linea", 21, 12], ["linea", 22, 13], ["linea", 23, 14], ["parco", 18, 9, 1, 0.55], ["quartiere", 16, 8, 1, 0.55], ["eolico", 17, 8, 1, 0.55], ["eolico", 0, 15, 1, 0.55], ["segheria", 9, 13, 1, 0.55], ["cava", 24, 15, 1, 0.55], ["deposito", 15, 8, 1, 0.55], ["serra", 19, 11, 1, 0.55], ["frigorifero", 19, 9, 1, 0.55], ["laboratorio", 20, 9, 1, 0.55], ["quartiere", 20, 13, 1, 0.55], ["istituto_tecnico", 22, 11, 1, 0.55], ["quartiere", 21, 13, 1, 0.55], ["pozzo", 23, 13, 2, 0.55], ["torre_acqua", 21, 14, 1, 0.55], ["solare", 22, 15, 1, 0.55], ["eolico", 23, 15, 1, 0.55], ["linea", 15, 9], ["quartiere", 14, 9, 1, 0.55], ["eolico", 14, 8, 1, 0.55], ["quartiere", 14, 10, 1, 0.55], ["linea", 17, 12], ["quartiere", 18, 13, 1, 0.55], ["eolico", 1, 16, 1, 0.55], ["linea", 18, 12], ["linea", 23, 12], ["fattoria", 19, 13, 1, 0.55], ["quartiere", 24, 11, 1, 0.55], ["linea", 23, 11], ["linea", 24, 14], ["solare", 24, 10, 1, 0.55], ["eolico", 25, 15, 1, 0.55], ["quartiere", 25, 13, 1, 0.55], ["linea", 22, 10], ["eolico", 23, 9, 1, 0.55], ["linea", 21, 9], ["quartiere", 22, 8, 1, 0.55], ["linea", 20, 8], ["quartiere", 20, 7, 1, 0.55], ["pozzo", 19, 7, 1, 0.55]]
+  }
+}

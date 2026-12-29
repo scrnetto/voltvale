@@ -23,7 +23,7 @@
       "capacita_batteria": 0,
       "efficienza_batteria": 1.0,
       "bonus_collina": 1.0,
-      "terreni": ["pianura", "collina", "costa", "giacimento", "bosco"],
+      "terreni": ["pianura", "collina", "costa", "giacimento", "bosco", "fiume"],
       "sprite": "linea",
       "animazione": null
     },
@@ -59,7 +59,8 @@
       "animazione": null
     },
     {
-      "id": "centrale_carbone",
+      "id": "centrale_carbone", "inquina_terreno": true,
+      "incendio": true,
       "usura": {"tempo_mese": 0.0675, "lavoro_mese": 0.0675},
       "categoria": "energia",
       "municipio_minimo": 1,
@@ -220,6 +221,7 @@
     },
     {
       "id": "batteria",
+      "incendio": true,
       "usura": {"tempo_mese": 0.0225, "lavoro_mese": 0, "ciclo": 0.001499},
       "categoria": "energia",
       "municipio_minimo": 1,
@@ -275,7 +277,12 @@
       "animazione": null
     },
     {
-      "id": "quartiere",
+      "id": "quartiere", "terreno_pulito": true,
+      "incendio": true,
+      "livelli_quartieri": [
+        {"livello": 2, "moltiplicatore": 1.6, "posti_in_piu": {"lavoratori": 2}, "costo": 350, "materiali": {"legname": 10, "cemento": 25}, "ore_cantiere": 24, "municipio_minimo": 2, "ricerca": null, "felicita_minima": 55, "acqua_minima": 0.95},
+        {"livello": 3, "moltiplicatore": 2.4, "posti_in_piu": {"lavoratori": 2}, "costo": 700, "materiali": {"cemento": 50, "rame": 5}, "ore_cantiere": 48, "municipio_minimo": 3, "ricerca": null, "felicita_minima": 65, "acqua_minima": 0.95, "raggio_servizi": 4}
+      ],
       "categoria": "citta",
       "municipio_minimo": 1,
       "ore_costruzione": 16,
@@ -304,7 +311,7 @@
       "animazione": null
     },
     {
-      "id": "fattoria",
+      "id": "fattoria", "terreno_pulito": true,
       "categoria": "cibo",
       "municipio_minimo": 1,
       "ore_costruzione": 16,
@@ -390,7 +397,7 @@
       "animazione": null
     },
     {
-      "id": "serra",
+      "id": "serra", "terreno_pulito": true,
       "categoria": "cibo",
       "municipio_minimo": 2,
       "ore_costruzione": 24,
@@ -420,8 +427,8 @@
       "sprite": "serra",
       "animazione": null
     },
-    {"id": "serbatoio", "categoria": "trasporti", "municipio_minimo": 2, "ore_costruzione": 16, "famiglia_lavoro": "idraulica", "richiede_strada": true, "nome_log": "Serbatoio", "tipo": "magazzino", "fonte": "nessuna", "costo": 700, "materiali": {"cemento": 20, "rame": 2}, "manutenzione": 0.2, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.1, "capacita_liquidi": {"gas": 600, "greggio": 120, "carburante": 60}, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0, "abitanti": 0, "posti_lavoro": {"lavoratori": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "terreni": ["pianura", "collina"], "sprite": "serbatoio", "animazione": null},
-    {"id": "impianto_biogas", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Impianto a biogas", "tipo": "industria", "fonte": "nessuna", "attiva_con": "transizione", "costo": 900, "materiali": {"cemento": 20, "rame": 2}, "manutenzione": 0.3, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.3, "produzione_materiale": {"gas": 8}, "consumo_materiale": {}, "biogas": {"raggio_fattorie": 3, "fattorie_piene": 4}, "capacita_locale": 96, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.01, "abitanti": 0, "posti_lavoro": {"lavoratori": 1, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "impianto_biogas", "animazione": null, "camino": [57, 8]},
+    {"id": "serbatoio", "incendio": true, "categoria": "trasporti", "municipio_minimo": 2, "ore_costruzione": 16, "famiglia_lavoro": "idraulica", "richiede_strada": true, "nome_log": "Serbatoio", "tipo": "magazzino", "fonte": "nessuna", "costo": 700, "materiali": {"cemento": 20, "rame": 2}, "manutenzione": 0.2, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.1, "capacita_liquidi": {"gas": 600, "greggio": 120, "carburante": 60}, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0, "abitanti": 0, "posti_lavoro": {"lavoratori": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "terreni": ["pianura", "collina"], "sprite": "serbatoio", "animazione": null},
+    {"id": "impianto_biogas", "incendio": true, "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Impianto a biogas", "tipo": "industria", "fonte": "nessuna", "attiva_con": "transizione", "costo": 900, "materiali": {"cemento": 20, "rame": 2}, "manutenzione": 0.3, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.3, "produzione_materiale": {"gas": 8}, "consumo_materiale": {}, "biogas": {"raggio_fattorie": 3, "fattorie_piene": 4}, "capacita_locale": 96, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.01, "abitanti": 0, "posti_lavoro": {"lavoratori": 1, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "impianto_biogas", "animazione": null, "camino": [57, 8]},
     {"id": "elettrolizzatore", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "categoria": "energia", "municipio_minimo": 3, "ore_costruzione": 48, "famiglia_lavoro": "elettrica", "richiede_strada": true, "nome_log": "Elettrolizzatore", "tipo": "industria", "fonte": "nessuna", "attiva_con": "transizione", "costo": 2200, "materiali": {"cemento": 30, "rame": 10, "plastica": 6}, "manutenzione": 0.8, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0, "produzione_materiale": {"gas": 0}, "consumo_materiale": {}, "elettrolisi": {"potenza": 5, "gas_per_mwh": 0.6}, "capacita_locale": 60, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0, "abitanti": 0, "posti_lavoro": {"lavoratori": 1, "tecnici": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura", "collina"], "sprite": "elettrolizzatore", "animazione": null},
     {"id": "accumulo_calore", "categoria": "energia", "municipio_minimo": 3, "ore_costruzione": 24, "famiglia_lavoro": "idraulica", "richiede_strada": true, "nome_log": "Accumulo di calore", "tipo": "servizio", "fonte": "nessuna", "attiva_con": "transizione", "costo": 800, "materiali": {"cemento": 30, "rame": 4}, "manutenzione": 0.1, "stipendio_ora": 0, "capacita": 0, "consumo_energia": 0, "accumulo_calore": {"capacita": 120, "portata": 20, "raggio": 4, "perdita_ora": 0.005}, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0, "abitanti": 0, "posti_lavoro": {}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura", "collina"], "sprite": "accumulo_calore", "animazione": null},
     {
@@ -455,7 +462,7 @@
       "animazione": null
     },
     {
-      "id": "parco",
+      "id": "parco", "terreno_pulito": true,
       "categoria": "citta",
       "municipio_minimo": 1,
       "ore_costruzione": 8,
@@ -486,7 +493,11 @@
       "animazione": null
     },
     {
-      "id": "ospedale",
+      "id": "ospedale", "terreno_pulito": true,
+      "livelli_quartieri": [
+        {"livello": 2, "moltiplicatore": 1.6, "posti_in_piu": {"tecnici": 1}, "costo": 1500, "materiali": {"cemento": 50, "rame": 5}, "ore_cantiere": 36, "municipio_minimo": 3, "ricerca": null},
+        {"livello": 3, "moltiplicatore": 2.4, "posti_in_piu": {"tecnici": 1}, "costo": 2800, "materiali": {"cemento": 90, "rame": 15}, "ore_cantiere": 60, "municipio_minimo": 4, "ricerca": null}
+      ],
       "categoria": "citta",
       "municipio_minimo": 3,
       "ore_costruzione": 48,
@@ -518,6 +529,7 @@
     },
     {
       "id": "segheria",
+      "incendio": true,
       "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045},
       "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 360, "materiali": {"cemento": 15}, "ore_cantiere": 10, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 600, "materiali": {"cemento": 25, "rame": 5}, "ore_cantiere": 20, "municipio_minimo": 3, "ricerca": null}],
       "categoria": "industria",
@@ -643,10 +655,10 @@
       "animazione": null,
       "camino": [29, 12]
     },
-    {"id": "pozzo_petrolio", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 720, "materiali": {"cemento": 25, "rame": 5}, "ore_cantiere": 12, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 1200, "materiali": {"cemento": 35, "rame": 10}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null}], "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Pozzo di petrolio", "tipo": "industria", "fonte": "nessuna", "sottosuolo": "petrolio", "costo": 1200, "materiali": {"cemento": 15, "rame": 5}, "manutenzione": 0.4, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.8, "produzione_materiale": {"greggio": 3}, "consumo_materiale": {}, "capacita_locale": 48, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.03, "abitanti": 0, "posti_lavoro": {"lavoratori": 2, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "pozzo_petrolio", "animazione": "pozzo_petrolio"},
-    {"id": "pozzo_gas", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 600, "materiali": {"cemento": 25}, "ore_cantiere": 12, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 1000, "materiali": {"cemento": 35, "rame": 5}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null}], "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Pozzo di gas", "tipo": "industria", "fonte": "nessuna", "sottosuolo": "gas", "costo": 1000, "materiali": {"cemento": 15}, "manutenzione": 0.35, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.5, "produzione_materiale": {"gas": 20}, "consumo_materiale": {}, "capacita_locale": 240, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.02, "abitanti": 0, "posti_lavoro": {"lavoratori": 1, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "pozzo_gas", "animazione": null},
+    {"id": "pozzo_petrolio", "inquina_terreno": true, "incendio": true, "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 720, "materiali": {"cemento": 25, "rame": 5}, "ore_cantiere": 12, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 1200, "materiali": {"cemento": 35, "rame": 10}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null}], "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Pozzo di petrolio", "tipo": "industria", "fonte": "nessuna", "sottosuolo": "petrolio", "costo": 1200, "materiali": {"cemento": 15, "rame": 5}, "manutenzione": 0.4, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.8, "produzione_materiale": {"greggio": 3}, "consumo_materiale": {}, "capacita_locale": 48, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.03, "abitanti": 0, "posti_lavoro": {"lavoratori": 2, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "pozzo_petrolio", "animazione": "pozzo_petrolio"},
+    {"id": "pozzo_gas", "incendio": true, "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 600, "materiali": {"cemento": 25}, "ore_cantiere": 12, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 1000, "materiali": {"cemento": 35, "rame": 5}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null}], "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Pozzo di gas", "tipo": "industria", "fonte": "nessuna", "sottosuolo": "gas", "costo": 1000, "materiali": {"cemento": 15}, "manutenzione": 0.35, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.5, "produzione_materiale": {"gas": 20}, "consumo_materiale": {}, "capacita_locale": 240, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.02, "abitanti": 0, "posti_lavoro": {"lavoratori": 1, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "pozzo_gas", "animazione": null},
     {"id": "miniera_rame", "attiva_con": "minerali", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 600, "materiali": {"cemento": 25}, "ore_cantiere": 12, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 1000, "materiali": {"cemento": 35, "rame": 5}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null}], "categoria": "industria", "municipio_minimo": 2, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Miniera di rame", "tipo": "industria", "fonte": "nessuna", "sottosuolo": "rame", "costo": 1000, "materiali": {"cemento": 20}, "manutenzione": 0.4, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 1.0, "produzione_materiale": {"rame": 0.5}, "consumo_materiale": {}, "capacita_locale": 40, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.04, "abitanti": 0, "posti_lavoro": {"lavoratori": 2, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "miniera_rame", "animazione": null},
-    {"id": "raffineria", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 2400, "materiali": {"cemento": 90, "rame": 15}, "ore_cantiere": 36, "municipio_minimo": 3, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 4000, "materiali": {"cemento": 100, "rame": 20}, "ore_cantiere": 72, "municipio_minimo": 4, "ricerca": null}], "categoria": "industria", "municipio_minimo": 3, "ore_costruzione": 72, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Raffineria", "tipo": "industria", "fonte": "nessuna", "costo": 4000, "materiali": {"cemento": 80, "rame": 15}, "manutenzione": 1.5, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 3, "produzione_materiale": {"carburante": 3, "bitume": 2, "plastica": 0}, "consumo_materiale": {"greggio": 6}, "capacita_locale": 48, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.15, "abitanti": 0, "posti_lavoro": {"lavoratori": 6, "operai": 2, "tecnici": 2, "ingegneri": 1}, "massimo_in_mappa": 1, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "raffineria", "animazione": null, "camino": [58, 5]},
+    {"id": "raffineria", "inquina_terreno": true, "incendio": true, "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "livelli": [{"livello": 2, "moltiplicatore": 1.25, "consumo": 1.2, "posti_in_piu": {"tecnici": 1}, "costo": 2400, "materiali": {"cemento": 90, "rame": 15}, "ore_cantiere": 36, "municipio_minimo": 3, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "consumo": 1.4, "posti_in_piu": {"ingegneri": 1}, "costo": 4000, "materiali": {"cemento": 100, "rame": 20}, "ore_cantiere": 72, "municipio_minimo": 4, "ricerca": null}], "categoria": "industria", "municipio_minimo": 3, "ore_costruzione": 72, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Raffineria", "tipo": "industria", "fonte": "nessuna", "costo": 4000, "materiali": {"cemento": 80, "rame": 15}, "manutenzione": 1.5, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 3, "produzione_materiale": {"carburante": 3, "bitume": 2, "plastica": 0}, "consumo_materiale": {"greggio": 6}, "capacita_locale": 48, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.15, "abitanti": 0, "posti_lavoro": {"lavoratori": 6, "operai": 2, "tecnici": 2, "ingegneri": 1}, "massimo_in_mappa": 1, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura"], "sprite": "raffineria", "animazione": null, "camino": [58, 5]},
     {
       "id": "deposito",
       "categoria": "trasporti",
@@ -767,6 +779,7 @@
     },
     {
       "id": "centrale_gas",
+      "incendio": true,
       "usura": {"tempo_mese": 0.0675, "lavoro_mese": 0.0675},
       "livelli": [{"livello": 2, "moltiplicatore": 1.25, "posti_in_piu": {"tecnici": 1}, "costo": 540, "materiali": {"cemento": 40}, "ore_cantiere": 12, "municipio_minimo": 2, "ricerca": null}, {"livello": 3, "moltiplicatore": 1.5, "posti_in_piu": {"ingegneri": 1}, "costo": 900, "materiali": {"cemento": 50, "rame": 5}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null}],
       "categoria": "energia",
@@ -834,7 +847,7 @@
       "camino": [14, 6]
     },
     {
-      "id": "pozzo",
+      "id": "pozzo", "terreno_pulito": true,
       "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045},
       "categoria": "servizi",
       "municipio_minimo": 1,
@@ -897,7 +910,7 @@
       "animazione": null
     },
     {
-      "id": "presa_lago",
+      "id": "presa_lago", "accetta_fiume": true, "terreno_pulito": true,
       "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045},
       "categoria": "servizi",
       "municipio_minimo": 2,
@@ -1091,7 +1104,11 @@
       "squadre": 2
     },
     {
-      "id": "scuola",
+      "id": "scuola", "terreno_pulito": true,
+      "livelli_quartieri": [
+        {"livello": 2, "moltiplicatore": 1.6, "posti_in_piu": {"operai": 1}, "costo": 450, "materiali": {"cemento": 20}, "ore_cantiere": 16, "municipio_minimo": 2, "ricerca": null},
+        {"livello": 3, "moltiplicatore": 2.4, "posti_in_piu": {"operai": 1}, "costo": 900, "materiali": {"cemento": 40, "rame": 5}, "ore_cantiere": 30, "municipio_minimo": 3, "ricerca": null}
+      ],
       "categoria": "servizi",
       "municipio_minimo": 1,
       "ore_costruzione": 24,
@@ -1124,7 +1141,11 @@
       "animazione": null
     },
     {
-      "id": "istituto_tecnico",
+      "id": "istituto_tecnico", "terreno_pulito": true,
+      "livelli_quartieri": [
+        {"livello": 2, "moltiplicatore": 1.6, "posti_in_piu": {"tecnici": 1}, "costo": 1000, "materiali": {"cemento": 35, "rame": 5}, "ore_cantiere": 24, "municipio_minimo": 3, "ricerca": null},
+        {"livello": 3, "moltiplicatore": 2.4, "posti_in_piu": {"tecnici": 1}, "costo": 1900, "materiali": {"cemento": 60, "rame": 10}, "ore_cantiere": 40, "municipio_minimo": 3, "ricerca": null}
+      ],
       "categoria": "servizi",
       "municipio_minimo": 2,
       "ore_costruzione": 36,
@@ -1157,7 +1178,11 @@
       "animazione": null
     },
     {
-      "id": "universita",
+      "id": "universita", "terreno_pulito": true,
+      "livelli_quartieri": [
+        {"livello": 2, "moltiplicatore": 1.6, "posti_in_piu": {"ingegneri": 1}, "costo": 2300, "materiali": {"cemento": 60, "rame": 10}, "ore_cantiere": 40, "municipio_minimo": 3, "ricerca": null},
+        {"livello": 3, "moltiplicatore": 2.4, "posti_in_piu": {"ingegneri": 1}, "costo": 4300, "materiali": {"cemento": 110, "rame": 20}, "ore_cantiere": 72, "municipio_minimo": 4, "ricerca": null}
+      ],
       "categoria": "servizi",
       "municipio_minimo": 3,
       "ore_costruzione": 60,
@@ -1273,6 +1298,47 @@
       "terreni": ["pianura", "collina"],
       "sprite": "centrale_nucleare",
       "animazione": null
-    }
+    },
+    {
+      "id": "caserma",
+      "attiva_con": "emergenze",
+      "categoria": "citta",
+      "municipio_minimo": 2,
+      "ore_costruzione": 36,
+      "famiglia_lavoro": "edile",
+      "richiede_strada": true,
+      "nome_log": "Caserma dei pompieri",
+      "tipo": "servizio",
+      "fonte": "nessuna",
+      "costo": 1500,
+      "materiali": {
+        "legname": 15,
+        "cemento": 25
+      },
+      "manutenzione": 0.6,
+      "stipendio_ora": 1.5,
+      "capacita": 0,
+      "consumo_energia": 0.4,
+      "propaga_rete": true,
+      "consumo_carbone": 0,
+      "produzione_carbone": 0,
+      "inquinamento": 0,
+      "abitanti": 0,
+      "posti_lavoro": { "lavoratori": 2 },
+      "capacita_batteria": 0,
+      "efficienza_batteria": 1.0,
+      "bonus_collina": 1.0,
+      "terreni": [
+        "pianura",
+        "collina"
+      ],
+      "sprite": "caserma",
+      "animazione": null,
+      "orario": "continuo",
+      "mezzi_pompieri": 1
+    },
+    {"id": "impianto_riciclo", "incendio": true, "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "categoria": "servizi", "municipio_minimo": 3, "ore_costruzione": 24, "famiglia_lavoro": "meccanica", "richiede_strada": true, "nome_log": "Impianto di riciclo", "tipo": "rifiuti", "fonte": "nessuna", "attiva_con": "quartieri_servizi", "costo": 1200, "materiali": {"cemento": 30}, "manutenzione": 0.5, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.3, "trattamento_rifiuti": 1.0, "quota_residua_rifiuti": 0.4, "produzione_materiale": {"plastica": 0.1, "rame": 0.02}, "consumo_materiale": {}, "capacita_locale": 24, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0, "abitanti": 0, "posti_lavoro": {"lavoratori": 2, "operai": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "giornaliero", "terreni": ["pianura", "collina"], "sprite": "impianto_riciclo", "animazione": null},
+    {"id": "termovalorizzatore", "incendio": true, "usura": {"tempo_mese": 0.0675, "lavoro_mese": 0.0675}, "categoria": "servizi", "municipio_minimo": 3, "ore_costruzione": 48, "famiglia_lavoro": "elettrica", "richiede_strada": true, "nome_log": "Termovalorizzatore", "tipo": "centrale", "fonte": "rifiuti", "attiva_con": "quartieri_servizi", "costo": 2500, "materiali": {"cemento": 60, "rame": 5}, "manutenzione": 1.5, "stipendio_ora": 1.5, "capacita": 1.2, "consumo_energia": 0, "termovalorizzazione": {"tonnellate_ora": 2, "fossa": 48, "calore_per_tonnellata": 1, "raggio_calore": 4, "quota_ceneri": 0.2}, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0.12, "abitanti": 0, "posti_lavoro": {"lavoratori": 2, "tecnici": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura", "collina"], "sprite": "termovalorizzatore", "animazione": null, "camino": [51, 5]},
+    {"id": "depuratore", "usura": {"tempo_mese": 0.045, "lavoro_mese": 0.045}, "categoria": "servizi", "municipio_minimo": 3, "ore_costruzione": 40, "famiglia_lavoro": "idraulica", "richiede_strada": true, "nome_log": "Depuratore", "tipo": "rifiuti", "fonte": "nessuna", "attiva_con": "quartieri_servizi", "costo": 1800, "materiali": {"cemento": 50, "rame": 3}, "manutenzione": 0.8, "stipendio_ora": 1.5, "capacita": 0, "consumo_energia": 0.8, "depura_abitanti": 250, "consumo_carbone": 0, "produzione_carbone": 0, "inquinamento": 0, "abitanti": 0, "posti_lavoro": {"lavoratori": 1, "tecnici": 1}, "capacita_batteria": 0, "efficienza_batteria": 1.0, "bonus_collina": 1.0, "propaga_rete": true, "orario": "continuo", "terreni": ["pianura", "collina", "costa"], "sprite": "depuratore", "animazione": null}
   ]
 }

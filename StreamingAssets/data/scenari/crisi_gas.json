@@ -1,0 +1,26 @@
+{
+  "id": "crisi_gas",
+  "mappa": {"grandezza": "piccola", "seme": 2718},
+  "difficolta": "normale",
+  "disastri": "nessuno",
+  "regole": {"combustibili": {"crisi": {"finestra_giorni": 1, "giorno_minimo": 1, "durata_min": 120, "durata_max": 120, "moltiplicatore": {"gas": 8.0}}}},
+  "durata_giorni": 150,
+  "medaglie": {"oro": 65, "argento": 90},
+  "tappe": [
+    {"id": "inverno", "tipo": "giorno", "valore": 45},
+    {"id": "calore", "tipo": "calore_coperto", "valore": 90, "giorni": 10},
+    {"id": "gas", "tipo": "gas_comprato_max", "valore": 0, "giorni": 10, "insieme": ["inverno", "calore"]}
+  ],
+  "citta": {
+    "abitanti": 250,
+    "denaro": 12000,
+    "cibo": 547,
+    "carbone": 500,
+    "scorte": {"legname": 9529, "pietra": 7680, "cemento": 1246},
+    "felicita": 76,
+    "municipio_livello": 3,
+    "ricerche": ["logistica", "medicina_preventiva", "pannelli_efficienti", "prospezione", "turbine_alte", "viali"],
+    "strade": [[1, 12, 1], [1, 14, 1], [1, 16, 1], [2, 12, 1], [2, 14, 1], [2, 16, 1], [3, 12, 1], [3, 14, 1], [3, 16, 1], [4, 12, 1], [4, 14, 1], [4, 16, 1], [5, 12, 1], [5, 14, 1], [5, 16, 1], [6, 12, 1], [6, 14, 1], [6, 16, 1], [7, 12, 1], [7, 14, 1], [7, 16, 1], [8, 8, 1], [8, 12, 1], [8, 14, 1], [8, 16, 1], [9, 8, 1], [9, 10, 1], [9, 12, 1], [9, 14, 1], [9, 16, 1], [10, 8, 1], [10, 10, 1], [10, 12, 1], [10, 14, 1], [10, 16, 1], [11, 8, 1], [11, 10, 1], [11, 12, 1], [11, 13, 1], [11, 14, 1], [11, 16, 1], [12, 8, 1], [12, 10, 1], [12, 12, 1], [12, 13, 1], [12, 16, 1], [13, 8, 1], [13, 10, 1], [13, 12, 1], [13, 15, 1], [13, 16, 1], [14, 8, 1], [14, 10, 1], [14, 12, 1], [14, 14, 1], [14, 15, 1], [15, 8, 1], [15, 10, 1], [15, 12, 1], [15, 14, 1], [16, 8, 1], [16, 10, 1], [16, 11, 1], [16, 13, 1], [16, 14, 1], [17, 8, 1], [17, 12, 1], [18, 8, 1], [18, 9, 1], [18, 10, 1], [18, 12, 1], [18, 13, 1], [18, 14, 1], [19, 10, 1], [19, 14, 1], [20, 10, 1], [20, 11, 1], [20, 12, 1], [20, 13, 1], [20, 14, 1], [21, 13, 1], [22, 13, 1], [22, 14, 1], [22, 15, 1]],
+    "costruzioni": [["quartiere", 15, 11], ["quartiere", 17, 11], ["quartiere", 15, 13], ["quartiere", 17, 13], ["linea", 2, 12], ["linea", 3, 12], ["linea", 4, 12], ["linea", 5, 12], ["linea", 6, 12], ["linea", 7, 12], ["linea", 8, 12], ["linea", 9, 12], ["linea", 10, 12], ["linea", 11, 12], ["linea", 12, 12], ["linea", 13, 12], ["linea", 14, 12], ["linea", 15, 12], ["eolico", 1, 11, 1, 0.961], ["eolico", 2, 11, 1, 0.772], ["solare", 3, 11, 1, 0.799], ["solare", 4, 11, 1, 0.799], ["quartiere", 5, 11], ["fattoria", 6, 11], ["quartiere", 8, 11], ["scuola", 7, 11], ["quartiere", 9, 11], ["eolico", 10, 11, 1, 0.778], ["fattoria", 11, 11], ["quartiere", 12, 11], ["eolico", 13, 11, 1, 0.786], ["pozzo", 2, 13, 1, 0.916], ["quartiere", 14, 11], ["pozzo", 9, 13, 3, 0.904], ["eolico", 3, 13, 1, 0.812], ["quartiere", 4, 13], ["eolico", 5, 13, 1, 0.848], ["quartiere", 6, 13], ["centro_raccolta", 7, 13], ["linea", 11, 13], ["solare", 8, 13, 1, 0.833], ["discarica", 12, 14], ["quartiere", 10, 13], ["linea", 16, 11], ["linea", 15, 10], ["parco", 13, 13], ["linea", 17, 12], ["linea", 18, 12], ["linea", 0, 13], ["linea", 12, 13], ["linea", 16, 13], ["linea", 1, 14], ["quartiere", 14, 13], ["linea", 2, 14], ["linea", 3, 14], ["eolico", 0, 14, 1, 0.828], ["eolico", 17, 10, 1, 0.907], ["centrale_gas", 15, 9, 1, 0.776], ["centrale_gas", 14, 9, 1, 0.777], ["segheria", 19, 12, 1, 0.984], ["cava", 19, 13, 1, 0.963], ["deposito", 16, 9], ["serra", 18, 11], ["frigorifero", 19, 11], ["torre_acqua", 1, 15], ["laboratorio", 13, 14], ["linea", 14, 10], ["officina", 17, 14], ["officina", 2, 15], ["linea", 16, 10], ["quartiere", 13, 9], ["istituto_tecnico", 3, 15], ["linea", 13, 10], ["quartiere", 17, 9], ["linea", 18, 13], ["linea", 4, 14], ["linea", 5, 14], ["solare", 12, 9, 1, 0.876], ["linea", 12, 10], ["quartiere", 5, 15], ["linea", 6, 14], ["linea", 7, 14], ["quartiere", 11, 9], ["linea", 11, 10], ["quartiere", 7, 15], ["linea", 8, 14], ["linea", 9, 14], ["linea", 10, 14], ["fattoria", 10, 9], ["quartiere", 9, 15], ["linea", 10, 10], ["solare", 10, 15, 1, 0.917], ["linea", 11, 14], ["linea", 15, 14], ["quartiere", 9, 9], ["linea", 9, 10], ["quartiere", 8, 10], ["quartiere", 8, 9], ["linea", 19, 14], ["linea", 20, 14], ["linea", 0, 15], ["linea", 20, 13], ["parco", 19, 15], ["quartiere", 20, 15], ["cava", 18, 15, 1, 0.888], ["segheria", 21, 14, 1, 0.9], ["linea", 20, 12], ["linea", 20, 11], ["linea", 19, 10], ["linea", 18, 9], ["autoparco", 19, 8], ["cementificio", 19, 9, 1, 0.916], ["ospedale", 20, 9], ["linea", 17, 8], ["solare", 17, 7, 1, 0.958], ["quartiere", 16, 7], ["quartiere", 18, 7], ["linea", 1, 16], ["quartiere", 2, 17], ["linea", 16, 8], ["linea", 15, 8], ["linea", 14, 8], ["fattoria", 14, 7], ["quartiere", 13, 7]]
+  }
+}

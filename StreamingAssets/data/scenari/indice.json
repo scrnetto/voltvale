@@ -1,0 +1,3 @@
+{"scenari": ["nuovi_arrivi", "inverno_lungo", "crisi_gas", "pochi_manutentori", "citta_da_ricostruire", "isola", "addio_carbone"],
+ "livelli": ["prima_luce", "vento", "carbone_fumo", "merci", "cibo", "persone", "ponte", "freddo", "acqua", "scuole", "guasti"],
+ "esame": "addio_carbone"}

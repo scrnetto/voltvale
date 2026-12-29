@@ -1,0 +1,29 @@
+{
+  "id": "citta_da_ricostruire",
+  "mappa": {"grandezza": "piccola", "seme": 8128},
+  "difficolta": "normale",
+  "disastri": "nessuno",
+  "regole": {"degrado": {"riparazione": {"quota_ore": 0.8}}},
+  "durata_giorni": 365,
+  "medaglie": {"oro": 225, "argento": 290},
+  "tappe": [
+    {"id": "casa", "tipo": "sfollati_max", "valore": 0},
+    {"id": "condizione", "tipo": "condizione_media", "valore": 85, "giorni": 10},
+    {"id": "luce", "tipo": "senza_blackout", "valore": 1, "giorni": 20},
+    {"id": "abitanti", "tipo": "abitanti", "valore": 400}
+  ],
+  "citta": {
+    "abitanti": 120,
+    "denaro": 1000,
+    "cibo": 547,
+    "carbone": 500,
+    "scorte": {"legname": 0, "pietra": 0, "cemento": 0},
+    "felicita": 75,
+    "municipio_livello": 3,
+    "ricerche": ["batterie_capienti", "caldaie_efficienti", "isolamento_case", "logistica", "medicina_preventiva", "pannelli_avanzati", "pannelli_efficienti", "prospezione", "riciclo", "turbine_alte", "viali"],
+    "strade": [[1, 12, 1], [1, 15, 1], [2, 12, 1], [2, 13, 1], [2, 14, 1], [2, 15, 1], [2, 17, 1], [3, 12, 1], [3, 16, 1], [3, 17, 1], [4, 12, 1], [4, 14, 1], [4, 15, 1], [4, 16, 1], [5, 12, 1], [5, 14, 1], [6, 12, 1], [6, 14, 1], [7, 12, 1], [7, 14, 1], [8, 1, 1], [8, 2, 1], [8, 3, 1], [8, 4, 1], [8, 12, 1], [8, 14, 1], [9, 1, 1], [9, 12, 1], [9, 14, 1], [10, 1, 1], [10, 3, 1], [10, 12, 1], [10, 14, 1], [11, 1, 1], [11, 3, 1], [11, 12, 1], [11, 14, 1], [12, 1, 1], [12, 3, 1], [12, 12, 1], [12, 14, 1], [13, 1, 1], [13, 3, 1], [13, 5, 2], [13, 6, 2], [13, 7, 2], [13, 8, 2], [13, 9, 2], [13, 12, 2], [13, 13, 1], [13, 14, 1], [14, 1, 1], [14, 3, 1], [14, 4, 1], [14, 5, 2], [14, 9, 2], [14, 12, 2], [15, 1, 1], [15, 2, 1], [15, 5, 1], [15, 7, 1], [15, 8, 1], [15, 9, 2], [15, 12, 2], [16, 1, 1], [16, 2, 1], [16, 3, 1], [16, 4, 1], [16, 5, 1], [16, 9, 2], [16, 11, 1], [16, 13, 1], [17, 1, 1], [17, 3, 1], [17, 5, 1], [17, 9, 2], [17, 10, 2], [17, 12, 2], [18, 1, 1], [18, 3, 1], [18, 5, 1], [18, 10, 2], [18, 11, 2], [18, 12, 2], [19, 3, 1], [19, 5, 1], [19, 8, 1], [19, 9, 1], [19, 10, 1], [20, 2, 1], [20, 3, 1], [20, 5, 1], [21, 2, 1], [21, 5, 1], [22, 4, 1], [22, 5, 1], [23, 3, 1], [23, 4, 1], [24, 3, 1], [25, 3, 1]],
+    "costruzioni": [["quartiere", 15, 11, 1, 0.2], ["quartiere", 17, 11, 1, 0.2], ["quartiere", 15, 13, 1, 0.2], ["quartiere", 17, 13, 1, 0.2], ["linea", 2, 12], ["linea", 3, 12], ["linea", 4, 12], ["linea", 5, 12], ["linea", 6, 12], ["linea", 7, 12], ["linea", 8, 12], ["linea", 9, 12], ["linea", 10, 12], ["linea", 11, 12], ["linea", 12, 12], ["linea", 13, 12], ["linea", 14, 12], ["linea", 15, 12], ["eolico", 1, 11, 1, 0.2], ["eolico", 1, 14, 1, 0.2], ["solare", 2, 11, 1, 0.2], ["solare", 3, 11, 1, 0.2], ["batteria", 4, 11, 1, 0.2], ["batteria", 5, 11, 1, 0.2], ["quartiere", 6, 11, 1, 0.2], ["fattoria", 7, 11, 1, 0.2], ["quartiere", 9, 11, 1, 0.2], ["quartiere", 10, 11, 1, 0.2], ["eolico", 11, 11, 1, 0.2], ["fattoria", 12, 11, 1, 0.2], ["quartiere", 13, 11, 1, 0.2], ["eolico", 14, 11, 1, 0.2], ["pozzo", 3, 13, 1, 0.2], ["quartiere", 4, 13, 1, 0.2], ["pozzo", 7, 13, 1, 0.2], ["eolico", 5, 13, 1, 0.2], ["quartiere", 6, 13, 1, 0.2], ["eolico", 8, 13, 1, 0.2], ["quartiere", 9, 13, 1, 0.2], ["centro_raccolta", 10, 13, 1, 0.2], ["linea", 0, 14], ["linea", 1, 15], ["solare", 11, 13, 1, 0.2], ["discarica", 2, 16, 1, 0.2], ["quartiere", 14, 13, 1, 0.2], ["linea", 16, 11], ["parco", 16, 10, 1, 0.2], ["linea", 17, 10], ["linea", 16, 9], ["linea", 15, 8], ["quartiere", 15, 10, 1, 0.2], ["linea", 15, 7], ["eolico", 0, 15, 1, 0.2], ["eolico", 1, 16, 1, 0.2], ["segheria", 12, 13, 1, 0.2], ["cava", 18, 9, 1, 0.2], ["deposito", 16, 8, 1, 0.2], ["frigorifero", 14, 8, 1, 0.2], ["laboratorio", 14, 7, 1, 0.2], ["istituto_tecnico", 14, 6, 1, 0.2], ["quartiere", 16, 6, 1, 0.2], ["linea", 17, 9], ["pozzo", 18, 8, 2, 0.2], ["linea", 14, 9], ["quartiere", 14, 10, 1, 0.2], ["linea", 2, 13], ["solare", 13, 10, 1, 0.2], ["eolico", 3, 14, 1, 0.2], ["linea", 13, 8], ["quartiere", 12, 8, 1, 0.2], ["eolico", 12, 7, 1, 0.2], ["quartiere", 12, 9, 1, 0.2], ["linea", 13, 7], ["linea", 2, 14], ["quartiere", 12, 6, 1, 0.2], ["eolico", 3, 15, 1, 0.2], ["linea", 13, 6], ["pozzo", 12, 5, 1, 0.2], ["linea", 13, 5], ["fattoria", 13, 4, 1, 0.2], ["linea", 14, 4], ["linea", 0, 16], ["linea", 13, 3], ["solare", 15, 4, 1, 0.2], ["torre_acqua", 15, 3, 1, 0.2], ["linea", 12, 3], ["linea", 18, 10], ["linea", 19, 9], ["linea", 11, 3], ["parco", 11, 4, 1, 0.2], ["linea", 10, 3], ["caldaia_legna", 9, 2, 1, 0.2], ["linea", 14, 3], ["linea", 15, 2], ["autoparco", 9, 4, 1, 0.2], ["linea", 16, 1], ["solare", 17, 2, 1, 0.2], ["linea", 17, 1], ["linea", 18, 1], ["linea", 19, 0], ["linea", 20, 0], ["pozzo", 21, 1, 1, 0.2], ["linea", 16, 3], ["linea", 17, 3], ["fattoria", 17, 4, 1, 0.2], ["linea", 18, 3], ["linea", 19, 3], ["linea", 20, 2], ["linea", 21, 2], ["linea", 22, 1], ["linea", 23, 1], ["linea", 24, 1]],
+    "sfollati": 180,
+    "macerie": [[1, 17, "eolico"], [8, 11, "scuola"], [9, 3, "ospedale"], [10, 2, "eolico"], [10, 4, "cementificio"], [11, 2, "quartiere"], [12, 2, "quartiere"], [12, 4, "quartiere"], [13, 2, "eolico"], [14, 2, "quartiere"], [17, 8, "serra"], [18, 2, "quartiere"], [18, 4, "quartiere"], [19, 2, "quartiere"], [19, 4, "solare"], [19, 11, "segheria"], [20, 1, "quartiere"], [20, 4, "quartiere"], [20, 8, "cava"], [20, 9, "quartiere"], [20, 10, "eolico"], [21, 3, "quartiere"], [22, 2, "quartiere"], [23, 2, "quartiere"], [24, 2, "quartiere"], [25, 2, "solare"]]
+  }
+}

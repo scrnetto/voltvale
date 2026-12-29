@@ -7,6 +7,16 @@
   "tassa_per_abitante_ora": 0.15,
   "larghezza_mappa": 32,
   "altezza_mappa": 24,
+  "mappe": {
+    "_nota": "MP (idee/mappe-dettagli.md): grandezze della mappa. Acceso dal 26/12/2026: Nuova partita propone la mappa casuale e la classica resta disponibile; spento: solo la classica 32x24. abitanti e anni sono la vittoria, denaro moltiplica il denaro iniziale.",
+    "attivo": true,
+    "ponte": { "costo": 4, "materiali": { "cemento": 4, "legname": 6 } },
+    "grandezze": [
+      { "id": "piccola", "larghezza": 32, "altezza": 24, "abitanti": 400, "anni": 2, "denaro": 1.0 },
+      { "id": "media", "larghezza": 64, "altezza": 48, "abitanti": 600, "anni": 3, "denaro": 1.25, "giacimenti_lontani": [2, 3] },
+      { "id": "grande", "larghezza": 128, "altezza": 96, "abitanti": 900, "anni": 4, "denaro": 1.5, "giacimenti_lontani": [6, 8] }
+    ]
+  },
   "abitanti_iniziali": 50,
   "soddisfazione_iniziale": 75,
   "ore_al_giorno": 24,
@@ -56,7 +66,8 @@
     "richiamo_vento": 0.1,
     "nuvolosita_media": 45,
     "nuvolosita_stagionale": 15,
-    "richiamo_nuvolosita": 0.05
+    "richiamo_nuvolosita": 0.05,
+    "inverno_giorni_in_piu": 0
   },
   "direzione_vento": {
     "oscillazione_gradi": 60,
@@ -631,5 +642,34 @@
     "servizi_minimi": {"trasporti": 0.5, "energia": 0.75, "industria": 0.25},
     "accordo": {"aumento": 0.1, "giorni": 15},
     "resistenza": {"felicita": -8, "malcontento": 20}
+  },
+  "quartieri_servizi": {
+    "_nota": "QS (idee/quartieri-servizi-dettagli.md): livelli dei quartieri (livelli_quartieri in buildings.json), riciclo, termovalorizzatore, depuratore, bonifica. attivo = false: tutto come prima.",
+    "attivo": true,
+    "scarichi": {"soglia_abitanti": 200, "inquinamento_per_abitante": 0.001, "preavviso": 0.9},
+    "bonifica": {"costo": 1500, "materiali": {}, "ore_cantiere": 240, "famiglia": "edile"}
+  },
+  "macerie": {
+    "_nota": "SZ-6 (idee/scenari-dettagli.md, scelta F1): le macerie ci sono solo se le mette uno scenario (citta.macerie). Sgombero: costo in denaro e ore di lavoro. Ricostruire la stessa costruzione costa quota_ricostruzione di denaro e materiali.",
+    "costo": 100, "ore_cantiere": 8, "famiglia": "edile", "quota_ricostruzione": 0.5
+  },
+  "emergenze": {
+    "_nota": "EM (idee/emergenze-dettagli.md). attivo = false: nessuna emergenza, tutto come prima; acceso dal 25/12/2026 (EM-6). Incendi: ogni ora, per ogni costruzione con incendio = true, probabilità = probabilita_mese / (30 x 24) x fattori. Una costruzione in fiamme è ferma e perde danno_ora di condizione ogni ora per durata_ore; ogni ora può accendere una delle 8 caselle accanto con propagazione_ora. Se si consuma senza che un'autopompa lo spenga, la città perde felicita_persa punti.",
+    "attivo": true,
+    "incendi": {"probabilita_mese": 0.02, "soglia_consumata": 0.6, "fattore_consumata": 3.0, "fattore_overdrive": 2.0, "caldo": 30, "fattore_caldo": 1.5, "condizione_minima": 0.2, "danno_ora": 0.08, "durata_ore": 12, "propagazione_ora": 0.005, "felicita_persa": 5},
+    "pompieri": {
+      "_nota": "EM-2 (idee/emergenze-dettagli.md §7): viaggio in ore = tempo delle strade col traffico x ore_per_tempo, arrotondato in su, almeno 1. Spegnimento in ore_spegnimento, x fattore_senza_acqua se la caserma non è nel raggio di nessuna fonte.",
+      "ore_per_tempo": 0.1,
+      "ore_spegnimento": 2,
+      "fattore_senza_acqua": 2
+    },
+    "proteste": {"_nota": "EM-4 (idee/emergenze-dettagli.md §9): giorni di fila con la felicità sotto felicita_sotto, contati a mezzanotte; avviso a giorni_avviso, protesta a giorni. Tasse basse durante l'avviso fermano il conto. Per durata_ore niente tasse e posti coperti x lavoro.", "felicita_sotto": 25, "giorni_avviso": 5, "giorni": 10, "durata_ore": 24, "lavoro": 0.5, "danni_min": 2, "danni_max": 4, "danno": 0.15, "raggio": 3, "felicita_dopo": 5, "distanza_giorni": 90},
+    "disastri": {
+      "_nota": "EM-5 (idee/emergenze-dettagli.md §10): un disastro al massimo per anno di gioco, scelto dal seme; rari e frequenti sono le probabilità per anno. Con la scelta «nessuno» non succede niente.",
+      "rari": 0.5, "frequenti": 1.0, "giorno_minimo": 120, "distanza_giorni": 60,
+      "uragano": {"mesi": [9, 10, 11], "ore_avviso": 48, "ore_min": 12, "ore_max": 24, "vento": 38, "linee_min": 2, "linee_max": 4, "linea_ore_min": 12, "linea_ore_max": 24, "danno_eolico": 0.2, "danno_solare": 0.1},
+      "terremoto": {"raggio": 6, "danno_min": 0.1, "danno_max": 0.4, "quota_linee": 0.3, "linea_ore_min": 12, "linea_ore_max": 24, "ore_reattore": 24},
+      "maremoto": {"ore_avviso": 6, "distanza_mare": 2, "danno": 0.3, "ore_fermo": 48}
+    }
   }
 }

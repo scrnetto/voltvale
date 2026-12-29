@@ -8,7 +8,7 @@
     <!-- Claude, 30/11/2026: senza viewport il telefono impagina a 980 px e il gioco sceglie la disposizione del computer. -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <!-- N1 (BRIEF): titolo col nome nuovo; «Energy Grid Tycoon» resta come sottotitolo. -->
-    <title>Voltvale: Energy Grid Tycoon v0.18.1-alpha.1</title>
+    <title>Voltvale: Energy Grid Tycoon v0.19.0-alpha.1</title>
     <!-- M2c-2 (BRIEF): anteprima nei link condivisi — descrizione, Open Graph e Twitter Card. -->
     <meta name="description" content="Porta l'energia a una città che cresce. Gioco gestionale gratuito, da giocare nel browser o da scaricare">
     <meta property="og:title" content="Voltvale: Energy Grid Tycoon">
@@ -49,13 +49,30 @@
     <div id="unity-avviso-mob" style="display:none">Il gioco è pensato per computer: su questo telefono mancano i tasti (Spazio, frecce) che servono a giocare.</div>
     <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
     <div id="unity-barra">
-      <span>Voltvale v0.18.1-alpha.1</span>
+      <span>Voltvale v0.19.0-alpha.1</span>
       <!-- BRIEF §P.4: pulsante «schermo intero» -->
       <button id="unity-fullscreen">Schermo intero</button>
     </div>
     <!-- BRIEF §P.4: avviso «Clicca sul gioco per usare la tastiera», via al primo clic -->
     <div id="unity-avviso-tastiera">Clicca sul gioco per usare la tastiera</div>
 
+    <script>
+      // LN (Claude, 27/12/2026): le due scritte della pagina nella lingua del browser (o di ?lingua=), come fa il gioco al primo avvio; altrimenti inglese.
+      (function () {
+        var testi = {
+          it: ["Schermo intero", "Clicca sul gioco per usare la tastiera"], en: ["Full screen", "Click the game to use the keyboard"],
+          de: ["Vollbild", "Klicke auf das Spiel, um die Tastatur zu benutzen"], fr: ["Plein écran", "Cliquez sur le jeu pour utiliser le clavier"],
+          es: ["Pantalla completa", "Haz clic en el juego para usar el teclado"], pt: ["Tela cheia", "Clique no jogo para usar o teclado"],
+          pl: ["Pełny ekran", "Kliknij grę, aby używać klawiatury"], ru: ["Полный экран", "Щелкните игру, чтобы использовать клавиатуру"],
+          zh: ["全屏", "点击游戏画面即可使用键盘"], ja: ["全画面", "ゲームをクリックするとキーボードが使えます"], ko: ["전체 화면", "키보드를 사용하려면 게임을 클릭하세요"]
+        };
+        var chiesta = (/[?&]lingua=([a-z]{2})/.exec(location.search) || [])[1] || (navigator.language || "en").slice(0, 2).toLowerCase();
+        var lingua = Object.prototype.hasOwnProperty.call(testi, chiesta) ? chiesta : "en";
+        document.documentElement.lang = lingua;
+        document.getElementById("unity-fullscreen").textContent = testi[lingua][0];
+        document.getElementById("unity-avviso-tastiera").textContent = testi[lingua][1];
+      })();
+    </script>
     <script src="Build/build-web.loader.js"></script>
     <script>
       // BRIEF §P.4: Spazio e frecce comandano il gioco e non devono far scorrere la pagina.
@@ -90,7 +107,7 @@
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Marco Scarlino",
         productName: "Voltvale",
-        productVersion: "0.18.1-alpha.1",
+        productVersion: "0.19.0-alpha.1",
       }).then(function (unityInstance) {
         // BRIEF §P.4: pulsante «schermo intero» (1 = schermo intero del browser, 0 = finestra).
         document.getElementById('unity-fullscreen').onclick = function () {
